@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582709">Фильтры для спецтехники</category>
+      <category id="346585509" parentId="346582709">Фильтры топливные</category>
+      <category id="346585709" parentId="346582709">Фильтры гидравлические</category>
+    </categories>
+    <offers>
+    <offer id="2865215709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-bak-h5610-07063-01100</url>
+      <name>Фильтр гидравлический (бак) ST30820</name>
+      <price>897</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_bak_h5610_07063-01100_st30820_sp820_175-60-27380_stal_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_bak_h5610_07063-01100_st30820_sp820_175-60-27380_stal_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_bak_h5610_07063-01100_st30820_sp820_175-60-27380_stal_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_bak_h5610_07063-01100_st30820_sp820_175-60-27380_stal_5.jpg</picture>
+      <description>Фильтр гидравлический (бак), арт. ST30820/SP820/175-60-27380/H5610/07063-01100 Stal. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические узлы и агрегаты. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>ST30820/SP820/175-60-27380/H5610/07063-01100 Stal</vendorCode>
+      <param name="Артикул">ST30820/SP820/175-60-27380/H5610/07063-01100 Stal</param>
+    </offer>
+    <offer id="2865216109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-bak-lg953</url>
+      <name>Фильтр гидравлический (бак) LG953 29100001051</name>
+      <price>2367</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_bak_lg953_29100001051_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_bak_lg953_29100001051_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_bak_lg953_29100001051_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_bak_lg953_29100001051_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_bak_lg953_29100001051_6.jpg</picture>
+      <description>Фильтр гидравлический (бак) LG953, арт. 29100001051. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические узлы и агрегаты. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>29100001051</vendorCode>
+      <param name="Артикул">29100001051</param>
+    </offer>
+    <offer id="2865216309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-magnitnyj-v-kpp</url>
+      <name>Фильтр гидравлический (магнитный в КПП) 16Y-15-07000</name>
+      <price>1152</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_magnitnyj_v_kpp_16y-15-07000_sp-8033_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_magnitnyj_v_kpp_16y-15-07000_sp-8033_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_magnitnyj_v_kpp_16y-15-07000_sp-8033_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_magnitnyj_v_kpp_16y-15-07000_sp-8033_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_magnitnyj_v_kpp_16y-15-07000_sp-8033_5.jpg</picture>
+      <description>Фильтр гидравлический (магнитный в КПП), арт. 16Y-15-07000/SP-8033. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические узлы и агрегаты. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-15-07000/SP-8033</vendorCode>
+      <param name="Артикул">16Y-15-07000/SP-8033</param>
+    </offer>
+    <offer id="2865216509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-transmissiya-16y-75-23200-st30808</url>
+      <name>Фильтр гидравлический (трансмиссия) 16Y-75-23200/ST30808 SP808</name>
+      <price>765</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_transmissiya_16y-75-23200_st30808_sp808_175-49-11580_hf6072_h5606_stal_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_transmissiya_16y-75-23200_st30808_sp808_175-49-11580_hf6072_h5606_stal_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_transmissiya_16y-75-23200_st30808_sp808_175-49-11580_hf6072_h5606_stal_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_transmissiya_16y-75-23200_st30808_sp808_175-49-11580_hf6072_h5606_stal_5.jpg</picture>
+      <description>Фильтр гидравлический (трансмиссия) 16Y-75-23200/ST30808, арт. SP808/175-49-11580/HF6072/H5606 Stal. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические узлы и агрегаты. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>SP808/175-49-11580/HF6072/H5606 Stal</vendorCode>
+      <param name="Артикул">SP808/175-49-11580/HF6072/H5606 Stal</param>
+    </offer>
+    <offer id="2865216709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-207-60-71182-hf35360</url>
+      <name>Фильтр гидравлический 207-60-71182/HF35360 ST30860</name>
+      <price>1459</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_207-60-71182_hf35360_st30860_sp860_207-60-71180_207-60-71181_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_207-60-71182_hf35360_st30860_sp860_207-60-71180_207-60-71181_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_207-60-71182_hf35360_st30860_sp860_207-60-71180_207-60-71181_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_207-60-71182_hf35360_st30860_sp860_207-60-71180_207-60-71181_5.jpg</picture>
+      <description>Фильтр гидравлический 207-60-71182/HF35360, арт. ST30860/SP860/207-60-71180/207-60-71181. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в гидравлические узлы и агрегаты. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>ST30860/SP860/207-60-71180/207-60-71181</vendorCode>
+      <param name="Артикул">ST30860/SP860/207-60-71180/207-60-71181</param>
+    </offer>
+    <offer id="2865216909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-hf6356-h5609</url>
+      <name>Фильтр гидравлический HF6356/H5609 ST30804</name>
+      <price>899</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_hf6356_h5609_st30804_07063-01142_sp804_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_hf6356_h5609_st30804_07063-01142_sp804_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_hf6356_h5609_st30804_07063-01142_sp804_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_hf6356_h5609_st30804_07063-01142_sp804_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_hf6356_h5609_st30804_07063-01142_sp804_7.jpg</picture>
+      <description>Фильтр гидравлический HF6356/H5609, арт. ST30804/07063-01142/SP804. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические узлы и агрегаты. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>ST30804/07063-01142/SP804</vendorCode>
+      <param name="Артикул">ST30804/07063-01142/SP804</param>
+    </offer>
+    <offer id="2865217109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-krj15830-2474-9404</url>
+      <name>Фильтр гидравлический KRJ15830/2474-9404 ST30805</name>
+      <price>1374</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_krj15830_2474-9404_st30805_sp805_hf7911_hf6319_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_krj15830_2474-9404_st30805_sp805_hf7911_hf6319_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_krj15830_2474-9404_st30805_sp805_hf7911_hf6319_4.jpg</picture>
+      <description>Фильтр гидравлический KRJ15830/2474-9404, арт. ST30805/SP805/HF7911/HF6319. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические узлы и агрегаты. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>ST30805/SP805/HF7911/HF6319</vendorCode>
+      <param name="Артикул">ST30805/SP805/HF7911/HF6319</param>
+    </offer>
+    <offer id="2865217309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-lw500fn-120-82-280-podacha</url>
+      <name>Фильтр гидравлический LW500FN (120*82*280) подача WU-630x100F-J</name>
+      <price>1378</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_lw500fn_120x82x280_podacha_wu-630x100f-j_5002186_803164216_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_lw500fn_120x82x280_podacha_wu-630x100f-j_5002186_803164216_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_lw500fn_120x82x280_podacha_wu-630x100f-j_5002186_803164216_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_lw500fn_120x82x280_podacha_wu-630x100f-j_5002186_803164216_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_lw500fn_120x82x280_podacha_wu-630x100f-j_5002186_803164216_6.jpg</picture>
+      <description>Фильтр гидравлический LW500FN (120*82*280) подача, арт. WU-630x100F-J/5002186/803164216. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические узлы и агрегаты. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>WU-630x100F-J/5002186/803164216</vendorCode>
+      <param name="Артикул">WU-630x100F-J/5002186/803164216</param>
+    </offer>
+    <offer id="2865217509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-p763577-hc6802-hf6141-hc6801-hf28731</url>
+      <name>Фильтр гидравлический P763577/HC6802/HF6141/HC6801/HF28731 ST30870</name>
+      <price>532</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_p763577_hc6802_hf6141_hc6801_hf28731_st30870_p557624_p565059_p550230_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_p763577_hc6802_hf6141_hc6801_hf28731_st30870_p557624_p565059_p550230_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_p763577_hc6802_hf6141_hc6801_hf28731_st30870_p557624_p565059_p550230_3.jpg</picture>
+      <description>Фильтр гидравлический P763577/HC6802/HF6141/HC6801/HF28731, арт. ST30870/P557624/P565059/P550230. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические узлы и агрегаты. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST30870/P557624/P565059/P550230</vendorCode>
+      <param name="Артикул">ST30870/P557624/P565059/P550230</param>
+    </offer>
+    <offer id="2865217709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-st30781-hf35018-hc5801</url>
+      <name>Фильтр гидравлический ST30781/HF35018/HC5801</name>
+      <price>422</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_st30781_hf35018_hc5801_st30781_hf35018_hc5801_60277731_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_st30781_hf35018_hc5801_st30781_hf35018_hc5801_60277731_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_st30781_hf35018_hc5801_st30781_hf35018_hc5801_60277731_4.jpg</picture>
+      <description>Фильтр гидравлический ST30781/HF35018/HC5801, арт. ST30781/HF35018/HC5801/60277731. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические узлы и агрегаты. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST30781/HF35018/HC5801/60277731</vendorCode>
+      <param name="Артикул">ST30781/HF35018/HC5801/60277731</param>
+    </offer>
+    <offer id="2865217909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-st38719-hf6097-1r0719</url>
+      <name>Фильтр гидравлический ST38719</name>
+      <price>847</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_st38719_hf6097_1r0719_st38719_hf6097_1r-0719_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_st38719_hf6097_1r0719_st38719_hf6097_1r-0719_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_st38719_hf6097_1r0719_st38719_hf6097_1r-0719_5.jpg</picture>
+      <description>Фильтр гидравлический, арт. ST38719/HF6097/1R-0719/ST38719/HF6097/1R0719. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в гидравлические узлы и агрегаты. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST38719/HF6097/1R-0719/ST38719/HF6097/1R0719</vendorCode>
+      <param name="Артикул">ST38719/HF6097/1R-0719/ST38719/HF6097/1R0719</param>
+    </offer>
+    <offer id="2865218309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-obratka-lw500-xgh7-700-100</url>
+      <name>Фильтр гидравлический обратка LW500 XGH7 (700*100) 803164329</name>
+      <price>1600</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_obratka_lw500_xgh7_700x100_803164329_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_obratka_lw500_xgh7_700x100_803164329_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_obratka_lw500_xgh7_700x100_803164329_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_obratka_lw500_xgh7_700x100_803164329_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_obratka_lw500_xgh7_700x100_803164329_5.jpg</picture>
+      <description>Фильтр гидравлический обратка LW500 XGH7 (700*100), арт. 803164329. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические узлы и агрегаты. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>803164329</vendorCode>
+      <param name="Артикул">803164329</param>
+    </offer>
+    <offer id="2865218509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-polnopotochnyj-4333469-2474-y9051-4654745-400504-00279</url>
+      <name>Фильтр гидравлический полнопоточный 4333469/2474-Y9051/4654745/400504-00279 ST30901</name>
+      <price>1803</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_polnopotochnyj_4333469_2474-y9051_4654745_400504-00279_07063-01383_st30901_2471-9051b_hf28910_stal_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_polnopotochnyj_4333469_2474-y9051_4654745_400504-00279_07063-01383_st30901_2471-9051b_hf28910_stal_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_polnopotochnyj_4333469_2474-y9051_4654745_400504-00279_07063-01383_st30901_2471-9051b_hf28910_stal_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_polnopotochnyj_4333469_2474-y9051_4654745_400504-00279_07063-01383_st30901_2471-9051b_hf28910_stal_6.jpg</picture>
+      <description>Фильтр гидравлический полнопоточный 4333469/2474-Y9051/4654745/400504-00279, арт. ST30901/2471-9051B/HF28910 stal. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические узлы и агрегаты. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST30901/2471-9051B/HF28910 stal</vendorCode>
+      <param name="Артикул">ST30901/2471-9051B/HF28910 stal</param>
+    </offer>
+    <offer id="2865218709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidrobaka</url>
+      <name>Фильтр гидробака ST30065</name>
+      <price>3182</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidrobaka_st30065_400504-00034_400504-00225_dx420_stal_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidrobaka_st30065_400504-00034_400504-00225_dx420_stal_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidrobaka_st30065_400504-00034_400504-00225_dx420_stal_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidrobaka_st30065_400504-00034_400504-00225_dx420_stal_4.jpg</picture>
+      <description>Фильтр гидробака, арт. ST30065/400504-00034/400504-00225/DX420/stal. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические узлы и агрегаты. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST30065/400504-00034/400504-00225/DX420/stal</vendorCode>
+      <param name="Артикул">ST30065/400504-00034/400504-00225/DX420/stal</param>
+    </offer>
+    <offer id="2865218909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidrolinii-upravleniya</url>
+      <name>Фильтр гидролинии управления ST30807</name>
+      <price>314</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/st30807_sp807_h2703_4370435_4191301_4207841_hf7954_689-33601001_h2708_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st30807_sp807_h2703_4370435_4191301_4207841_hf7954_689-33601001_h2708_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st30807_sp807_h2703_4370435_4191301_4207841_hf7954_689-33601001_h2708_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st30807_sp807_h2703_4370435_4191301_4207841_hf7954_689-33601001_h2708_3.jpg</picture>
+      <description>Фильтр гидролинии управления, арт. ST30807/SP807/H2703/4370435/4191301/4207841/HF7954/689-33601001/H2708. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в гидравлические узлы и агрегаты. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST30807/SP807/H2703/4370435/4191301/4207841/HF7954/689-33601001/H2708</vendorCode>
+      <param name="Артикул">ST30807/SP807/H2703/4370435/4191301/4207841/HF7954/689-33601001/H2708</param>
+    </offer>
+    <offer id="2865219109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gtr</url>
+      <name>Фильтр ГТР 195-13-13420</name>
+      <price>352</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gtr_195-13-13420_16y-75-13100_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gtr_195-13-13420_16y-75-13100_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gtr_195-13-13420_16y-75-13100_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gtr_195-13-13420_16y-75-13100_5.jpg</picture>
+      <description>Фильтр ГТР, арт. 195-13-13420/16Y-75-13100. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические узлы и агрегаты. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>195-13-13420/16Y-75-13100</vendorCode>
+      <param name="Артикул">195-13-13420/16Y-75-13100</param>
+    </offer>
+    <offer id="2865219309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gtr-v-sbore</url>
+      <name>Фильтр ГТР в сборе 134-13-13400</name>
+      <price>2200</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gtr_v_sbore_134-13-13400_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gtr_v_sbore_134-13-13400_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gtr_v_sbore_134-13-13400_1.jpg</picture>
+      <description>Фильтр ГТР в сборе, арт. 134-13-13400. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические узлы и агрегаты. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>134-13-13400</vendorCode>
+      <param name="Артикул">134-13-13400</param>
+    </offer>
+    <offer id="2865219509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-zalivnoj-gorloviny-lw300f-lw500f-5002151-803100027-xgkl2-10x0-63</url>
+      <name>Фильтр заливной горловины LW300F/LW500F 5002151/803100027/XGKL2-10X0,63 803164217</name>
+      <price>1170</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_zalivnoj_gorloviny_lw300f_lw500f_5002151_803100027_xgkl2-10x063_803164217_803176572_805002278_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_zalivnoj_gorloviny_lw300f_lw500f_5002151_803100027_xgkl2-10x063_803164217_803176572_805002278_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_zalivnoj_gorloviny_lw300f_lw500f_5002151_803100027_xgkl2-10x063_803164217_803176572_805002278_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_zalivnoj_gorloviny_lw300f_lw500f_5002151_803100027_xgkl2-10x063_803164217_803176572_805002278_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_zalivnoj_gorloviny_lw300f_lw500f_5002151_803100027_xgkl2-10x063_803164217_803176572_805002278_8.jpg</picture>
+      <description>Фильтр заливной горловины LW300F/LW500F 5002151/803100027/XGKL2-10X0,63, арт. 803164217/803176572/805002278. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические узлы и агрегаты. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>803164217/803176572/805002278</vendorCode>
+      <param name="Артикул">803164217/803176572/805002278</param>
+    </offer>
+    <offer id="2865219709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-servoupravleniya-gidravlicheskij-2474-9041s-sp813-hf28836</url>
+      <name>Фильтр сервоуправления гидравлический 2474-9041S/SP813/HF28836 ST30813</name>
+      <price>410</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_servoupravleniya_gidravlicheskij_2474-9041s_sp813_hf28836_st30813_2471-1154_471-00075a_stal_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_servoupravleniya_gidravlicheskij_2474-9041s_sp813_hf28836_st30813_2471-1154_471-00075a_stal_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_servoupravleniya_gidravlicheskij_2474-9041s_sp813_hf28836_st30813_2471-1154_471-00075a_stal_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_servoupravleniya_gidravlicheskij_2474-9041s_sp813_hf28836_st30813_2471-1154_471-00075a_stal_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_servoupravleniya_gidravlicheskij_2474-9041s_sp813_hf28836_st30813_2471-1154_471-00075a_stal_3.jpg</picture>
+      <description>Фильтр сервоуправления гидравлический 2474-9041S/SP813/HF28836, арт. ST30813/2471-1154/471-00075A Stal. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические узлы и агрегаты. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST30813/2471-1154/471-00075A Stal</vendorCode>
+      <param name="Артикул">ST30813/2471-1154/471-00075A Stal</param>
+    </offer>
+    <offer id="2865220109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kronshtejn-toplivnogo-filtra</url>
+      <name>Кронштейн топливного фильтра 612600081495</name>
+      <price>1650</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/kronshtejn_612600081495_612600081320_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kronshtejn_612600081495_612600081320_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kronshtejn_612600081495_612600081320_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kronshtejn_612600081495_612600081320_4.jpg</picture>
+      <description>Кронштейн топливного фильтра, арт. 612600081495. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в топливные системы двигательных установок. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Организуем доставку до терминала любой удобной ТК в Благовещенске. Оформите заказ или позвоните менеджеру.</description>
+      <vendorCode>612600081495/</vendorCode>
+      <param name="Артикул">612600081495/</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

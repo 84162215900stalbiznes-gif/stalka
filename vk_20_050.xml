@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346584909" parentId="346582109">SEM 655D</category>
+    </categories>
+    <offers>
+    <offer id="2865248709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vyklyuchatel-signalnoj-lampy</url>
+      <name>Выключатель сигнальной лампы W46000135</name>
+      <price>431</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/vyklyuchatel_signalnoj_lampy_w46000135_5364059_5364069_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vyklyuchatel_signalnoj_lampy_w46000135_5364059_5364069_1.jpg</picture>
+      <description>Выключатель сигнальной лампы, арт. W46000135/5364059/5364069. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена снижает риск простоя и дорогого ремонта. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W46000135/5364059/5364069</vendorCode>
+      <param name="Артикул">W46000135/5364059/5364069</param>
+    </offer>
+    <offer id="2865248909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/steklo-zadnee-levoe</url>
+      <name>Стекло заднее левое Z5B71010600</name>
+      <price>2053</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/rear_side_glass_l_z5b71010600_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rear_side_glass_l_z5b71010600_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rear_side_glass_l_z5b71010600_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rear_side_glass_l_z5b71010600_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rear_side_glass_l_z5b71010600_4.jpg</picture>
+      <description>Стекло заднее левое, арт. Z5B71010600. Комфортная кабина помогает оператору работать внимательно всю смену. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший способ обновить кабину без дорогостоящего ремонта. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>Z5B71010600</vendorCode>
+      <param name="Артикул">Z5B71010600</param>
+    </offer>
+    <offer id="2865249109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/steklo-zadnee-pravoe</url>
+      <name>Стекло заднее правое Z5B71010700</name>
+      <price>2053</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/steklo_zadnee_pravoe_z5b71010700_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_zadnee_pravoe_z5b71010700_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_zadnee_pravoe_z5b71010700_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_zadnee_pravoe_z5b71010700_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_zadnee_pravoe_z5b71010700_7.jpg</picture>
+      <description>Стекло заднее правое, арт. Z5B71010700. Деталь кабины повышает безопасность и комфорт оператора. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший способ обновить кабину без дорогостоящего ремонта. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>Z5B71010700</vendorCode>
+      <param name="Артикул">Z5B71010700</param>
+    </offer>
+    <offer id="2865249309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/steklo-perednee-pravoe</url>
+      <name>Стекло переднее правое Z5B71010900</name>
+      <price>4508</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/steklo_perednee_pravoe_z5b71010900_5368967_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_perednee_pravoe_z5b71010900_5368967_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_perednee_pravoe_z5b71010900_5368967_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_perednee_pravoe_z5b71010900_5368967_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_perednee_pravoe_z5b71010900_5368967_10.jpg</picture>
+      <description>Стекло переднее правое, арт. Z5B71010900/5368967. Комфортная кабина помогает оператору работать внимательно всю смену. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший способ обновить кабину без дорогостоящего ремонта. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>Z5B71010900/5368967</vendorCode>
+      <param name="Артикул">Z5B71010900/5368967</param>
+    </offer>
+    <offer id="2865249509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-vozdushnyj-tormoznoj-pod-pedal</url>
+      <name>Клапан воздушный тормозной (под педаль) W110000100</name>
+      <price>2200</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/klapan_vozdushnyj_tormoznoj_pod_pedal_w110000100_800901158_slzd-3514002_xm60c_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_vozdushnyj_tormoznoj_pod_pedal_w110000100_800901158_slzd-3514002_xm60c_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_vozdushnyj_tormoznoj_pod_pedal_w110000100_800901158_slzd-3514002_xm60c_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_vozdushnyj_tormoznoj_pod_pedal_w110000100_800901158_slzd-3514002_xm60c_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_vozdushnyj_tormoznoj_pod_pedal_w110000100_800901158_slzd-3514002_xm60c_7.jpg</picture>
+      <description>Клапан воздушный тормозной (под педаль), арт. W110000100/800901158/SLZD-3514002/XM60C. Выдерживает частые циклы срабатывания и высокое давление. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Правильная работа клапана защищает насосы и цилиндры. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W110000100/800901158/SLZD-3514002/XM60C</vendorCode>
+      <param name="Артикул">W110000100/800901158/SLZD-3514002/XM60C</param>
+    </offer>
+    <offer id="2865249709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-pereklyucheniya-davleniya-sf8-s-odnostoronnim-klapanom</url>
+      <name>Клапан переключения давления SF8 (с односторонним клапаном) W272400000B</name>
+      <price>4321</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/klapan_pereklyucheniya_davleniya_sf8_s_odnostoronnim_klapanom_w272400000b_803004045_1.jpg</picture>
+      <description>Клапан переключения давления SF8 (с односторонним клапаном), арт. W272400000B/803004045. Клапан точно регулирует давление и поток рабочей среды. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Правильная работа клапана защищает насосы и цилиндры. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>W272400000B/803004045</vendorCode>
+      <param name="Артикул">W272400000B/803004045</param>
+    </offer>
+    <offer id="2865249909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-udaleniya-vozduha-sem</url>
+      <name>Клапан удаления воздуха SEM Z6205905600</name>
+      <price>190</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/z6205905600_klapan_udaleniya_vozduha_sem_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/z6205905600_klapan_udaleniya_vozduha_sem_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/z6205905600_klapan_udaleniya_vozduha_sem_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/z6205905600_klapan_udaleniya_vozduha_sem_4.jpg</picture>
+      <description>Клапан удаления воздуха SEM, арт. Z6205905600. Выдерживает частые циклы срабатывания и высокое давление. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замена изношенного клапана возвращает системе стабильность и отзывчивость. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>Z6205905600</vendorCode>
+      <param name="Артикул">Z6205905600</param>
+    </offer>
+    <offer id="2865250109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-bokovogo-zuba-vertikalnyj</url>
+      <name>Болт бокового зуба (вертикальный) 5217305</name>
+      <price>150</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/5217305_z510010970_bolt_bokovogo_zuba_vertikalnyj_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/5217305_z510010970_bolt_bokovogo_zuba_vertikalnyj_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/5217305_z510010970_bolt_bokovogo_zuba_vertikalnyj_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/5217305_z510010970_bolt_bokovogo_zuba_vertikalnyj_5.jpg</picture>
+      <description>Болт бокового зуба (вертикальный), арт. 5217305/Z510010970. Крепёжный элемент, от которого зависит надёжность соединения. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Мелочь, которую удобно заказать вместе с основной деталью. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>5217305/Z510010970</vendorCode>
+      <param name="Артикул">5217305/Z510010970</param>
+    </offer>
+    <offer id="2865250309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-bokovogo-zuba-gorizontalnyj-gajka-m20-70</url>
+      <name>Болт бокового зуба (горизонтальный)+гайка M20*70 5217299</name>
+      <price>150</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/boltgajka_bokovogo_zuba_gorizontalnyj_m20x75_5217299_z510010910b051742020_11.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_bokovogo_zuba_gorizontalnyj_m20x75_5217299_z510010910b051742020_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_bokovogo_zuba_gorizontalnyj_m20x75_5217299_z510010910b051742020_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_bokovogo_zuba_gorizontalnyj_m20x75_5217299_z510010910b051742020_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_bokovogo_zuba_gorizontalnyj_m20x75_5217299_z510010910b051742020_7.jpg</picture>
+      <description>Болт бокового зуба (горизонтальный)+гайка M20*70, арт. 5217299/Z510010910+B051742020. Прочный крепёж рассчитан на высокие нагрузки спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Мелочь, которую удобно заказать вместе с основной деталью. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>5217299/Z510010910+B051742020</vendorCode>
+      <param name="Артикул">5217299/Z510010910+B051742020</param>
+    </offer>
+    <offer id="2865250509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/zub-kovsha-centralnyj-sem655d</url>
+      <name>Зуб ковша центральный SEM655D Z420010681</name>
+      <price>2550</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_centralnyj_sem655d_z420010681_5217288_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_centralnyj_sem655d_z420010681_5217288_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_centralnyj_sem655d_z420010681_5217288_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_centralnyj_sem655d_z420010681_5217288_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_centralnyj_sem655d_z420010681_5217288_5.jpg</picture>
+      <description>Зуб ковша центральный SEM655D, арт. Z420010681 5217288. Рабочий элемент принимает на себя износ при резании и копании грунта. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Вовремя замените изношенные элементы, чтобы не повредить основу ковша или отвала. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>Z420010681 5217288</vendorCode>
+      <param name="Артикул">Z420010681 5217288</param>
+    </offer>
+    <offer id="2865250709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-32-5-3-55</url>
+      <name>Кольцо B160130325</name>
+      <price>64</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/b160130325_kolco_3253_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/b160130325_kolco_3253_1.jpg</picture>
+      <description>Кольцо, арт. B160130325. Кольцо герметизирует соединение и удерживает рабочее давление в узле. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Недорогая позиция, которую лучше всегда иметь на складе. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>B160130325</vendorCode>
+      <param name="Артикул">B160130325</param>
+    </offer>
+    <offer id="2865250909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-uplotnitelnoe-pryamougolnoe</url>
+      <name>Кольцо уплотнительное прямоугольное Z6205905400</name>
+      <price>120</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_pryamougolnoe_z6205905400_1.jpg</picture>
+      <description>Кольцо уплотнительное прямоугольное, арт. Z6205905400. Эластичное уплотнение защищает от течи масла и попадания грязи. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Недорогая позиция, которую лучше всегда иметь на складе. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>Z6205905400</vendorCode>
+      <param name="Артикул">Z6205905400</param>
+    </offer>
+    <offer id="2865251309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-kardannyj-perednij-kpp-pm-l-690-mm-d-164-8-otv</url>
+      <name>Вал карданный передний КПП-ПМ SEM655D Длина 690мм, Фланец круг 8 отверстий-Фланец Z520100040/5219664</name>
+      <price>20190</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/val_kardannyj_perednij_kpp-pm_z520100040_5219664_sem655d_dlinna_690mm_flanec_krug_8otverstij_diametr_164mm_rasstoyanie_otv_.jpg</picture>
+      <description>Вал карданный передний КПП-ПМ SEM655D Длинна 690мм, Фланец круг 8 отверстий (Диаметр 164мм, Расстояние отв. 55мм)-Фланец круг 8 отверстий (Диаметр 164мм, Расстояние отв. 55мм), арт. Z520100040/5219664. Прочная конструкция рассчитана на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замена изношенных деталей предотвращает дорогой ремонт агрегата. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>Z520100040/5219664</vendorCode>
+      <param name="Артикул">Z520100040/5219664</param>
+    </offer>
+    <offer id="2865251509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-kardannyj-promezhutochnyj-l-360-mm-4-otv</url>
+      <name>Вал карданный промежуточный Z520100020 SEM655D Длина 360мм Фланец квадрат 4 отв-Фланец 4 отв</name>
+      <price>11200</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/val_kardannyj_promezhutochnyj_z520100020_sem655d_dlinna_360mm_flanec_kvadrat_4_otv_posadochnoe_80h95mm-flanec_4_otv_posadoch.jpg</picture>
+      <description>Вал карданный промежуточный Z520100020 SEM655D Длинна 360мм Фланец квадрат 4 отв (Посадочное 80х95мм)-Фланец 4 отв (Посадочное 80х95мм). Прочная конструкция рассчитана на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замена изношенных деталей предотвращает дорогой ремонт агрегата. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>Z520100020</vendorCode>
+      <param name="Артикул">Z520100020</param>
+    </offer>
+    <offer id="2865251709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gajka-bolta-kardannogo-sem655d-m16-1-5</url>
+      <name>Гайка болта карданного SEM655D M16*1.5 B050411614</name>
+      <price>87</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/gajka_bolta_kardannogo_sem655d_m16_15_b050411614_75501991_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_bolta_kardannogo_sem655d_m16_15_b050411614_75501991_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_bolta_kardannogo_sem655d_m16_15_b050411614_75501991_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_bolta_kardannogo_sem655d_m16_15_b050411614_75501991_6.jpg</picture>
+      <description>Гайка болта карданного SEM655D M16*1.5, арт. B050411614/75501991. Крепёжный элемент, от которого зависит надёжность соединения. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Мелочь, которую удобно заказать вместе с основной деталью. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>B050411614/75501991</vendorCode>
+      <param name="Артикул">B050411614/75501991</param>
+    </offer>
+    <offer id="2865251909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-gidravlicheskij-transmissii-shponka</url>
+      <name>Насос гидравлический трансмиссии (шпонка) CBG2040</name>
+      <price>18000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_transmissii_shponka_cbg2040_jhp2040_w060600000_5227740_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_transmissii_shponka_cbg2040_jhp2040_w060600000_5227740_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_transmissii_shponka_cbg2040_jhp2040_w060600000_5227740_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_transmissii_shponka_cbg2040_jhp2040_w060600000_5227740_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_transmissii_shponka_cbg2040_jhp2040_w060600000_5227740_9.jpg</picture>
+      <description>Насос гидравлический трансмиссии (шпонка), арт. CBG2040/JHP2040/W060600000/5227740. Надёжный агрегат рассчитан на длительную работу под нагрузкой. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший способ вернуть технике производительность. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>CBG2040/JHP2040/W060600000/5227740</vendorCode>
+      <param name="Артикул">CBG2040/JHP2040/W060600000/5227740</param>
+    </offer>
+    <offer id="2865252709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/flanec-vhodnogo-vala-kpp</url>
+      <name>Фланец входного вала КПП 5547105</name>
+      <price>3900</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/flanec_vhodnogo_vala_kpp_5547105_z52528002_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_vhodnogo_vala_kpp_5547105_z52528002_18.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_vhodnogo_vala_kpp_5547105_z52528002_17.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_vhodnogo_vala_kpp_5547105_z52528002_20.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_vhodnogo_vala_kpp_5547105_z52528002_6.jpg</picture>
+      <description>Фланец входного вала КПП, арт. 5547105/Z52528002. Прочная конструкция рассчитана на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта трансмиссии с расчётом на долгий ресурс. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>5547105/Z52528002</vendorCode>
+      <param name="Артикул">5547105/Z52528002</param>
+    </offer>
+    <offer id="2865252909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kran-ruchnogo-stoyanochnogo-tomoza</url>
+      <name>Кран ручного стояночного томоза W110000090</name>
+      <price>1800</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/kran_ruchnogo_stoyanochnogo_tomoza_w110000090_800901151_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kran_ruchnogo_stoyanochnogo_tomoza_w110000090_800901151_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kran_ruchnogo_stoyanochnogo_tomoza_w110000090_800901151_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kran_ruchnogo_stoyanochnogo_tomoza_w110000090_800901151_5.jpg</picture>
+      <description>Кран ручного стояночного томоза, арт. W110000090/800901151/W44093000/5217547. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена снижает риск простоя и дорогого ремонта. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>W110000090/800901151/W44093000/5217547</vendorCode>
+      <param name="Артикул">W110000090/800901151/W44093000/5217547</param>
+    </offer>
+    <offer id="2865253109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kryshka-podshipnika-verhnyaya-nizhnego-palca-sochleneniya</url>
+      <name>Крышка подшипника верхняя нижнего пальца сочленения Z5B002027</name>
+      <price>1953</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/kryshka_podshipnika_verhnyaya_nizhnego_palca_sochleneniya_z5b002027_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_podshipnika_verhnyaya_nizhnego_palca_sochleneniya_z5b002027_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_podshipnika_verhnyaya_nizhnego_palca_sochleneniya_z5b002027_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_podshipnika_verhnyaya_nizhnego_palca_sochleneniya_z5b002027_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_podshipnika_verhnyaya_nizhnego_palca_sochleneniya_z5b002027_7.jpg</picture>
+      <description>Крышка подшипника верхняя нижнего пальца сочленения, арт. Z5B002027. Прочная крышка надёжно удерживает смазку и обеспечивает герметичность. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Новая крышка вернёт узлу защиту и аккуратный вид. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>Z5B002027</vendorCode>
+      <param name="Артикул">Z5B002027</param>
+    </offer>
+    <offer id="2865253309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kryshka-podshipnika-nizhnyaya-nizhnego-palca-sochleneniya</url>
+      <name>Крышка подшипника нижняя нижнего пальца сочленения Z5B002028</name>
+      <price>1953</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/kryshka_podshipnika_nizhnyaya_nizhnego_palca_sochleneniya_z5b002028_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_podshipnika_nizhnyaya_nizhnego_palca_sochleneniya_z5b002028_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_podshipnika_nizhnyaya_nizhnego_palca_sochleneniya_z5b002028_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_podshipnika_nizhnyaya_nizhnego_palca_sochleneniya_z5b002028_11.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_podshipnika_nizhnyaya_nizhnego_palca_sochleneniya_z5b002028_8.jpg</picture>
+      <description>Крышка подшипника нижняя нижнего пальца сочленения, арт. Z5B002028. Крышка закрывает и защищает узел от грязи, пыли и влаги. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замените при трещинах и деформации, чтобы сохранить герметичность узла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>Z5B002028</vendorCode>
+      <param name="Артикул">Z5B002028</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346586309" parentId="346582909">Cummins NTA855C280, NTA855C360</category>
+      <category id="346586509" parentId="346582909">Cummins 6BT5.9, 6CTA8.3</category>
+      <category id="346586709" parentId="346582909">Weichai WD10, WD615, TD226, WP6G</category>
+    </categories>
+    <offers>
+    <offer id="2865186509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/forsunka-ohlazhdeniya-porshnya-wd615-wd10</url>
+      <name>Форсунка охлаждения поршня WD615/WD10 VG1560010090</name>
+      <price>480</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/forsunka_ohlazhdeniya_porshnya_wd615_wd10_vg1560010090_61560010047_wg2600010659_1.jpg</picture>
+      <description>Форсунка охлаждения поршня WD615/WD10, арт. VG1560010090/61560010047/WG2600010659. Точная сборка и качественные материалы рассчитаны на тяжёлые условия эксплуатации. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена возвращает технике мощность и надёжность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>VG1560010090/61560010047/WG2600010659</vendorCode>
+      <param name="Артикул">VG1560010090/61560010047/WG2600010659</param>
+    </offer>
+    <offer id="2865186709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-forsunki-med-e-2</url>
+      <name>Шайба форсунки медь Е 2 VG14080082</name>
+      <price>40</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_forsunki_med_e2_vg14080082_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_forsunki_med_e2_vg14080082_1.jpg</picture>
+      <description>Шайба форсунки медь Е 2, арт. VG14080082. Крепёжный элемент, от которого зависит надёжность соединения. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Правильный крепёж помогает избежать самораскручивания и поломок. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>VG14080082</vendorCode>
+      <param name="Артикул">VG14080082</param>
+    </offer>
+    <offer id="2865186909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shatun-h</url>
+      <name>Шатун (H) 61500030009</name>
+      <price>3300</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/shatun_h_61500030009_612600030042_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shatun_h_61500030009_612600030042_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shatun_h_61500030009_612600030042_5.jpg</picture>
+      <description>Шатун (H), арт. 61500030009/612600030042. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена снижает риск простоя и дорогого ремонта. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>61500030009/612600030042</vendorCode>
+      <param name="Артикул">61500030009/612600030042</param>
+    </offer>
+    <offer id="2865187109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shpilka-gbc-wd10-wd615</url>
+      <name>Шпилька ГБЦ WD10/WD615 61500010185</name>
+      <price>150</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/shpilkagajka_gbc_wd10_wd615_61500010185_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shpilkagajka_gbc_wd10_wd615_61500010185_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shpilkagajka_gbc_wd10_wd615_61500010185_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shpilkagajka_gbc_wd10_wd615_61500010185_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shpilkagajka_gbc_wd10_wd615_61500010185_8.jpg</picture>
+      <description>Шпилька ГБЦ WD10/WD615, арт. 61500010185. Крепёжный элемент, от которого зависит надёжность соединения. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Мелочь, которую удобно заказать вместе с основной деталью. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>61500010185</vendorCode>
+      <param name="Артикул">61500010185</param>
+    </offer>
+    <offer id="2865187309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolca-porshnevye-6bt</url>
+      <name>Кольца поршневые 6BT 3938177</name>
+      <price>820</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586509</categoryId>
+      <picture>https://stalbiznes.ru/d/3938177_kolca_porshnevye_6bt_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3938177_kolca_porshnevye_6bt_2.jpg</picture>
+      <description>Кольца поршневые 6BT, арт. 3938177. Небольшая деталь, от которой зависит герметичность всей системы. Устанавливается в двигательные установки CUMMINS 6ВТ5. Недорогая позиция, которую лучше всегда иметь на складе. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3938177</vendorCode>
+      <param name="Артикул">3938177</param>
+    </offer>
+    <offer id="2865187509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-gilzy</url>
+      <name>Кольцо гильзы 3907177</name>
+      <price>364</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586509</categoryId>
+      <picture>https://stalbiznes.ru/d/3907177_kolco_gilzy_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3907177_kolco_gilzy_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3907177_kolco_gilzy_1.jpg</picture>
+      <description>Кольцо гильзы, арт. 3907177. Небольшая деталь, от которой зависит герметичность всей системы. Устанавливается в двигательные установки CUMMINS 6ВТ5. Правильное уплотнение предотвращает дорогостоящие простои. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>3907177</vendorCode>
+      <param name="Артикул">3907177</param>
+    </offer>
+    <offer id="2865187709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-vodyanoj-s8-3-6st</url>
+      <name>Насос водяной С8.3, 6СТ 5402699</name>
+      <price>4030</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586509</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_s83_6st_5402699_3966841_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_s83_6st_5402699_3966841_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_s83_6st_5402699_3966841_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_s83_6st_5402699_3966841_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_s83_6st_5402699_3966841_5.jpg</picture>
+      <description>Насос водяной С8.3, 6СТ, арт. 5402699/3966841. Насос обеспечивает стабильную подачу рабочей среды в системе. Устанавливается в двигательные установки CUMMINS 6ВТ5. Своевременная замена защищает двигатель и гидравлику от сбоев. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>5402699/3966841</vendorCode>
+      <param name="Артикул">5402699/3966841</param>
+    </offer>
+    <offer id="2865187909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-maslyanyj-6c8-3</url>
+      <name>Насос масляный 6C8.3 3948072</name>
+      <price>5100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586509</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_6c83_3948072_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_6c83_3948072_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_6c83_3948072_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_6c83_3948072_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_6c83_3948072_5.jpg</picture>
+      <description>Насос масляный 6C8.3, арт. 3948072. Насос обеспечивает стабильную подачу рабочей среды в системе. Устанавливается в двигательные установки CUMMINS 6ВТ5. Своевременная замена защищает двигатель и гидравлику от сбоев. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>3948072</vendorCode>
+      <param name="Артикул">3948072</param>
+    </offer>
+    <offer id="2865188109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rekomplekt-dvs-6bta5-9-verhnij</url>
+      <name>Рекомплект ДВС 6BTA5.9 верхний 3802364</name>
+      <price>4800</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586509</categoryId>
+      <picture>https://stalbiznes.ru/d/rekomplekt_dvs_6bta59_verhnij_3802364_3804897_4089649_3.jpg</picture>
+      <description>Рекомплект ДВС 6BTA5.9 верхний, арт. 3802364/3804897/4089649. Набор деталей для ремонта двигателя, подобранных под единую сборку. Устанавливается в двигательные установки CUMMINS 6ВТ5. Правильно собранный ремкомплект продлевает ресурс двигателя и снижает расход масла и топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>3802364/3804897/4089649</vendorCode>
+      <param name="Артикул">3802364/3804897/4089649</param>
+    </offer>
+    <offer id="2865188309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen-22x1930</url>
+      <name>Ремень AV22х1930 04121-22276</name>
+      <price>2441</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586509</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_av22h1930_04121-22276_1.jpg</picture>
+      <description>Ремень AV22х1930 04121-22276. Надёжный привод и управление без пробуксовки и люфтов. Устанавливается в двигательные установки CUMMINS 6ВТ5. Недорогая деталь, от которой зависит работа важных узлов. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>04121-22276</vendorCode>
+      <param name="Артикул">04121-22276</param>
+    </offer>
+    <offer id="2865188509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen-ventilyatora-22-1995</url>
+      <name>Ремень вентилятора 04122-22279 AV22*1995</name>
+      <price>803</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586509</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_ventilyatora_av22x1995_04122-22279_1.jpg</picture>
+      <description>Ремень вентилятора, арт. 04122-22279 AV22*1995. Деталь передаёт усилие и обеспечивает стабильную работу навесных агрегатов. Устанавливается в двигательные установки CUMMINS 6ВТ5. Недорогая деталь, от которой зависит работа важных узлов. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>04122-22279 AV22*1995</vendorCode>
+      <param name="Артикул">04122-22279 AV22*1995</param>
+    </offer>
+    <offer id="2865188709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-dvigatelya-niz-6ct-s8-3-s</url>
+      <name>Ремкомплект двигателя (низ) 6CT. С8.3-С 3800558</name>
+      <price>6500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586509</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_niz_6ct_s83-s_3800348_6742-01-5140_3800558_3802087_3802354_3802389_806183_2_731413.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_niz_6ct_s83-s_3800348_6742-01-5140_3800558_3802087_3802354_3802389_806183_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_niz_6ct_s83-s_3800348_6742-01-5140_3800558_3802087_3802354_3802389_806183_1.jpg</picture>
+      <description>Ремкомплект двигателя (низ) 6CT. С8.3-С, арт. 3800558/3802087/3802354/3802389/806183/3800558/3802087/3802354/3802389/806183. Комплект для капитального или частичного ремонта возвращает двигателю рабочие характеристики. Устанавливается в двигательные установки CUMMINS 6ВТ5. Экономит время при ремонте и ТО двигателя. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3800558/3802087/3802354/3802389/806183/3800558/3802087/3802354/3802389/806183</vendorCode>
+      <param name="Артикул">3800558/3802087/3802354/3802389/806183/3800558/3802087/3802354/3802389/806183</param>
+    </offer>
+    <offer id="2865188909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-dvs-6ct-s8-3-s-verh</url>
+      <name>Ремкомплект ДВС 6CT С8.3-С (верх) 3802268</name>
+      <price>6500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586509</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvs_6ct_s83-s_verh_3802268_3802341_4025271_3800750_3802624_802452_3802360_1.jpg</picture>
+      <description>Ремкомплект ДВС 6CT С8.3-С (верх), арт. 3802268/3802341/4025271/3800750/3802624/802452/3802360. Комплект для капитального или частичного ремонта возвращает двигателю рабочие характеристики. Устанавливается в двигательные установки CUMMINS 6ВТ5. Правильно собранный ремкомплект продлевает ресурс двигателя и снижает расход масла и топлива. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>3802268/3802341/4025271/3800750/3802624/802452/3802360</vendorCode>
+      <param name="Артикул">3802268/3802341/4025271/3800750/3802624/802452/3802360</param>
+    </offer>
+    <offer id="2865189109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/afc-klapan-v-sbore-nt855-k19-k38-k50-m11</url>
+      <name>AFC клапан в сборе NT855 K19 K38 K50 M11 3031298</name>
+      <price>6700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/afc_klapan_v_sbore_nt855_k19_k38_k50_m11_3031298_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/afc_klapan_v_sbore_nt855_k19_k38_k50_m11_3031298_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/afc_klapan_v_sbore_nt855_k19_k38_k50_m11_3031298_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/afc_klapan_v_sbore_nt855_k19_k38_k50_m11_3031298_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/afc_klapan_v_sbore_nt855_k19_k38_k50_m11_3031298_8.jpg</picture>
+      <description>AFC клапан в сборе NT855 K19 K38 K50 M11, арт. 3031298. Выдерживает частые циклы срабатывания и высокое давление. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Правильная работа клапана защищает насосы и цилиндры. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>3031298</vendorCode>
+      <param name="Артикул">3031298</param>
+    </offer>
+    <offer id="2865189309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-shatunnyj-kryshki-shatuna-m16-1-50-95-nta855</url>
+      <name>Болт шатунный крышки шатуна (M16*1,50*95) NTA855 219153</name>
+      <price>730</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/219153_bolt_shatunnyj_kryshki_shatuna_m16h150h95_nta855_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/219153_bolt_shatunnyj_kryshki_shatuna_m16h150h95_nta855_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/219153_bolt_shatunnyj_kryshki_shatuna_m16h150h95_nta855_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/219153_bolt_shatunnyj_kryshki_shatuna_m16h150h95_nta855_6.jpg</picture>
+      <description>Болт шатунный крышки шатуна (M16*1,50*95) NTA855, арт. 219153. Крепёжный элемент, от которого зависит надёжность соединения. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Правильный крепёж помогает избежать самораскручивания и поломок. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>219153</vendorCode>
+      <param name="Артикул">219153</param>
+    </offer>
+    <offer id="2865189509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vkladysh-korennoj-komplekt-0-25-cummins-nta855-s280-nta855-s360-kompl-16-sht</url>
+      <name>Вкладыш коренной комплект 0,25 Cummins NTA855-С280/NTA855-С360, компл (16 шт.) 3801261</name>
+      <price>6289</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/vkladysh_korennoj_komplekt_025_cummins_nta855-s280_nta855-s360_kompl_16_sht_3801261_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vkladysh_korennoj_komplekt_025_cummins_nta855-s280_nta855-s360_kompl_16_sht_3801261_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vkladysh_korennoj_komplekt_025_cummins_nta855-s280_nta855-s360_kompl_16_sht_3801261_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vkladysh_korennoj_komplekt_025_cummins_nta855-s280_nta855-s360_kompl_16_sht_3801261_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vkladysh_korennoj_komplekt_025_cummins_nta855-s280_nta855-s360_kompl_16_sht_3801261_10.jpg</picture>
+      <description>Вкладыш коренной комплект 0,25 Cummins NTA855-С280/NTA855-С360, компл (16 шт.), арт. 3801261. Втулка принимает на себя трение и нагрузку в шарнирном узле, оберегая более дорогие детали. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Недорогая деталь, которая заметно продлевает ресурс всего узла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>3801261</vendorCode>
+      <param name="Артикул">3801261</param>
+    </offer>
+    <offer id="2865189909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/datchik-polozheniya-kolenvala</url>
+      <name>Датчик положения коленвала 4921601</name>
+      <price>2808</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/datchik_polozheniya_kolenvala_4921601_4921602_4002066_3943409_3941966_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_polozheniya_kolenvala_4921601_4921602_4002066_3943409_3941966_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_polozheniya_kolenvala_4921601_4921602_4002066_3943409_3941966_1.jpg</picture>
+      <description>Датчик положения коленвала, арт. 4921601/4921602/4002066/3943409/3941966. Элемент контроля и управления передаёт точные сигналы системе. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Недорогой способ вернуть технике работоспособность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>4921601/4921602/4002066/3943409/3941966</vendorCode>
+      <param name="Артикул">4921601/4921602/4002066/3943409/3941966</param>
+    </offer>
+    <offer id="2865190109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/zaglushka-raspredvala</url>
+      <name>Заглушка распредвала 3011952-20</name>
+      <price>359</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/zaglushka_raspredvala_3011952-20_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zaglushka_raspredvala_3011952-20_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zaglushka_raspredvala_3011952-20_1.jpg</picture>
+      <description>Заглушка распредвала, арт. 3011952-20. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хороший выбор для ремонта и ТО. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3011952-20</vendorCode>
+      <param name="Артикул">3011952-20</param>
+    </offer>
+    <offer id="2865190309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/zaglushka-raspredvala-nta855</url>
+      <name>Заглушка распредвала NTA855 3008530</name>
+      <price>1600</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/zaglushka_raspredvala_nta855_3008530_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zaglushka_raspredvala_nta855_3008530_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zaglushka_raspredvala_nta855_3008530_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zaglushka_raspredvala_nta855_3008530_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zaglushka_raspredvala_nta855_3008530_1.jpg</picture>
+      <description>Заглушка распредвала NTA855, арт. 3008530. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Своевременная замена снижает риск простоя и дорогого ремонта. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>3008530</vendorCode>
+      <param name="Артикул">3008530</param>
+    </offer>
+    <offer id="2865190509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vkladyshi-korennye-dvigatelya-cummins-nta855-s280-nta855-s360-kompl-16-sht</url>
+      <name>Вкладыши коренные двигателя Cummins NTA855-С280/NTA855-С360, компл (16 шт.) STD 3801260</name>
+      <price>6561</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/3801260_3037046_3030221_vkladyshi_korennye_dvigatelya_cummins_nta855-s280_nta855-s360_kompl_16_sht_std_1.jpg</picture>
+      <description>Вкладыши коренные двигателя Cummins NTA855-С280/NTA855-С360, компл (16 шт.) STD, арт. 3801260/3037046/3030221. Снижает люфты и биения в сопряжении. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Замена изношенной втулки вовремя возвращает узлу точность и спасает соседние детали. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>3801260/3037046/3030221</vendorCode>
+      <param name="Артикул">3801260/3037046/3030221</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

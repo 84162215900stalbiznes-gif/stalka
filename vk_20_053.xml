@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346584709" parentId="346582109">XCMG LW500 и ZL50</category>
+      <category id="346584909" parentId="346582109">SEM 655D</category>
+    </categories>
+    <offers>
+    <offer id="2865266509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rele-vyklyuchatelya-massy</url>
+      <name>Реле выключателя массы DK238-24V</name>
+      <price>1750</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/rele_vyklyuchatelya_massy_dk238-24v_5000139_w110024070_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rele_vyklyuchatelya_massy_dk238-24v_5000139_w110024070_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rele_vyklyuchatelya_massy_dk238-24v_5000139_w110024070_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rele_vyklyuchatelya_massy_dk238-24v_5000139_w110024070_1.jpg</picture>
+      <description>Реле выключателя массы, арт. DK238-24V/5000139/W110024070. Стабильные показания помогают оператору вовремя заметить неисправность. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замена вышедшего из строя компонента возвращает полный контроль над машиной. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>DK238-24V/5000139/W110024070</vendorCode>
+      <param name="Артикул">DK238-24V/5000139/W110024070</param>
+    </offer>
+    <offer id="2865266709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-gidrocilindra-povorota-dlya-pogruzchikov-sem-oc-90-45</url>
+      <name>Ремкомплект гидроцилиндра поворота для погрузчиков SEM (OC) (90*45) W054500010B</name>
+      <price>1300</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_gidrocilindra_povorota_dlya_pogruzchikov_sem_oc_90x45_w054500010b_5370292_1.jpg</picture>
+      <description>Ремкомплект гидроцилиндра поворота для погрузчиков SEM (OC) (90*45), арт. W054500010B/5370292. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Недорогая позиция, которая спасает дорогостоящие агрегаты. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>W054500010B/5370292</vendorCode>
+      <param name="Артикул">W054500010B/5370292</param>
+    </offer>
+    <offer id="2865266909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-gidrocilindra-pod-ema-kovsha-sem655d-w05800020</url>
+      <name>Ремкомплект гидроцилиндра подъема ковша SEM655D 5371480</name>
+      <price>3000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_gidrocilindra_podema_kovsha_sem655d_w05800020_5371480_1.jpg</picture>
+      <description>Ремкомплект гидроцилиндра подъема ковша SEM655D, арт. 5371480/W058000020. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хорошо иметь в запасе для плановых ремонтов. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>5371480/W058000020</vendorCode>
+      <param name="Артикул">5371480/W058000020</param>
+    </offer>
+    <offer id="2865267109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-gidrocilindra-pod-ema-strely</url>
+      <name>Ремкомплект гидроцилиндра подъема стрелы W058000020</name>
+      <price>2781</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_gidrocilindra_podema_strely_w058000020_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_gidrocilindra_podema_strely_w058000020_1.jpg</picture>
+      <description>Ремкомплект гидроцилиндра подъема стрелы, арт. W058000020. Уплотнение удерживает смазку внутри узла и защищает от грязи и влаги. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W058000020</vendorCode>
+      <param name="Артикул">W058000020</param>
+    </offer>
+    <offer id="2865267309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-kpp-polnyj-full</url>
+      <name>Ремкомплект КПП 2BS315 (полный) FULL</name>
+      <price>3000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_kpp_polnyj_full_2bs315_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_kpp_polnyj_full_2bs315_4.jpg</picture>
+      <description>Ремкомплект КПП, арт. 2BS315 (полный) FULL. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Недорогая позиция, которая спасает дорогостоящие агрегаты. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>2BS315 (полный) FULL</vendorCode>
+      <param name="Артикул">2BS315 (полный) FULL</param>
+    </offer>
+    <offer id="2865267509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-b95-120-12</url>
+      <name>Сальник B95*120*12 B160410003</name>
+      <price>131</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_b95x120x12_b160410003_4314611_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_b95x120x12_b160410003_4314611_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_b95x120x12_b160410003_4314611_7.jpg</picture>
+      <description>Сальник B95*120*12, арт. B160410003/4314611. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>B160410003/4314611</vendorCode>
+      <param name="Артикул">B160410003/4314611</param>
+    </offer>
+    <offer id="2865267709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-pd80-100-10</url>
+      <name>Сальник PD80*100*10 B160210008</name>
+      <price>250</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_80x100x10_b160210008_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_80x100x10_b160210008_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_80x100x10_b160210008_3.jpg</picture>
+      <description>Сальник PD80*100*10, арт. B160210008. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>B160210008</vendorCode>
+      <param name="Артикул">B160210008</param>
+    </offer>
+    <offer id="2865267909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-160-190-16</url>
+      <name>Сальник 160*190*16 W44000003</name>
+      <price>950</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_160x190x16_w44000003_5217540_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_160x190x16_w44000003_5217540_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_160x190x16_w44000003_5217540_3.jpg</picture>
+      <description>Сальник 160*190*16, арт. W44000003/5217540. Уплотнение удерживает смазку внутри узла и защищает от грязи и влаги. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Недорогая позиция, которая спасает дорогостоящие агрегаты. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>W44000003/5217540</vendorCode>
+      <param name="Артикул">W44000003/5217540</param>
+    </offer>
+    <offer id="2865268109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-70-105-12</url>
+      <name>Сальник 70*105*12</name>
+      <price>288</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/70x105x12_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/70x105x12_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/70x105x12_3.jpg</picture>
+      <description>Сальник 70*105*12. Уплотнение удерживает смазку внутри узла и защищает от грязи и влаги. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Недорогая позиция, которая спасает дорогостоящие агрегаты. Доставка до терминала любой удобной транспортной компании в Благовещенске. Поможем подобрать деталь по артикулу.</description>
+      <vendorCode>70*105*12</vendorCode>
+      <param name="Артикул">70*105*12</param>
+    </offer>
+    <offer id="2865268309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-fbt-80-95-8</url>
+      <name>Сальник FBT 80*95*8 W050000060</name>
+      <price>66</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_fbt_80958_w050000060_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_fbt_80958_w050000060_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_fbt_80958_w050000060_3.jpg</picture>
+      <description>Сальник FBT 80*95*8, арт. W050000060. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хорошо иметь в запасе для плановых ремонтов. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>W050000060</vendorCode>
+      <param name="Артикул">W050000060</param>
+    </offer>
+    <offer id="2865268509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-sg-70-95-12</url>
+      <name>Сальник SG (70*95*12) В160240003</name>
+      <price>190</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/v160240003_70x95x12_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/v160240003_70x95x12_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/v160240003_70x95x12_2.jpg</picture>
+      <description>Сальник SG (70*95*12), арт. В160240003. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>В160240003</vendorCode>
+      <param name="Артикул">В160240003</param>
+    </offer>
+    <offer id="2865268709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/sidene-operatora-sem655d</url>
+      <name>Сиденье оператора SEM655D Z52718024 5228131 (посадочное 26х28см)</name>
+      <price>28400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/sidene_operatora_sem655d_z52718024_5228131_posadochnoe_26h28sm_2.jpg</picture>
+      <description>Сиденье оператора SEM655D Z52718024 5228131 (посадочное 26х28см), арт. Z52718024/5228131. Деталь кабины повышает безопасность и комфорт оператора. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший способ обновить кабину без дорогостоящего ремонта. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>Z52718024/5228131</vendorCode>
+      <param name="Артикул">Z52718024/5228131</param>
+    </offer>
+    <offer id="2865268909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kryshka-radiatora-sem-650b</url>
+      <name>Крышка радиатора SEM 650B W219900101В</name>
+      <price>850</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/kryshka_radiatora_sem_650b_w219900101v_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_radiatora_sem_650b_w219900101v_1.jpg</picture>
+      <description>Крышка радиатора SEM 650B, арт. W219900101В. Прочная крышка надёжно удерживает смазку и обеспечивает герметичность. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замените при трещинах и деформации, чтобы сохранить герметичность узла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W219900101В</vendorCode>
+      <param name="Артикул">W219900101В</param>
+    </offer>
+    <offer id="2865269109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/radiator-ohlazhdeniya-sem-655d</url>
+      <name>Радиатор охлаждения SEM 655D W222500000B</name>
+      <price>89000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/radiator_ohlazhdeniya_sem_655d_s_diffuzorom_w222500000b_650b-i_2.png</picture>
+      <picture>https://stalbiznes.ru/d/radiator_ohlazhdeniya_sem_655d_s_diffuzorom_w222500000b_650b-i_1.png</picture>
+      <description>Радиатор охлаждения SEM 655D, арт. W222500000B 650B-I. Элемент системы охлаждения поддерживает рабочую температуру двигателя и гидравлики. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Чистая и исправная система охлаждения экономит ресурс двигателя. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>W222500000B 650B-I</vendorCode>
+      <param name="Артикул">W222500000B 650B-I</param>
+    </offer>
+    <offer id="2865269709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/indikator-urovnya-topliva-l150</url>
+      <name>Индикатор уровня топлива L150 W110021284</name>
+      <price>619</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/indikator_urovnya_topliva_l150_w110021284_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/indikator_urovnya_topliva_l150_w110021284_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/indikator_urovnya_topliva_l150_w110021284_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/indikator_urovnya_topliva_l150_w110021284_1.jpg</picture>
+      <description>Индикатор уровня топлива L150, арт. W110021284. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта и ТО. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>W110021284</vendorCode>
+      <param name="Артикул">W110021284</param>
+    </offer>
+    <offer id="2865269909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/baraban-stoyanochnogo-tormoza-v-sbore-sem650</url>
+      <name>Барабан стояночного тормоза в сборе SEM650 W08020000</name>
+      <price>15500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/baraban_stoyanochnogo_tormoza_v_sbore_sem650_w08020000_5386678_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/baraban_stoyanochnogo_tormoza_v_sbore_sem650_w08020000_5386678_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/baraban_stoyanochnogo_tormoza_v_sbore_sem650_w08020000_5386678_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/baraban_stoyanochnogo_tormoza_v_sbore_sem650_w08020000_5386678_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/baraban_stoyanochnogo_tormoza_v_sbore_sem650_w08020000_5386678_4.jpg</picture>
+      <description>Барабан стояночного тормоза в сборе SEM650, арт. W08020000/5386678. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта и ТО. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W08020000/5386678</vendorCode>
+      <param name="Артикул">W08020000/5386678</param>
+    </offer>
+    <offer id="2865270109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/glavnyj-tormoznoj-cilindr-baklusha-pgu-sem655d-sg509-3510002</url>
+      <name>Главный тормозной цилиндр (баклуша, ПГУ) SEM655D SG509-3510002 W085000000</name>
+      <price>5500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/pgu_lw300f_korotkij_shtok_800901152_9329462_xm-60c_xm60c_xz60_xz-6_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/pgu_lw300f_korotkij_shtok_800901152_9329462_xm-60c_xm60c_xz60_xz-6_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/pgu_lw300f_korotkij_shtok_800901152_9329462_xm-60c_xm60c_xz60_xz-6_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/pgu_lw300f_korotkij_shtok_800901152_9329462_xm-60c_xm60c_xz60_xz-6_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/pgu_lw300f_korotkij_shtok_800901152_9329462_xm-60c_xm60c_xz60_xz-6_5.jpg</picture>
+      <description>Главный тормозной цилиндр (баклуша, ПГУ) SEM655D SG509-3510002, арт. W085000000 5217528 XM60-3510002. Агрегат или деталь двигателя и силовой установки обеспечивает стабильную работу машины. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена возвращает технике мощность и надёжность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W085000000 5217528 XM60-3510002</vendorCode>
+      <param name="Артикул">W085000000 5217528 XM60-3510002</param>
+    </offer>
+    <offer id="2865270509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/separator-vodo-maslyannyj-vlagootdelitel-klapan-vlagootdelitelya</url>
+      <name>Сепаратор водо-масляный (влагоотделитель) Клапан влагоотделителя W110000160</name>
+      <price>2566</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/separator_vodo-maslyannyj_vlagootdelitel_klapan_vlagootdelitelya_w110000160_5217534_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/separator_vodo-maslyannyj_vlagootdelitel_klapan_vlagootdelitelya_w110000160_5217534_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/separator_vodo-maslyannyj_vlagootdelitel_klapan_vlagootdelitelya_w110000160_5217534_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/separator_vodo-maslyannyj_vlagootdelitel_klapan_vlagootdelitelya_w110000160_5217534_1.jpg</picture>
+      <description>Сепаратор водо-маслянный (влагоотделитель) Клапан влагоотделителя, арт. W110000160 5217534. Выдерживает частые циклы срабатывания и высокое давление. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Правильная работа клапана защищает насосы и цилиндры. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W110000160 5217534</vendorCode>
+      <param name="Артикул">W110000160 5217534</param>
+    </offer>
+    <offer id="2865270709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolodka-tormoznaya-xcmg-zl30g-zl50g-polumesyac-860115230-w080200010-z6205906000</url>
+      <name>Колодка тормозная XCMG ZL30G/ZL50G (полумесяц) 860115230/W080200010/Z6205906000 75700432A-1</name>
+      <price>350</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/kolodka_tormoznaya_xcmg_zl30g_zl50g_polumesyac_860115230_w080200010_z6205906000_original_75700432a-1_75700435_7570046_092317.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolodka_tormoznaya_xcmg_zl30g_zl50g_polumesyac_860115230_w080200010_z6205906000_original_75700432a-1_75700435_7570046_396142.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolodka_tormoznaya_xcmg_zl30g_zl50g_polumesyac_860115230_w080200010_z6205906000_original_75700432a-1_75700435_7570046_125277.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolodka_tormoznaya_xcmg_zl30g_zl50g_polumesyac_860115230_w080200010_z6205906000_original_75700432a-1_75700435_7570046_310235.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolodka_tormoznaya_xcmg_zl30g_zl50g_polumesyac_860115230_w080200010_z6205906000_original_75700432a-1_75700435_7570046_739201.jpg</picture>
+      <description>Колодка тормозная XCMG ZL30G/ZL50G (полумесяц) 860115230/W080200010/Z6205906000, арт. 75700432A-1/75700435/75700463/5271992. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта и ТО. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>75700432A-1/75700435/75700463/5271992</vendorCode>
+      <param name="Артикул">75700432A-1/75700435/75700463/5271992</param>
+    </offer>
+    <offer id="2865270909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/porshen-supporta</url>
+      <name>Поршень суппорта 40x75 W041400661</name>
+      <price>450</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/porshen_supporta_40x75_w041400661_z6205905500_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_supporta_40x75_w041400661_z6205905500_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_supporta_40x75_w041400661_z6205905500_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_supporta_40x75_w041400661_z6205905500_1.jpg</picture>
+      <description>Поршень суппорта 40x75, арт. W041400661/Z6205905500/5272028. Точная сборка и качественные материалы рассчитаны на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта с расчётом на долгий ресурс. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W041400661/Z6205905500/5272028</vendorCode>
+      <param name="Артикул">W041400661/Z6205905500/5272028</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

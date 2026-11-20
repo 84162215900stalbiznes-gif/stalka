@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346584709" parentId="346582109">XCMG LW500 и ZL50</category>
+    </categories>
+    <offers>
+    <offer id="2865275709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-palca-verhnego-sochleneniya-lw500f-m12-30</url>
+      <name>Болт пальца верхнего сочленения LW500F (M12*30) 805000716</name>
+      <price>75</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/805000716_bolt_palca_verhnego_sochleneniya_lw500f_m12x30_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/805000716_bolt_palca_verhnego_sochleneniya_lw500f_m12x30_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/805000716_bolt_palca_verhnego_sochleneniya_lw500f_m12x30_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/805000716_bolt_palca_verhnego_sochleneniya_lw500f_m12x30_2.jpg</picture>
+      <description>Болт пальца верхнего сочленения LW500F (M12*30), арт. 805000716. Крепёжный элемент, от которого зависит надёжность соединения. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Замените изношенный или деформированный крепёж при ремонте, чтобы не рисковать узлом. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>805000716</vendorCode>
+      <param name="Артикул">805000716</param>
+    </offer>
+    <offer id="2865275909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-sochleneniya-lw500fn-m16-50</url>
+      <name>Болт сочленения LW500FN (M16*50) 805000028</name>
+      <price>58</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/805000028_gb_t5783-2000_bolt_sochleneniya_lw500fn_m16h50_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/805000028_gb_t5783-2000_bolt_sochleneniya_lw500fn_m16h50_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/805000028_gb_t5783-2000_bolt_sochleneniya_lw500fn_m16h50_4.jpg</picture>
+      <description>Болт сочленения LW500FN (M16*50), арт. 805000028/GB/T5783-2000. Прочный крепёж рассчитан на высокие нагрузки спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Мелочь, которую удобно заказать вместе с основной деталью. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>805000028/GB/T5783-2000</vendorCode>
+      <param name="Артикул">805000028/GB/T5783-2000</param>
+    </offer>
+    <offer id="2865276309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-gajka-zuba-zl50g-lw500fn-sem655d-m20-80</url>
+      <name>Болт+гайка зуба ZL50G/LW500FN/SEM655D M20*80 805002221+805200052</name>
+      <price>100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/boltgajka_zuba_zl50g_lw500fn_sem655d_b040432080b050332018_m20x80_805002221805200052_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_zuba_zl50g_lw500fn_sem655d_b040432080b050332018_m20x80_805002221805200052_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_zuba_zl50g_lw500fn_sem655d_b040432080b050332018_m20x80_805002221805200052_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_zuba_zl50g_lw500fn_sem655d_b040432080b050332018_m20x80_805002221805200052_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_zuba_zl50g_lw500fn_sem655d_b040432080b050332018_m20x80_805002221805200052_5.jpg</picture>
+      <description>Болт+гайка зуба ZL50G/LW500FN/SEM655D M20*80, арт. 805002221+805200052 (B040432080+B050332018) ORIGINAL. Прочный крепёж рассчитан на высокие нагрузки спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Замените изношенный или деформированный крепёж при ремонте, чтобы не рисковать узлом. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>805002221+805200052 (B040432080+B050332018) ORIGINAL</vendorCode>
+      <param name="Артикул">805002221+805200052 (B040432080+B050332018) ORIGINAL</param>
+    </offer>
+    <offer id="2865276509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-gajka-krepleniya-zadnego-mosta-k-rame-lw500fn</url>
+      <name>Болт+гайка крепления заднего моста к раме LW500FN 805004628+805201526</name>
+      <price>1040</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/boltgajka_krepleniya_zadnego_mosta_k_rame_lw500fn_805004628805201526_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_krepleniya_zadnego_mosta_k_rame_lw500fn_805004628805201526_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_krepleniya_zadnego_mosta_k_rame_lw500fn_805004628805201526_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_krepleniya_zadnego_mosta_k_rame_lw500fn_805004628805201526_1.jpg</picture>
+      <description>Болт+гайка крепления заднего моста к раме LW500FN, арт. 805004628+805201526. Крепёж надёжно фиксирует узлы и не ослабевает под вибрацией. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Мелочь, которую удобно заказать вместе с основной деталью. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>805004628+805201526</vendorCode>
+      <param name="Артикул">805004628+805201526</param>
+    </offer>
+    <offer id="2865276709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-kardannyj-zadnego-mosta-lw500fn-3-2</url>
+      <name>Вал карданный заднего моста LW500FN Длина 420мм Фланец круг 6 отверстий-Крестовина 251805364</name>
+      <price>12100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/val_kardannyj_zadnego_mosta_lw500fn32_251805364_251808388_dlinna_420mm_flanec_krug_6_otverstij_diametr_150mm_posadochnoe_80h.jpg</picture>
+      <description>Вал карданный заднего моста LW500FN Длинна 420мм Фланец круг 6 отверстий (Диаметр 150мм, Посадочное 80х95мм)-Крестовина (Т150), арт. 251805364/251808388. Прочная конструкция рассчитана на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Хороший выбор для ремонта трансмиссии с расчётом на долгий ресурс. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>251805364/251808388</vendorCode>
+      <param name="Артикул">251805364/251808388</param>
+    </offer>
+    <offer id="2865276909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-kardannyj-perednij-lw500fn</url>
+      <name>Вал карданный передний LW500FN ZL50FV Длина 1030мм Фланец круг 6 отв.-Фланец круг 8отв. 251805363</name>
+      <price>16400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/val_kardannyj_perednij_251805363_251808390_lw500fn_zl50fv_dlinna_1030mm_flanec_krug_6_otv_diametr_150_posadochnoe_80h95mm-f.jpg</picture>
+      <description>Вал карданный передний LW500FN ZL50FV Длинна 1030мм Фланец круг 6 отв. (Диаметр 150, Посадочное 80х95мм)-Фланец круг 8отв. (Диаметр 180мм, Расстояние отв. 60мм), арт. 251805363/251808390. Точная обработка обеспечивает правильное зацепление и плавный ход. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Замена изношенных деталей предотвращает дорогой ремонт агрегата. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>251805363/251808390</vendorCode>
+      <param name="Артикул">251805363/251808390</param>
+    </offer>
+    <offer id="2865277309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-130-150-122</url>
+      <name>Втулка (130*150*122) 9321669</name>
+      <price>1800</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_130x150x122_9321669_252100391_252112051_z5g_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_130x150x122_9321669_252100391_252112051_z5g_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_130x150x122_9321669_252100391_252112051_z5g_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_130x150x122_9321669_252100391_252112051_z5g_1.jpg</picture>
+      <description>Втулка (130*150*122), арт. 9321669/252100391/252112051/Z5G.8-2. Втулка принимает на себя трение и нагрузку в шарнирном узле, оберегая более дорогие детали. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Недорогая деталь, которая заметно продлевает ресурс всего узла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>9321669/252100391/252112051/Z5G.8-2</vendorCode>
+      <param name="Артикул">9321669/252100391/252112051/Z5G.8-2</param>
+    </offer>
+    <offer id="2865277709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-lw500f-50-65-70</url>
+      <name>Втулка LW500F (50*65*70) 250200493</name>
+      <price>730</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_lw500f_50x65x70_250200493_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_lw500f_50x65x70_250200493_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_lw500f_50x65x70_250200493_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_lw500f_50x65x70_250200493_1.jpg</picture>
+      <description>Втулка LW500F (50*65*70), арт. 250200493. Снижает люфты и биения в сопряжении. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Хороший выбор для ремонта и планового обслуживания. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>250200493</vendorCode>
+      <param name="Артикул">250200493</param>
+    </offer>
+    <offer id="2865278309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-kovsha-lw500fn-90-70-90</url>
+      <name>Втулка ковша LW500FN (90*70*90) 252100390</name>
+      <price>1470</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_kovsha_lw500fn_90x70x90_252100390_z5g8-1_9321668_zl50g2-11000-8_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_kovsha_lw500fn_90x70x90_252100390_z5g8-1_9321668_zl50g2-11000-8_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_kovsha_lw500fn_90x70x90_252100390_z5g8-1_9321668_zl50g2-11000-8_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_kovsha_lw500fn_90x70x90_252100390_z5g8-1_9321668_zl50g2-11000-8_1.jpg</picture>
+      <description>Втулка ковша LW500FN (90*70*90), арт. 252100390/Z5G.8-1/9321668/ZL50G2-11000-8. Снижает люфты и биения в сопряжении. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Недорогая деталь, которая заметно продлевает ресурс всего узла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>252100390/Z5G.8-1/9321668/ZL50G2-11000-8</vendorCode>
+      <param name="Артикул">252100390/Z5G.8-1/9321668/ZL50G2-11000-8</param>
+    </offer>
+    <offer id="2865278509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-kovsha-strely-lw500f-80-100-90</url>
+      <name>Втулка ковша/стрелы LW500F (80*100*90) 252108866</name>
+      <price>960</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_kovsha_strely_lw500f_80x100x90_252108866_z5g8-6a_252100395_252112094_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_kovsha_strely_lw500f_80x100x90_252108866_z5g8-6a_252100395_252112094_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_kovsha_strely_lw500f_80x100x90_252108866_z5g8-6a_252100395_252112094_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_kovsha_strely_lw500f_80x100x90_252108866_z5g8-6a_252100395_252112094_1.jpg</picture>
+      <description>Втулка ковша/стрелы LW500F (80*100*90), арт. 252108866/Z5G.8-6A/252100395/252112094. Снижает люфты и биения в сопряжении. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Недорогая деталь, которая заметно продлевает ресурс всего узла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>252108866/Z5G.8-6A/252100395/252112094</vendorCode>
+      <param name="Артикул">252108866/Z5G.8-6A/252100395/252112094</param>
+    </offer>
+    <offer id="2865278709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-palca-koromysla-xcmg-lw500-zl50g-150-130-122</url>
+      <name>Втулка пальца коромысла XCMG LW500/ZL50G (150*130*122) 252110304</name>
+      <price>1601</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_palca_koromysla_xcmg_lw500_zl50g_150x130x122_252110304_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_palca_koromysla_xcmg_lw500_zl50g_150x130x122_252110304_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_palca_koromysla_xcmg_lw500_zl50g_150x130x122_252110304_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_palca_koromysla_xcmg_lw500_zl50g_150x130x122_252110304_1.jpg</picture>
+      <description>Втулка пальца коромысла XCMG LW500/ZL50G (150*130*122), арт. 252110304/9321669/252100391/252112051/Z5G.8-2. Износостойкая деталь обеспечивает плавный ход и точную посадку в узле. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Хороший выбор для ремонта и планового обслуживания. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>252110304/9321669/252100391/252112051/Z5G.8-2</vendorCode>
+      <param name="Артикул">252110304/9321669/252100391/252112051/Z5G.8-2</param>
+    </offer>
+    <offer id="2865278909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-palca-strela-rama-lw500fn-100-80-120</url>
+      <name>Втулка пальца стрела-рама LW500FN (100*80*120) 252904529</name>
+      <price>1147</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_palca_strela-rama_lw500fn_100x80x120_252904529_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_palca_strela-rama_lw500fn_100x80x120_252904529_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_palca_strela-rama_lw500fn_100x80x120_252904529_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_palca_strela-rama_lw500fn_100x80x120_252904529_1.jpg</picture>
+      <description>Втулка пальца стрела-рама LW500FN (100*80*120), арт. 252904529/Z5B05700100. Износостойкая деталь обеспечивает плавный ход и точную посадку в узле. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Недорогая деталь, которая заметно продлевает ресурс всего узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>252904529/Z5B05700100</vendorCode>
+      <param name="Артикул">252904529/Z5B05700100</param>
+    </offer>
+    <offer id="2865279309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-sochleneniya-ramy-verhnyaya-lw500f-100-85-32</url>
+      <name>Втулка сочленения рамы верхняя LW500F (100*85*32) 252900355</name>
+      <price>720</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_sochleneniya_ramy_verhnyaya_lw500f_100x85x33_252900355_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_sochleneniya_ramy_verhnyaya_lw500f_100x85x33_252900355_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_sochleneniya_ramy_verhnyaya_lw500f_100x85x33_252900355_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_sochleneniya_ramy_verhnyaya_lw500f_100x85x33_252900355_1.jpg</picture>
+      <description>Втулка сочленения рамы верхняя LW500F (100*85*32), арт. 252900355. Втулка принимает на себя трение и нагрузку в шарнирном узле, оберегая более дорогие детали. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Замена изношенной втулки вовремя возвращает узлу точность и спасает соседние детали. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>252900355</vendorCode>
+      <param name="Артикул">252900355</param>
+    </offer>
+    <offer id="2865279509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-sochleneniya-ramy-nizhnyaya-lw500f-100-85-53</url>
+      <name>Втулка сочленения рамы нижняя LW500F (100*85*53) 252900352</name>
+      <price>800</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_sochleneniya_ramy_nizhnyaya_lw500f_100x85x53_252900352_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_sochleneniya_ramy_nizhnyaya_lw500f_100x85x53_252900352_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_sochleneniya_ramy_nizhnyaya_lw500f_100x85x53_252900352_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_sochleneniya_ramy_nizhnyaya_lw500f_100x85x53_252900352_1.jpg</picture>
+      <description>Втулка сочленения рамы нижняя LW500F (100*85*53), арт. 252900352. Снижает люфты и биения в сопряжении. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Хороший выбор для ремонта и планового обслуживания. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>252900352</vendorCode>
+      <param name="Артикул">252900352</param>
+    </offer>
+    <offer id="2865279909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gidrocilindr-povorota-pravyj</url>
+      <name>Гидроцилиндр поворота правый ZL50E.7.2.3B</name>
+      <price>19900</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/zl50e723b_803004308_gidrocilindr_povorota_pravyj_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zl50e723b_803004308_gidrocilindr_povorota_pravyj_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zl50e723b_803004308_gidrocilindr_povorota_pravyj_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zl50e723b_803004308_gidrocilindr_povorota_pravyj_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zl50e723b_803004308_gidrocilindr_povorota_pravyj_8.jpg</picture>
+      <description>Гидроцилиндр поворота правый, арт. ZL50E.7.2.3B/803004308. Надёжный узел гидравлики для подъёма, наклона и поворота. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Замена при подтёках масла и потере усилия возвращает технике мощность и точность управления. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ZL50E.7.2.3B/803004308</vendorCode>
+      <param name="Артикул">ZL50E.7.2.3B/803004308</param>
+    </offer>
+    <offer id="2865280109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gidrocilindr-rulevogo-upravleniya-levyj-zl50g</url>
+      <name>Гидроцилиндр рулевого управления левый ZL50G ZL50E.7.2.3B</name>
+      <price>19900</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/zl50e723b_803004309_gidrocilindr_rulevogo_upravleniya_levyj_zl50g_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zl50e723b_803004309_gidrocilindr_rulevogo_upravleniya_levyj_zl50g_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zl50e723b_803004309_gidrocilindr_rulevogo_upravleniya_levyj_zl50g_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zl50e723b_803004309_gidrocilindr_rulevogo_upravleniya_levyj_zl50g_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zl50e723b_803004309_gidrocilindr_rulevogo_upravleniya_levyj_zl50g_1.jpg</picture>
+      <description>Гидроцилиндр рулевого управления левый ZL50G, арт. ZL50E.7.2.3B/803004309. Надёжный узел гидравлики для подъёма, наклона и поворота. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Своевременная замена цилиндра защищает насос и распределитель от перегрузок. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ZL50E.7.2.3B/803004309</vendorCode>
+      <param name="Артикул">ZL50E.7.2.3B/803004309</param>
+    </offer>
+    <offer id="2865280309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/glavnyj-tormoznoj-cilindr-baklusha-pgu-lw500fn-dlinnyj-shtok</url>
+      <name>Главный тормозной цилиндр (баклуша) ПГУ LW500FN длинный шток 251805748</name>
+      <price>5400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/glavnyj_tormoznoj_cilindr_baklusha_pgu_lw500fn_dlinnyj_shtok_251805748_800901159_xz50k-3510002_4120000675_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/glavnyj_tormoznoj_cilindr_baklusha_pgu_lw500fn_dlinnyj_shtok_251805748_800901159_xz50k-3510002_4120000675_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/glavnyj_tormoznoj_cilindr_baklusha_pgu_lw500fn_dlinnyj_shtok_251805748_800901159_xz50k-3510002_4120000675_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/glavnyj_tormoznoj_cilindr_baklusha_pgu_lw500fn_dlinnyj_shtok_251805748_800901159_xz50k-3510002_4120000675_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/glavnyj_tormoznoj_cilindr_baklusha_pgu_lw500fn_dlinnyj_shtok_251805748_800901159_xz50k-3510002_4120000675_6.jpg</picture>
+      <description>Главный тормозной цилиндр (баклуша) ПГУ LW500FN длинный шток, арт. 251805748/800901159/XZ50K-3510002/4120000675. Точная сборка и качественные материалы рассчитаны на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Своевременная замена возвращает технике мощность и надёжность. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>251805748/800901159/XZ50K-3510002/4120000675</vendorCode>
+      <param name="Артикул">251805748/800901159/XZ50K-3510002/4120000675</param>
+    </offer>
+    <offer id="2865280509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/dzhojstik-upravleniya-gidrosistemoj-xcmg-dxs-00</url>
+      <name>Джойстик управления гидросистемой XCMG DXS-00 803004120</name>
+      <price>22500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/dzhojstik_upravleniya_gidrosistemoj_xcmg_dxs-00_803004120_4120000000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/dzhojstik_upravleniya_gidrosistemoj_xcmg_dxs-00_803004120_4120000000_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/dzhojstik_upravleniya_gidrosistemoj_xcmg_dxs-00_803004120_4120000000_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/dzhojstik_upravleniya_gidrosistemoj_xcmg_dxs-00_803004120_4120000000_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/dzhojstik_upravleniya_gidrosistemoj_xcmg_dxs-00_803004120_4120000000_8.jpg</picture>
+      <description>Джойстик управления гидросистемой XCMG DXS-00, арт. 803004120/4120002027. Надёжный компонент обеспечивает корректную работу узла. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Замена вышедшего из строя компонента возвращает полный контроль над машиной. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>803004120/4120002027</vendorCode>
+      <param name="Артикул">803004120/4120002027</param>
+    </offer>
+    <offer id="2865281109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/zub-kovsha-bokovoj-levyj-zl50g-lw500f</url>
+      <name>Зуб ковша боковой левый ZL50G/LW500F 252101811</name>
+      <price>3450</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_bokovoj_levyj_zl50g_lw500f_252101811_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_bokovoj_levyj_zl50g_lw500f_252101811_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_bokovoj_levyj_zl50g_lw500f_252101811_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_bokovoj_levyj_zl50g_lw500f_252101811_1.jpg</picture>
+      <description>Зуб ковша боковой левый ZL50G/LW500F, арт. 252101811. Рабочий элемент принимает на себя износ при резании и копании грунта. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Рекомендуем менять комплектом для равномерного износа. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>252101811</vendorCode>
+      <param name="Артикул">252101811</param>
+    </offer>
+    <offer id="2865281309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/zub-kovsha-bokovoj-pravyj-zl50g-lw500f</url>
+      <name>Зуб ковша боковой правый ZL50G/LW500F 252101812</name>
+      <price>3450</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_bokovoj_pravyj_zl50g_lw500f_252101812_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_bokovoj_pravyj_zl50g_lw500f_252101812_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_bokovoj_pravyj_zl50g_lw500f_252101812_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_bokovoj_pravyj_zl50g_lw500f_252101812_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_bokovoj_pravyj_zl50g_lw500f_252101812_1.jpg</picture>
+      <description>Зуб ковша боковой правый ZL50G/LW500F, арт. 252101812. Деталь, которая определяет эффективность навесного оборудования. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Свежие режущие элементы повышают производительность и снижают расход топлива. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>252101812</vendorCode>
+      <param name="Артикул">252101812</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

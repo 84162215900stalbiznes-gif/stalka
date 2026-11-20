@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865137909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-turbiny</url>
+      <name>Вал турбины 154-13-51650</name>
+      <price>4575</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_turbiny_154-13-51650_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_turbiny_154-13-51650_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_turbiny_154-13-51650_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_turbiny_154-13-51650_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_turbiny_154-13-51650_4.jpg</picture>
+      <description>Вал турбины, арт. 154-13-51650. Вал турбины передаёт крутящий момент от турбины гидротрансформатора на коробку передач. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Износ шлицев даёт потерю тяги и стук, а замена вовремя защищает остальные детали. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>154-13-51650</vendorCode>
+      <param name="Артикул">154-13-51650</param>
+    </offer>
+    <offer id="2865138109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/venec-zubchatyj</url>
+      <name>Венец зубчатый 16Y-15-00029</name>
+      <price>13584</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/venec_zubchatyj_16y-15-00029_1.jpg</picture>
+      <description>Венец зубчатый, арт. 16Y-15-00029. Зубчатый венец вращается вместе с сателлитами и передаёт нагрузку в планетарном механизме. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Выкрошенные зубья — повод для замены, чтобы не повредить сателлиты. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-15-00029</vendorCode>
+      <param name="Артикул">16Y-15-00029</param>
+    </offer>
+    <offer id="2865138309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/venec-shesternya</url>
+      <name>Венец/шестерня 154-15-32610</name>
+      <price>13899</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/venec_shesternya_154-15-32610_1.jpg</picture>
+      <description>Венец/шестерня, арт. 154-15-32610. Зубчатый венец вращается вместе с сателлитами и передаёт нагрузку в планетарном механизме. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Выкрошенные зубья — повод для замены, чтобы не повредить сателлиты. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>154-15-32610</vendorCode>
+      <param name="Артикул">154-15-32610</param>
+    </offer>
+    <offer id="2865138509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/venec-shesternya-v-kpp-na-shantui-sd22</url>
+      <name>Венец/шестерня в КПП на SHANTUI SD22 155-15-12620</name>
+      <price>11404</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/venec_shesternya_v_kpp_sd22_155-15-12620_1.jpg</picture>
+      <description>Венец/шестерня в КПП на SHANTUI SD22, арт. 155-15-12620. Зубчатый венец вращается вместе с сателлитами и передаёт нагрузку в планетарном механизме. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Выкрошенные зубья — повод для замены, чтобы не повредить сателлиты. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>155-15-12620</vendorCode>
+      <param name="Артикул">155-15-12620</param>
+    </offer>
+    <offer id="2865139109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gidrotransformator-cyj380-sd16</url>
+      <name>Гидротрансформатор (CYJ380) SD16 16Y-11-00000</name>
+      <price>131400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/16y-11-00000_gidrotransformator_cyj380_sd16_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-11-00000_gidrotransformator_cyj380_sd16_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-11-00000_gidrotransformator_cyj380_sd16_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-11-00000_gidrotransformator_cyj380_sd16_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-11-00000_gidrotransformator_cyj380_sd16_1.jpg</picture>
+      <description>Гидротрансформатор (CYJ380) SD16, арт. 16Y-11-00000. Гидротрансформатор в сборе плавно передаёт и преобразует крутящий момент от двигателя на коробку передач. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Исправный гидротрансформатор — это уверенная тяга, плавный старт и нормальная температура масла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-11-00000</vendorCode>
+      <param name="Артикул">16Y-11-00000</param>
+    </offer>
+    <offer id="2865139309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/disk-vedushchij-v</url>
+      <name>Диск ведущий (В) 16Y-16-00011</name>
+      <price>946</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/disk_vedushchij_v_16y-16-00011_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/disk_vedushchij_v_16y-16-00011_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/disk_vedushchij_v_16y-16-00011_5.jpg</picture>
+      <description>Диск ведущий (В), арт. 16Y-16-00011. Диск фрикциона создаёт сцепление при включении передачи и передаёт крутящий момент. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Изношенные диски дают пробуксовку и нагрев, поэтому замену лучше делать комплектом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-16-00011</vendorCode>
+      <param name="Артикул">16Y-16-00011</param>
+    </offer>
+    <offer id="2865139509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/disk-nazhimnoj</url>
+      <name>Диск нажимной 16Y-16-01002</name>
+      <price>4820</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/disk_nazhimnoj_16y-16-01002_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/disk_nazhimnoj_16y-16-01002_1.jpg</picture>
+      <description>Диск нажимной, арт. 16Y-16-01002. Диск фрикциона создаёт сцепление при включении передачи и передаёт крутящий момент. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Изношенные диски дают пробуксовку и нагрев, поэтому замену лучше делать комплектом. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-16-01002</vendorCode>
+      <param name="Артикул">16Y-16-01002</param>
+    </offer>
+    <offer id="2865139709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/disk-frikciona</url>
+      <name>Диск фрикциона 16Y-16-02000</name>
+      <price>2005</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/disk_frikciona_16y-16-02000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/disk_frikciona_16y-16-02000_1.jpg</picture>
+      <description>Диск фрикциона, арт. 16Y-16-02000. Диск фрикциона создаёт сцепление при включении передачи и передаёт крутящий момент. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Изношенные диски дают пробуксовку и нагрев, поэтому замену лучше делать комплектом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-16-02000</vendorCode>
+      <param name="Артикул">16Y-16-02000</param>
+    </offer>
+    <offer id="2865139909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/disk-frikcionnyj-a</url>
+      <name>Диск фрикционный А 16Y-16-00010</name>
+      <price>1600</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/disk_frikcionnyj_a_16y-16-00010_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/disk_frikcionnyj_a_16y-16-00010_1.jpg</picture>
+      <description>Диск фрикционный А, арт. 16Y-16-00010. Диск фрикциона создаёт сцепление при включении передачи и передаёт крутящий момент. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Изношенные диски дают пробуксовку и нагрев, поэтому замену лучше делать комплектом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-16-00010</vendorCode>
+      <param name="Артикул">16Y-16-00010</param>
+    </offer>
+    <offer id="2865140109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/disk-frikcionnyj-v-kpp</url>
+      <name>Диск фрикционный в КПП 16Y-15-00041</name>
+      <price>1741</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/disk_frikcionnyj_v_kpp_16y-15-00041_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/disk_frikcionnyj_v_kpp_16y-15-00041_1.jpg</picture>
+      <description>Диск фрикционный в КПП, арт. 16Y-15-00041. Диск фрикциона создаёт сцепление при включении передачи и передаёт крутящий момент. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Изношенные диски дают пробуксовку и нагрев, поэтому замену лучше делать комплектом. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-15-00041</vendorCode>
+      <param name="Артикул">16Y-15-00041</param>
+    </offer>
+    <offer id="2865140309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/disk-frikcionnyj-kpp-sd22-32</url>
+      <name>Диск фрикционный КПП sd22/32 16Y-15-09000</name>
+      <price>2730</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/disk_frikcionnyj_kpp_sd22-32_16y-15-09000_154-15-12715_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/disk_frikcionnyj_kpp_sd22-32_16y-15-09000_154-15-12715_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/disk_frikcionnyj_kpp_sd22-32_16y-15-09000_154-15-12715_1.jpg</picture>
+      <description>Диск фрикционный КПП sd22/32, арт. 16Y-15-09000/154-15-12715. Диск фрикциона создаёт сцепление при включении передачи и передаёт крутящий момент. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22 / SD32. Изношенные диски дают пробуксовку и нагрев, поэтому замену лучше делать комплектом. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-15-09000/154-15-12715</vendorCode>
+      <param name="Артикул">16Y-15-09000/154-15-12715</param>
+    </offer>
+    <offer id="2865140509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/doukon-bolshoj-komplekt-na-storonu-2-metall-2-kolco-rezinovoe</url>
+      <name>Доукон большой (комплект на сторону 2 металл+2 кольцо резиновое) 16Y-18-00034+16Y-18-00035</name>
+      <price>3110</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/doukon_bolshoj_komplekt_na_storonu_2_metall2_kolco_rezinovoe_16y-18-0003416y-18-00035_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/doukon_bolshoj_komplekt_na_storonu_2_metall2_kolco_rezinovoe_16y-18-0003416y-18-00035_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/doukon_bolshoj_komplekt_na_storonu_2_metall2_kolco_rezinovoe_16y-18-0003416y-18-00035_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/doukon_bolshoj_komplekt_na_storonu_2_metall2_kolco_rezinovoe_16y-18-0003416y-18-00035_6.jpg</picture>
+      <description>Доукон большой (комплект на сторону 2 металл+2 кольцо резиновое), арт. 16Y-18-00034+16Y-18-00035. Комплект плавающего уплотнения (доукон) герметизирует вращающийся узел и удерживает масло внутри. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Сальник доукон работает в абразивной среде, поэтому изношенное уплотнение нужно менять, пока не пострадали подшипники. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-18-00034+16Y-18-00035</vendorCode>
+      <param name="Артикул">16Y-18-00034+16Y-18-00035</param>
+    </offer>
+    <offer id="2865140709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/doukon-malyj</url>
+      <name>Доукон малый 0А21022</name>
+      <price>2600</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/doukon_malyj_0a21022_0a21023_1.jpg</picture>
+      <description>Доукон малый, арт. 0А21022/0А21023. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в узлы и агрегаты бульдозеров SHEHWA. Хороший выбор для ремонта и ТО. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>0А21022/0А21023</vendorCode>
+      <param name="Артикул">0А21022/0А21023</param>
+    </offer>
+    <offer id="2865141109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-perepusknoj-v-sbore</url>
+      <name>Клапан перепускной в сборе 16Y-11-30000</name>
+      <price>8837</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/klapan_perepusknoj_v_sbore_16y-11-30000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_perepusknoj_v_sbore_16y-11-30000_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_perepusknoj_v_sbore_16y-11-30000_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_perepusknoj_v_sbore_16y-11-30000_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_perepusknoj_v_sbore_16y-11-30000_7.jpg</picture>
+      <description>Клапан перепускной в сборе, арт. 16Y-11-30000. Перепускной клапан ограничивает давление масла и защищает систему от перегрузки. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Исправный клапан не даёт маслу перегреваться и разрушать уплотнения. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-11-30000</vendorCode>
+      <param name="Артикул">16Y-11-30000</param>
+    </offer>
+    <offer id="2865141309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-upravleniya-kpp-sd16</url>
+      <name>Клапан управления КПП SD16 16Y-75-10000</name>
+      <price>45500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/klapan_upravleniya_kpp_sd16_16y-75-10000_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_upravleniya_kpp_sd16_16y-75-10000_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_upravleniya_kpp_sd16_16y-75-10000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_upravleniya_kpp_sd16_16y-75-10000_4.jpg</picture>
+      <description>Клапан управления КПП SD16, арт. 16Y-75-10000. Клапан управления распределяет поток масла по фрикционам и обеспечивает переключение передач. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Замена изношенного клапана возвращает переключениям чёткость и убирает пробуксовку. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-75-10000</vendorCode>
+      <param name="Артикул">16Y-75-10000</param>
+    </offer>
+    <offer id="2865141509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-o-kolco</url>
+      <name>О-кольцо 07000-13050</name>
+      <price>80</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/07000-13050_07000-03050_kolco_o-kolco_07000-73050_07000-53050_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/07000-13050_07000-03050_kolco_o-kolco_07000-73050_07000-53050_1.jpg</picture>
+      <description>О-кольцо, арт. 07000-13050/07000-03050/07000-73050. Уплотнительное кольцо в гидротрансформаторе и коробке передач герметизирует соединение и удерживает давление масла. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>07000-13050/07000-03050/07000-73050</vendorCode>
+      <param name="Артикул">07000-13050/07000-03050/07000-73050</param>
+    </offer>
+    <offer id="2865141709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-uplotnitelnoe-cvet-met-1</url>
+      <name>Кольцо уплотнительное (цвет мет) 07018-12455</name>
+      <price>2387</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_cvet_met_07018-12455_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_cvet_met_07018-12455_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_cvet_met_07018-12455_1.jpg</picture>
+      <description>Кольцо уплотнительное (цвет мет), арт. 07018-12455. Уплотнительное кольцо в гидротрансформаторе и коробке передач герметизирует соединение и удерживает давление масла. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>07018-12455</vendorCode>
+      <param name="Артикул">07018-12455</param>
+    </offer>
+    <offer id="2865141909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-uplotnitelnoe-bronza</url>
+      <name>Кольцо уплотнительное (бронза) 16Y-15-00069</name>
+      <price>1406</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_bronza_16y-15-00069_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_bronza_16y-15-00069_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_bronza_16y-15-00069_1.jpg</picture>
+      <description>Кольцо уплотнительное (бронза), арт. 16Y-15-00069. Уплотнительное кольцо в гидротрансформаторе и коробке передач герметизирует соединение и удерживает давление масла. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-15-00069</vendorCode>
+      <param name="Артикул">16Y-15-00069</param>
+    </offer>
+    <offer id="2865142109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-uplotnitelnoe-sd32</url>
+      <name>Кольцо уплотнительное SD32 07000-65190</name>
+      <price>74</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_sd32_07000-65190_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_sd32_07000-65190_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_sd32_07000-65190_1.jpg</picture>
+      <description>Кольцо уплотнительное SD32, арт. 07000-65190. Уплотнительное кольцо в гидротрансформаторе и коробке передач герметизирует соединение и удерживает давление масла. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>07000-65190</vendorCode>
+      <param name="Артикул">07000-65190</param>
+    </offer>
+    <offer id="2865142509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/korpus-vodila</url>
+      <name>Корпус водила 16Y-15-00085</name>
+      <price>19500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/korpus_vodila_16y-15-00085_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/korpus_vodila_16y-15-00085_1.jpg</picture>
+      <description>Корпус водила, арт. 16Y-15-00085. Корпус водила удерживает сателлиты и опорные детали планетарного механизма. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Трещины и износ посадочных мест — повод для замены. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-15-00085</vendorCode>
+      <param name="Артикул">16Y-15-00085</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

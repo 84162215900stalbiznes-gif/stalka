@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865100909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/mufta-soedinitelnaya</url>
+      <name>Муфта соединительная 07332-02000</name>
+      <price>1487</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/mufta_soedinitelnaya_07332-02000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/mufta_soedinitelnaya_07332-02000_1.jpg</picture>
+      <description>Муфта соединительная, арт. 07332-02000. Соединительная муфта герметично соединяет гидравлические линии. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD22. Замена изношенной муфты исключает течи масла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>07332-02000</vendorCode>
+      <param name="Артикул">07332-02000</param>
+    </offer>
+    <offer id="2865101109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-sharnirnyj-g-c-p-otv-22</url>
+      <name>Подшипник шарнирный (г/ц п. отв. 22) 07137-04507</name>
+      <price>3102</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharnirnyj_gc_p_otv_22_07137-04507_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharnirnyj_gc_p_otv_22_07137-04507_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharnirnyj_gc_p_otv_22_07137-04507_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharnirnyj_gc_p_otv_22_07137-04507_1.jpg</picture>
+      <description>Подшипник шарнирный (г/ц п. отв. 22), арт. 07137-04507. Шарнирный подшипник даёт подвижное соединение проушины гидроцилиндра и воспринимает нагрузки. Диаметр отверстия 22 мм. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD22. Износ даёт люфт цилиндра, замена возвращает точность хода. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>07137-04507</vendorCode>
+      <param name="Артикул">07137-04507</param>
+    </offer>
+    <offer id="2865101509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/porshen-mufty</url>
+      <name>Поршень муфты 175-22-21141</name>
+      <price>3713</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/porshen_mufty_175-22-21141_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_mufty_175-22-21141_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_mufty_175-22-21141_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_mufty_175-22-21141_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_mufty_175-22-21141_1.jpg</picture>
+      <description>Поршень муфты, арт. 175-22-21141. Поршень под давлением масла сжимает пакет дисков муфты и включает её. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD22. Износ поршня и уплотнений даёт пробуксовку, замена возвращает чёткое включение. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-22-21141</vendorCode>
+      <param name="Артикул">175-22-21141</param>
+    </offer>
+    <offer id="2865101709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-g-c-perekosa-otvala-sd22</url>
+      <name>Ремкомплект г/ц перекоса отвала SD22 23Y-63B-00000</name>
+      <price>1600</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_g_c_perekosa_otvala_sd22_23y-63b-00000_1.jpg</picture>
+      <description>Ремкомплект г/ц перекоса отвала SD22, арт. 23Y-63B-00000. Комплект уплотнений для ремонта гидроцилиндра перекоса отвала устраняет подтёки масла и потерю усилия. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD22. Меняйте комплектом, чтобы цилиндр держал давление. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>23Y-63B-00000</vendorCode>
+      <param name="Артикул">23Y-63B-00000</param>
+    </offer>
+    <offer id="2865102109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-gidrocilindra-pod-ema-ryhlitelya-sd23</url>
+      <name>Ремкомплект гидроцилиндра подъема рыхлителя SD23 154-62-X2081XT</name>
+      <price>1732</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_gidrocilindra_podema_ryhlitelya_sd23_154-62-x2081xt_1.jpg</picture>
+      <description>Ремкомплект гидроцилиндра подъема рыхлителя SD23, арт. 154-62-X2081XT. Комплект уплотнений для ремонта гидроцилиндра рыхлителя устраняет подтёки масла и потерю усилия. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD23. Меняйте комплектом, чтобы цилиндр держал давление. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-62-X2081XT</vendorCode>
+      <param name="Артикул">154-62-X2081XT</param>
+    </offer>
+    <offer id="2865102309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-cilindra-perekosa-sd23</url>
+      <name>Ремкомплект цилиндра перекоса SD23 154-63-X2070X</name>
+      <price>1557</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_cilindra_perekosa_sd23_154-63-x2070x_1.jpg</picture>
+      <description>Ремкомплект цилиндра перекоса SD23, арт. 154-63-X2070X. Комплект уплотнений для ремонта гидроцилиндра перекоса отвала устраняет подтёки масла и потерю усилия. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD23. Меняйте комплектом, чтобы цилиндр держал давление. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-63-X2070X</vendorCode>
+      <param name="Артикул">154-63-X2070X</param>
+    </offer>
+    <offer id="2865102509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-cilindra-pod-ema-sd23</url>
+      <name>Ремкомплект цилиндра подъема SD23 154-63-X2010XT</name>
+      <price>1450</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_cilindra_podema_sd23_154-63-x2010xt_3.jpg</picture>
+      <description>Ремкомплект цилиндра подъема SD23, арт. 154-63-X2010XT. Комплект уплотнений для ремонта гидроцилиндра подъёма устраняет подтёки масла и потерю усилия. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD23. Меняйте комплектом, чтобы цилиндр держал давление и рабочее оборудование не опускалось само. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-63-X2010XT</vendorCode>
+      <param name="Артикул">154-63-X2010XT</param>
+    </offer>
+    <offer id="2865102709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-cilindra-pod-ema-ryhlitelya</url>
+      <name>Ремкомплект цилиндра подъема рыхлителя 154-63-42500</name>
+      <price>2724</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_cilindra_podema_ryhlitelya_154-63-42500_1.jpg</picture>
+      <description>Ремкомплект цилиндра подъема рыхлителя, арт. 154-63-42500. Комплект уплотнений для ремонта гидроцилиндра рыхлителя устраняет подтёки масла и потерю усилия. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD22. Меняйте комплектом, чтобы цилиндр держал давление. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-63-42500</vendorCode>
+      <param name="Артикул">154-63-42500</param>
+    </offer>
+    <offer id="2865102909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-cilindra-rippera-sd22</url>
+      <name>Ремкомплект цилиндра риппера SD22 23Y-64B-00000</name>
+      <price>1622</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_cilindra_rippera_sd22_23y-64b-00000_1.jpg</picture>
+      <description>Ремкомплект цилиндра риппера SD22, арт. 23Y-64B-00000. Комплект уплотнений для ремонта гидроцилиндра рыхлителя устраняет подтёки масла и потерю усилия. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD22. Меняйте комплектом, чтобы цилиндр держал давление. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>23Y-64B-00000</vendorCode>
+      <param name="Артикул">23Y-64B-00000</param>
+    </offer>
+    <offer id="2865103309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/doukon-malyj-sd22-198-30-00073-198-30-00070</url>
+      <name>Доукон малый sd22 198-30-00073/198-30-00070 198-30-16612+170-27-12340</name>
+      <price>1300</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/doukon_malyj_sd22_198-30-00073_198-30-00070_198-30-16612170-27-12340_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/doukon_malyj_sd22_198-30-00073_198-30-00070_198-30-16612170-27-12340_1.jpg</picture>
+      <description>Доукон малый sd22 198-30-00073/198-30-00070, арт. 198-30-16612+170-27-12340. Комплект плавающего уплотнения (доукон) герметизирует вращающийся узел и удерживает масло внутри. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD22. Сальник доукон работает в абразивной среде, поэтому изношенное уплотнение нужно менять, пока не пострадали подшипники. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>198-30-16612+170-27-12340</vendorCode>
+      <param name="Артикул">198-30-16612+170-27-12340</param>
+    </offer>
+    <offer id="2865103909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-perepusknoj</url>
+      <name>Клапан перепускной 154-49-51100</name>
+      <price>9828</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/klapan_perepusknoj_154-49-51100_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_perepusknoj_154-49-51100_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_perepusknoj_154-49-51100_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_perepusknoj_154-49-51100_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_perepusknoj_154-49-51100_8.jpg</picture>
+      <description>Клапан перепускной, арт. 154-49-51100. Перепускной клапан ограничивает давление масла и защищает систему от перегрузки. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD22. Исправный клапан не даёт маслу перегреваться и разрушать уплотнения. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-49-51100</vendorCode>
+      <param name="Артикул">154-49-51100</param>
+    </offer>
+    <offer id="2865104109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-rulevogo-upravleniya</url>
+      <name>Клапан рулевого управления 154-40-00082</name>
+      <price>30797</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/klapan_rulevogo_upravleniya_154-40-00082_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_rulevogo_upravleniya_154-40-00082_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_rulevogo_upravleniya_154-40-00082_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_rulevogo_upravleniya_154-40-00082_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_rulevogo_upravleniya_154-40-00082_1.jpg</picture>
+      <description>Клапан рулевого управления, арт. 154-40-00082. Клапан регулирует давление и распределяет масло в системе управления поворотом. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD22. Замена изношенного клапана возвращает системе стабильное давление. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-40-00082</vendorCode>
+      <param name="Артикул">154-40-00082</param>
+    </offer>
+    <offer id="2865104509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-rulevogo-upravleniya-sd22</url>
+      <name>Насос рулевого управления SD22 07436-72202</name>
+      <price>11271</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_rulevogo_upravleniya_sd22_zd220_07436-72202_004903049_a6000000_1010000645_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_rulevogo_upravleniya_sd22_zd220_07436-72202_004903049_a6000000_1010000645_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_rulevogo_upravleniya_sd22_zd220_07436-72202_004903049_a6000000_1010000645_11.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_rulevogo_upravleniya_sd22_zd220_07436-72202_004903049_a6000000_1010000645_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_rulevogo_upravleniya_sd22_zd220_07436-72202_004903049_a6000000_1010000645_10.jpg</picture>
+      <description>Насос рулевого управления SD22, арт. 07436-72202/004903049/A6000000/1010000645. Насос подаёт масло в систему управления поворотом и создаёт рабочее давление. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD22. Падение давления масла в системе — признак износа насоса, замена возвращает управлению отзывчивость. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>07436-72202/004903049/A6000000/1010000645</vendorCode>
+      <param name="Артикул">07436-72202/004903049/A6000000/1010000645</param>
+    </offer>
+    <offer id="2865104709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-balansira</url>
+      <name>Палец балансира 154-50-11135</name>
+      <price>5088</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_balansira_154-50-11135_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_balansira_154-50-11135_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_balansira_154-50-11135_5.jpg</picture>
+      <description>Палец балансира, арт. 154-50-11135. Палец балансирной балки образует шарнир подвески ходовой и воспринимает ударные нагрузки. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD22. Замена изношенного пальца убирает люфт балки. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>154-50-11135</vendorCode>
+      <param name="Артикул">154-50-11135</param>
+    </offer>
+    <offer id="2865104909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podushka-balansirnoj-balki-rezinovaya</url>
+      <name>Подушка балансирной балки (резиновая) 154-50-11193</name>
+      <price>1840</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podushka_balansirnoj_balki_rezinovaya_154-50-11193_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podushka_balansirnoj_balki_rezinovaya_154-50-11193_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podushka_balansirnoj_balki_rezinovaya_154-50-11193_1.jpg</picture>
+      <description>Подушка балансирной балки (резиновая), арт. 154-50-11193. Подушка балансирной балки гасит удары и вибрации подвески ходовой. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD22. Замена изношенной подушки возвращает ходовой плавность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>154-50-11193</vendorCode>
+      <param name="Артикул">154-50-11193</param>
+    </offer>
+    <offer id="2865105109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podushka-sedlo</url>
+      <name>Подушка/седло 154-50-11123</name>
+      <price>7750</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podushka_sedlo_154-50-11123_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podushka_sedlo_154-50-11123_1.jpg</picture>
+      <description>Подушка/седло, арт. 154-50-11123. Подушка балансирной балки гасит удары и вибрации подвески ходовой. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD22. Замена изношенной подушки возвращает ходовой плавность. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>154-50-11123</vendorCode>
+      <param name="Артикул">154-50-11123</param>
+    </offer>
+    <offer id="2865105309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/prokladka-pod-kryshku-bortovoj-sd22-23</url>
+      <name>Прокладка под крышку бортовой SD22/23 154-27-11130</name>
+      <price>1091</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/prokladka_pod_kryshku_bortovoj_sd22_23_154-27-11130_154-27-11460_1.jpg</picture>
+      <description>Прокладка под крышку бортовой SD22/23, арт. 154-27-11130/154-27-11460. Прокладка в системе управления поворотом и бортовом редукторе обеспечивает плотное прилегание поверхностей и не пропускает масло. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD22 / SD23. Заменяйте при каждой разборке узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-27-11130/154-27-11460</vendorCode>
+      <param name="Артикул">154-27-11130/154-27-11460</param>
+    </offer>
+    <offer id="2865105709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/tros</url>
+      <name>Трос 154-43-43160</name>
+      <price>463</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/tros_privoda_transmissii_sd22_154-43-43160_102m_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tros_privoda_transmissii_sd22_154-43-43160_102m_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tros_privoda_transmissii_sd22_154-43-43160_102m_5.jpg</picture>
+      <description>Трос, арт. 154-43-43160. Трос передаёт усилие от рычага или педали на исполнительный механизм. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD22. Заедание и растяжение — признаки износа, замена возвращает управлению чёткость. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-43-43160</vendorCode>
+      <param name="Артикул">154-43-43160</param>
+    </offer>
+    <offer id="2865105909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/tros-upravleniya</url>
+      <name>Трос управления 154-43-42130</name>
+      <price>450</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/tros_upravleniya_154-43-42130_13m_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tros_upravleniya_154-43-42130_13m_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tros_upravleniya_154-43-42130_13m_5.jpg</picture>
+      <description>Трос управления, арт. 154-43-42130. Трос передаёт усилие от рычага или педали на исполнительный механизм. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD22. Заедание и растяжение — признаки износа, замена возвращает управлению чёткость. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>154-43-42130</vendorCode>
+      <param name="Артикул">154-43-42130</param>
+    </offer>
+    <offer id="2865106109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/tyaga-gaza</url>
+      <name>Тяга газа 154-43-44162</name>
+      <price>2400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/tyaga_gaza_154-43-44162_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tyaga_gaza_154-43-44162_1.jpg</picture>
+      <description>Тяга газа, арт. 154-43-44162. Тяга газа передаёт усилие от органа управления на двигатель и регулирует подачу топлива. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD22. Люфт и заедание лучше устранить заменой, чтобы двигатель отзывчиво менял обороты. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-43-44162</vendorCode>
+      <param name="Артикул">154-43-44162</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

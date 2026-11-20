@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346586309" parentId="346582909">Cummins NTA855C280, NTA855C360</category>
+      <category id="346586709" parentId="346582909">Weichai WD10, WD615, TD226, WP6G</category>
+    </categories>
+    <offers>
+    <offer id="2865176709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/privod-ventilyatora</url>
+      <name>Привод вентилятора 612600100143</name>
+      <price>11515</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/privod_ventilyatora_612600100143_1.jpg</picture>
+      <description>Привод вентилятора, арт. 612600100143. Надёжный узел для замены или ремонта. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Хороший выбор для ремонта с расчётом на долгий ресурс. Доставка до терминала любой удобной транспортной компании в Благовещенске. Поможем подобрать деталь по артикулу.</description>
+      <vendorCode>612600100143/</vendorCode>
+      <param name="Артикул">612600100143/</param>
+    </offer>
+    <offer id="2865176909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/privod-ventilyatora-wd10-wd615</url>
+      <name>Привод вентилятора WD10/WD615 612600100138</name>
+      <price>12844</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/privod_ventilyatora_wd10_wd615_612600100138_1.jpg</picture>
+      <description>Привод вентилятора WD10/WD615, арт. 612600100138. Точная сборка и качественные материалы рассчитаны на тяжёлые условия эксплуатации. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена возвращает технике мощность и надёжность. Доставляем в Благовещенске до терминала любой удобной вам транспортной компании. Подбор по артикулу.</description>
+      <vendorCode>612600100138/</vendorCode>
+      <param name="Артикул">612600100138/</param>
+    </offer>
+    <offer id="2865177109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/prokladka-vyhlopnogo-kollektora-zheleznaya</url>
+      <name>Прокладка выхлопного коллектора железная 61560110242</name>
+      <price>100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/prokladka_vyhlopnogo_kollektora_zheleznaya_61560110242_61560110111_vg1560110111_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/prokladka_vyhlopnogo_kollektora_zheleznaya_61560110242_61560110111_vg1560110111_1.jpg</picture>
+      <description>Прокладка выхлопного коллектора железная, арт. 61560110242/61560110111/VG1560110111. Прокладка обеспечивает плотное прилегание поверхностей и герметичность соединения. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Меняйте при каждой разборке узла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>61560110242/61560110111/VG1560110111</vendorCode>
+      <param name="Артикул">61560110242/61560110111/VG1560110111</param>
+    </offer>
+    <offer id="2865178309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/prokladka-turbiny-krugl-metallicheskaya</url>
+      <name>Прокладка турбины кругл. (металлическая) WG1417012000002</name>
+      <price>60</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/prokladka_turbiny_krugl_metallicheskaya_wg1417012000002_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/prokladka_turbiny_krugl_metallicheskaya_wg1417012000002_1.jpg</picture>
+      <description>Прокладка турбины кругл. (металлическая), арт. WG1417012000002. Точный размер и материал гарантируют надёжное уплотнение. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Недорогая деталь, которая защищает от серьёзных последствий течи. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>WG1417012000002</vendorCode>
+      <param name="Артикул">WG1417012000002</param>
+    </offer>
+    <offer id="2865178509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/raspylitel</url>
+      <name>Распылитель DLLA150P011</name>
+      <price>715</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/raspylitel_dlla150p011_1.jpg</picture>
+      <description>Распылитель, арт. DLLA150P011. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена снижает риск простоя и дорогого ремонта. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>DLLA150P011</vendorCode>
+      <param name="Артикул">DLLA150P011</param>
+    </offer>
+    <offer id="2865178709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/raspylitel-forsunki-dlla</url>
+      <name>Распылитель форсунки DLLA 155P179</name>
+      <price>576</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/raspylitel_forsunki_dlla_155p179_1.jpg</picture>
+      <description>Распылитель форсунки DLLA, арт. 155P179. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена снижает риск простоя и дорогого ремонта. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>155P179</vendorCode>
+      <param name="Артикул">155P179</param>
+    </offer>
+    <offer id="2865178909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rele-vtyagivayushchee-dlya-startera</url>
+      <name>Реле втягивающее для стартера 612600090293</name>
+      <price>1950</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/612600090293_612600090561_rele_vtyagivayushchee_dlya_startera_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/612600090293_612600090561_rele_vtyagivayushchee_dlya_startera_3.jpg</picture>
+      <description>Реле втягивающее для стартера, арт. 612600090293/612600090561. Элемент контроля и управления передаёт точные сигналы системе. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Замена вышедшего из строя компонента возвращает полный контроль над машиной. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>612600090293/612600090561</vendorCode>
+      <param name="Артикул">612600090293/612600090561</param>
+    </offer>
+    <offer id="2865179109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen</url>
+      <name>Ремень 11221889</name>
+      <price>560</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_10pk1334_612600061349_4110001015026_1.jpg</picture>
+      <description>Ремень, арт. 11221889. Надёжный привод и управление без пробуксовки и люфтов. Устанавливается в узлы и агрегаты Автогрейдеров XCMG. Заменяйте по регламенту, чтобы избежать внезапной остановки техники. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>11221889</vendorCode>
+      <param name="Артикул">11221889</param>
+    </offer>
+    <offer id="2865179309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen-generatora</url>
+      <name>Ремень генератора 13x1030мм 3040292</name>
+      <price>270</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_generatora_13x1030_mm_3040292_178463.jpg</picture>
+      <description>Ремень генератора 13x1030мм, арт. 3040292 (178463). Прочная конструкция выдерживает нагрузки и перепады температур. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Недорогая деталь, от которой зависит работа важных узлов. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3040292 (178463)</vendorCode>
+      <param name="Артикул">3040292 (178463)</param>
+    </offer>
+    <offer id="2865179509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen-privoda-kondicionera-612600061995</url>
+      <name>Ремень привода кондиционера 612600061995</name>
+      <price>650</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_privoda_kondicionera_612600061995_612600061361_10pk1068_1.jpg</picture>
+      <description>Ремень привода кондиционера, арт. 612600061995/612600061361/10PK1068. Прочная конструкция выдерживает нагрузки и перепады температур. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Заменяйте по регламенту, чтобы избежать внезапной остановки техники. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>612600061995/612600061361/10PK1068</vendorCode>
+      <param name="Артикул">612600061995/612600061361/10PK1068</param>
+    </offer>
+    <offer id="2865179709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen-ruchejkovyj</url>
+      <name>Ремень ручейковый 612600061295</name>
+      <price>400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_ruchejkovyj_612600061295_8pk1160_1.jpg</picture>
+      <description>Ремень ручейковый, арт. 612600061295 (8PK1160). Надёжный привод и управление без пробуксовки и люфтов. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Недорогая деталь, от которой зависит работа важных узлов. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>612600061295 (8PK1160)</vendorCode>
+      <param name="Артикул">612600061295 (8PK1160)</param>
+    </offer>
+    <offer id="2865179909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-dvigatelya-wp6-td226</url>
+      <name>Ремкомплект двигателя WP6/TD226 K1302395801</name>
+      <price>4600</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_wp6_td226_k1302395801_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_wp6_td226_k1302395801_3_284998.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_wp6_td226_k1302395801_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_wp6_td226_k1302395801_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_wp6_td226_k1302395801_1_599339.jpg</picture>
+      <description>Ремкомплект двигателя WP6/TD226, арт. K1302395801. Комплект для капитального или частичного ремонта возвращает двигателю рабочие характеристики. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Экономит время при ремонте и ТО двигателя. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>K1302395801</vendorCode>
+      <param name="Артикул">K1302395801</param>
+    </offer>
+    <offer id="2865180109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-polnyj-dvs-wd10-wd615-evro-2</url>
+      <name>Ремкомплект полный ДВС WD10/WD615 Евро 2 61560010701</name>
+      <price>3380</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_polnyj_dvs_wd10_wd615_evro_2_61560010701_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_polnyj_dvs_wd10_wd615_evro_2_61560010701_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_polnyj_dvs_wd10_wd615_evro_2_61560010701_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_polnyj_dvs_wd10_wd615_evro_2_61560010701_2_946502.jpg</picture>
+      <description>Ремкомплект полный ДВС WD10/WD615 Евро 2, арт. 61560010701. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Недорогая позиция, которая спасает дорогостоящие агрегаты. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>61560010701</vendorCode>
+      <param name="Артикул">61560010701</param>
+    </offer>
+    <offer id="2865180309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-tnvd-wd10</url>
+      <name>Ремкомплект ТНВД WD10 612601080591F-XLB</name>
+      <price>1200</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/612601080591f-xlb_p7100-xlb_remkomplekt_tnvd_wd10_1.jpg</picture>
+      <description>Ремкомплект ТНВД WD10, арт. 612601080591F-XLB/P7100-XLB. Набор деталей для ремонта двигателя, подобранных под единую сборку. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Всё необходимое для ремонта в одном заказе, меньше времени на поиск и сборку деталей. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>612601080591F-XLB/P7100-XLB</vendorCode>
+      <param name="Артикул">612601080591F-XLB/P7100-XLB</param>
+    </offer>
+    <offer id="2865180509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rolik-natyazhitelya-obvodnoj-wd10g</url>
+      <name>Ролик натяжителя обводной WD10G 612630060836</name>
+      <price>1082</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/rolik_natyazhitelya_obvodnoj_wd10g_612630060836_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rolik_natyazhitelya_obvodnoj_wd10g_612630060836_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rolik_natyazhitelya_obvodnoj_wd10g_612630060836_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rolik_natyazhitelya_obvodnoj_wd10g_612630060836_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rolik_natyazhitelya_obvodnoj_wd10g_612630060836_1.jpg</picture>
+      <description>Ролик натяжителя обводной WD10G, арт. 612630060836. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Хороший выбор для ремонта и ТО. Доставляем в Благовещенске до терминала любой удобной вам транспортной компании. Подбор по артикулу.</description>
+      <vendorCode>612630060836/</vendorCode>
+      <param name="Артикул">612630060836/</param>
+    </offer>
+    <offer id="2865180709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rolik-natyazhnoj</url>
+      <name>Ролик натяжной 612600061510</name>
+      <price>1989</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/rolik_natyazhnoj_612600061510_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rolik_natyazhnoj_612600061510_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rolik_natyazhnoj_612600061510_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rolik_natyazhnoj_612600061510_1.jpg</picture>
+      <description>Ролик натяжной, арт. 612600061510. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Хороший выбор для ремонта и ТО. Организуем доставку до терминала любой удобной ТК в Благовещенске. Оформите заказ или позвоните менеджеру.</description>
+      <vendorCode>612600061510/</vendorCode>
+      <param name="Артикул">612600061510/</param>
+    </offer>
+    <offer id="2865180909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rolik-natyazhnoj-wd10-wd615-sd16</url>
+      <name>Ролик натяжной WD10/WD615 SD16 612630060838</name>
+      <price>1445</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/rolik_natyazhnoj_wd10_wd615_sd16_612630060838_61263006004_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rolik_natyazhnoj_wd10_wd615_sd16_612630060838_61263006004_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rolik_natyazhnoj_wd10_wd615_sd16_612630060838_61263006004_1.jpg</picture>
+      <description>Ролик натяжной WD10/WD615 SD16, арт. 612630060838/61263006004. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена снижает риск простоя и дорогого ремонта. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>612630060838/61263006004</vendorCode>
+      <param name="Артикул">612630060838/61263006004</param>
+    </offer>
+    <offer id="2865181109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rolik-podshipnik-natyazhnoj</url>
+      <name>Ролик/подшипник натяжной 612600060310</name>
+      <price>1750</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/rolik_podshipnik_natyazhnoj_612600060310_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rolik_podshipnik_natyazhnoj_612600060310_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rolik_podshipnik_natyazhnoj_612600060310_1.jpg</picture>
+      <description>Ролик/подшипник натяжной, арт. 612600060310. Надёжный подшипник выдерживает радиальные и осевые нагрузки. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Замена по первым признакам шума и люфта защищает валы и корпуса от разрушения. Доставим до терминала любой удобной вам транспортной компании в Благовещенске. Подскажем по совместимости.</description>
+      <vendorCode>612600060310/</vendorCode>
+      <param name="Артикул">612600060310/</param>
+    </offer>
+    <offer id="2865181309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-50-70-12</url>
+      <name>Сальник 50*70*12</name>
+      <price>315</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_50x70x12_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_50x70x12_3.jpg</picture>
+      <description>Сальник, арт. 50*70*12. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>50*70*12</vendorCode>
+      <param name="Артикул">50*70*12</param>
+    </offer>
+    <offer id="2865181509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-zadnij-kolenvala-wd10-wd615-115-140-12</url>
+      <name>Сальник задний коленвала WD10/WD615 115*140*12 61500010047</name>
+      <price>464</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_zadnij_kolenvala_wd10_wd615_115x140x12_61500010047_61500010100_vg1500010047_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_zadnij_kolenvala_wd10_wd615_115x140x12_61500010047_61500010100_vg1500010047_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_zadnij_kolenvala_wd10_wd615_115x140x12_61500010047_61500010100_vg1500010047_1.jpg</picture>
+      <description>Сальник задний коленвала WD10/WD615 115*140*12, арт. 61500010047/61500010100/VG1500010047. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Хорошо иметь в запасе для плановых ремонтов. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>61500010047/61500010100/VG1500010047</vendorCode>
+      <param name="Артикул">61500010047/61500010100/VG1500010047</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

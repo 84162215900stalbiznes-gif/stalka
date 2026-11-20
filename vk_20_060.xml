@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346584509" parentId="346582109">XCMG LW300 и ZL30</category>
+    </categories>
+    <offers>
+    <offer id="2865303309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/krestovina-47-117</url>
+      <name>Крестовина (47*117) 860118446</name>
+      <price>1850</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/krestovina_47x117_860118446_860117405_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/krestovina_47x117_860118446_860117405_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/krestovina_47x117_860118446_860117405_1.jpg</picture>
+      <description>Крестовина (47*117), арт. 860118446/860117405. Деталь трансмиссии передаёт крутящий момент и выдерживает высокие нагрузки. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Хороший выбор для ремонта трансмиссии с расчётом на долгий ресурс. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>860118446/860117405</vendorCode>
+      <param name="Артикул">860118446/860117405</param>
+    </offer>
+    <offer id="2865303509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/krestovina-lw300f-nj130-35-98</url>
+      <name>Крестовина LW300F NJ130 860113861 (32*93)</name>
+      <price>1120</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/krestovina_lw300f_32x93_860113861_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/krestovina_lw300f_32x93_860113861_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/krestovina_lw300f_32x93_860113861_1.jpg</picture>
+      <description>Крестовина LW300F NJ130, арт. 860113861 (32*93). Прочная конструкция рассчитана на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Хороший выбор для ремонта трансмиссии с расчётом на долгий ресурс. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>860113861 (32*93)</vendorCode>
+      <param name="Артикул">860113861 (32*93)</param>
+    </offer>
+    <offer id="2865303909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/motor-otopitelya-kabiny-lw300fn</url>
+      <name>Мотор отопителя кабины LW300FN TYJ2-600</name>
+      <price>4300</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/motor_otopitelya_kabiny_lw300fn_tyj2-600_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motor_otopitelya_kabiny_lw300fn_tyj2-600_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motor_otopitelya_kabiny_lw300fn_tyj2-600_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motor_otopitelya_kabiny_lw300fn_tyj2-600_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motor_otopitelya_kabiny_lw300fn_tyj2-600_1.jpg</picture>
+      <description>Мотор отопителя кабины LW300FN, арт. TYJ2-600. Точные размеры упрощают установку, а прочность рассчитана на работу на площадке. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Меньше усталости оператора и выше безопасность. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>TYJ2-600</vendorCode>
+      <param name="Артикул">TYJ2-600</param>
+    </offer>
+    <offer id="2865304109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/motor-otopitelya-kabiny-v-sbore-lg933</url>
+      <name>Мотор отопителя кабины в сборе (LG933) 4190000917002</name>
+      <price>4667</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/motor_otopitelya_kabiny_v_sbore_lg933_4190000917002_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motor_otopitelya_kabiny_v_sbore_lg933_4190000917002_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motor_otopitelya_kabiny_v_sbore_lg933_4190000917002_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motor_otopitelya_kabiny_v_sbore_lg933_4190000917002_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motor_otopitelya_kabiny_v_sbore_lg933_4190000917002_10.jpg</picture>
+      <description>Мотор отопителя кабины в сборе (LG933), арт. 4190000917002. Комфортная кабина помогает оператору работать внимательно всю смену. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Хороший способ обновить кабину без дорогостоящего ремонта. Доставляем в Благовещенске до терминала любой удобной вам транспортной компании. Подбор по артикулу.</description>
+      <vendorCode>4190000917002/</vendorCode>
+      <param name="Артикул">4190000917002/</param>
+    </offer>
+    <offer id="2865304309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-gidravlicheskij-lw300f-14-shlicov</url>
+      <name>Насос гидравлический LW300F (14 шлицов) CBGj3125</name>
+      <price>23950</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_lw300f_14_shlicov_cbgj3125_803004137_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_lw300f_14_shlicov_cbgj3125_803004137_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_lw300f_14_shlicov_cbgj3125_803004137_14.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_lw300f_14_shlicov_cbgj3125_803004137_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_lw300f_14_shlicov_cbgj3125_803004137_13.jpg</picture>
+      <description>Насос гидравлический LW300F (14 шлицов), арт. CBGj3125/803004137. Надёжный агрегат рассчитан на длительную работу под нагрузкой. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Своевременная замена защищает двигатель и гидравлику от сбоев. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>CBGj3125/803004137</vendorCode>
+      <param name="Артикул">CBGj3125/803004137</param>
+    </offer>
+    <offer id="2865304509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-gidravlicheskij-transmissii-6-shlicov-xcmg-lw300f</url>
+      <name>Насос гидравлический трансмиссии 6 шлицов XCMG LW300F CBN-E32</name>
+      <price>6800</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_transmissii_6_shlicov_xcmg_lw300f_cbn-e32_cbq-f532b_cb32_500018_803004032_18.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_transmissii_6_shlicov_xcmg_lw300f_cbn-e32_cbq-f532b_cb32_500018_803004032_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_transmissii_6_shlicov_xcmg_lw300f_cbn-e32_cbq-f532b_cb32_500018_803004032_11.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_transmissii_6_shlicov_xcmg_lw300f_cbn-e32_cbq-f532b_cb32_500018_803004032_12.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_transmissii_6_shlicov_xcmg_lw300f_cbn-e32_cbq-f532b_cb32_500018_803004032_13.jpg</picture>
+      <description>Насос гидравлический трансмиссии 6 шлицов XCMG LW300F, арт. CBN-E32/CBQ-F532B/CB32/500018/803004032. Точная сборка гарантирует нужную производительность. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Хороший способ вернуть технике производительность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>CBN-E32/CBQ-F532B/CB32/500018/803004032</vendorCode>
+      <param name="Артикул">CBN-E32/CBQ-F532B/CB32/500018/803004032</param>
+    </offer>
+    <offer id="2865304709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-transmissii-lw300f</url>
+      <name>Насос трансмиссии LW300F CBN-F32-01</name>
+      <price>9800</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_transmissii_lw300f_cbn-f32-01_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_transmissii_lw300f_cbn-f32-01_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_transmissii_lw300f_cbn-f32-01_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_transmissii_lw300f_cbn-f32-01_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_transmissii_lw300f_cbn-f32-01_6.jpg</picture>
+      <description>Насос трансмиссии LW300F, арт. CBN-F32-01. Насос обеспечивает стабильную подачу рабочей среды в системе. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Своевременная замена защищает двигатель и гидравлику от сбоев. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>CBN-F32-01</vendorCode>
+      <param name="Артикул">CBN-F32-01</param>
+    </offer>
+    <offer id="2865305109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ohladitel-transmissii</url>
+      <name>Охладитель трансмиссии 4120000098</name>
+      <price>13496</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/ohladitel_transmissii_4120000098_4120006094_4120006093_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ohladitel_transmissii_4120000098_4120006094_4120006093_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ohladitel_transmissii_4120000098_4120006094_4120006093_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ohladitel_transmissii_4120000098_4120006094_4120006093_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ohladitel_transmissii_4120000098_4120006094_4120006093_6.jpg</picture>
+      <description>Охладитель трансмиссии, арт. 4120000098/4120006094/4120006093. Эффективный теплообмен защищает технику от перегрева в жару и под нагрузкой. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Чистая и исправная система охлаждения экономит ресурс двигателя. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>4120000098/4120006094/4120006093</vendorCode>
+      <param name="Артикул">4120000098/4120006094/4120006093</param>
+    </offer>
+    <offer id="2865305509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-gidrocilindra-pod-ema-strely-lw300f-60-235</url>
+      <name>Палец гидроцилиндра подъема стрелы LW300F (60*235) 251700192</name>
+      <price>1908</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_gidrocilindra_podema_strely_lw300f_60x220_251700192_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_gidrocilindra_podema_strely_lw300f_60x220_251700192_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_gidrocilindra_podema_strely_lw300f_60x220_251700192_1.jpg</picture>
+      <description>Палец гидроцилиндра подъема стрелы LW300F (60*235), арт. 251700192. Термообработанная поверхность рассчитана на тяжёлую работу в грязи и пыли. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Свежий палец возвращает узлу чёткий ход и надёжность. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>251700192</vendorCode>
+      <param name="Артикул">251700192</param>
+    </offer>
+    <offer id="2865305709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-kovsha-lw300f-60-185</url>
+      <name>Палец ковша LW300F (60*185) 250100264</name>
+      <price>2300</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_kovsha_lw300f_60x175_250100264_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_kovsha_lw300f_60x175_250100264_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_kovsha_lw300f_60x175_250100264_1.jpg</picture>
+      <description>Палец ковша LW300F (60*185), арт. 250100264. Прочный палец обеспечивает надёжное шарнирное соединение рабочего оборудования и ходовой. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Заменяйте при люфтах, чтобы не изнашивались проушины и втулки. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>250100264</vendorCode>
+      <param name="Артикул">250100264</param>
+    </offer>
+    <offer id="2865305909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-koromysla-lw300f-60-195</url>
+      <name>Палец коромысла LW300F (60*195) 250100260</name>
+      <price>1550</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_koromysla_lw300f_60x195_250100260_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_koromysla_lw300f_60x195_250100260_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_koromysla_lw300f_60x195_250100260_1.jpg</picture>
+      <description>Палец коромысла LW300F (60*195), арт. 250100260. Термообработанная поверхность рассчитана на тяжёлую работу в грязи и пыли. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Вовремя установленный палец дешевле восстановления отверстий. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>250100260</vendorCode>
+      <param name="Артикул">250100260</param>
+    </offer>
+    <offer id="2865306109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-koromysla-centralnyj-lw300-zl30-85-295</url>
+      <name>Палец коромысла центральный LW300/ZL30 (85*295) 250100258</name>
+      <price>4100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_koromysla_centralnyj_lw300_zl30_85x295_250100258_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_koromysla_centralnyj_lw300_zl30_85x295_250100258_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_koromysla_centralnyj_lw300_zl30_85x295_250100258_1.jpg</picture>
+      <description>Палец коромысла центральный LW300/ZL30 (85*295), арт. 250100258. Прочный палец обеспечивает надёжное шарнирное соединение рабочего оборудования и ходовой. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Свежий палец возвращает узлу чёткий ход и надёжность. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>250100258</vendorCode>
+      <param name="Артикул">250100258</param>
+    </offer>
+    <offer id="2865306309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-krepleniya-gidrocilindra-strely-lw300f-60-150</url>
+      <name>Палец крепления гидроцилиндра стрелы LW300F (60*150) 252600348</name>
+      <price>2050</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_krepleniya_gidrocilindra_strely_lw300f_60x140_252600348_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_krepleniya_gidrocilindra_strely_lw300f_60x140_252600348_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_krepleniya_gidrocilindra_strely_lw300f_60x140_252600348_1.jpg</picture>
+      <description>Палец крепления гидроцилиндра стрелы LW300F (60*150), арт. 252600348. Термообработанная поверхность рассчитана на тяжёлую работу в грязи и пыли. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Вовремя установленный палец дешевле восстановления отверстий. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>252600348</vendorCode>
+      <param name="Артикул">252600348</param>
+    </offer>
+    <offer id="2865306509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-sochleneniya-lw300f</url>
+      <name>Подшипник сочленения LW300F GE60ES</name>
+      <price>800</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/ge60es_podshipnik_sochleneniya_lw300f_800511234_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ge60es_podshipnik_sochleneniya_lw300f_800511234_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ge60es_podshipnik_sochleneniya_lw300f_800511234_2.jpg</picture>
+      <description>Подшипник сочленения LW300F, арт. GE60ES/800511234. Надёжный подшипник выдерживает радиальные и осевые нагрузки. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Качественный подшипник продлевает ресурс редукторов, мостов и ступиц. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>GE60ES/800511234</vendorCode>
+      <param name="Артикул">GE60ES/800511234</param>
+    </offer>
+    <offer id="2865306709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-gidrocilindra-naklona-kovsha-lw300f</url>
+      <name>Ремкомплект гидроцилиндра наклона ковша LW300F 803004330</name>
+      <price>1700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_gidrocilindra_naklona_kovsha_lw300f_803004330_xgyg01-127_1.jpg</picture>
+      <description>Ремкомплект гидроцилиндра наклона ковша LW300F, арт. 803004330/XGYG01-127. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Недорогая позиция, которая спасает дорогостоящие агрегаты. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>803004330/XGYG01-127</vendorCode>
+      <param name="Артикул">803004330/XGYG01-127</param>
+    </offer>
+    <offer id="2865306909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-gidrocilindra-naklona-kovsha-xcmg-zl30g</url>
+      <name>Ремкомплект гидроцилиндра наклона ковша XCMG ZL30G Z3G.10.1</name>
+      <price>1600</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_gidrocilindra_naklona_kovsha_xcmg_zl30g_z3g10_1.jpg</picture>
+      <description>Ремкомплект гидроцилиндра наклона ковша XCMG ZL30G, арт. Z3G.10.1. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Хорошо иметь в запасе для плановых ремонтов. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>Z3G.10.1</vendorCode>
+      <param name="Артикул">Z3G.10.1</param>
+    </offer>
+    <offer id="2865307309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-gidrocilindra-povorota-xcmg-zl30g</url>
+      <name>Ремкомплект гидроцилиндра поворота XCMG ZL30G Z3G.9.1A</name>
+      <price>900</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_gidrocilindra_povorota_xcmg_zl30g_z3g91a_z3g9_1.jpg</picture>
+      <description>Ремкомплект гидроцилиндра поворота XCMG ZL30G, арт. Z3G.9.1A/Z3G.9.2A. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>Z3G.9.1A/Z3G.9.2A</vendorCode>
+      <param name="Артикул">Z3G.9.1A/Z3G.9.2A</param>
+    </offer>
+    <offer id="2865307509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-gidrocilindra-pod-ema-strely-xcmg-zl30g</url>
+      <name>Ремкомплект гидроцилиндра подъема стрелы XCMG ZL30G Z3G.10.2</name>
+      <price>1150</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_gidrocilindra_podema_strely_xcmg_zl30g_z3g102_z3g10_1.jpg</picture>
+      <description>Ремкомплект гидроцилиндра подъема стрелы XCMG ZL30G, арт. Z3G.10.2/Z3G.10.3. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>Z3G.10.2/Z3G.10.3</vendorCode>
+      <param name="Артикул">Z3G.10.2/Z3G.10.3</param>
+    </offer>
+    <offer id="2865307709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-tormoznogo-supporta-sl30w-polumesyac-zl50-zl30</url>
+      <name>Ремкомплект тормозного суппорта SL30W (полумесяц)/ZL50/ZL30 75700432A-1</name>
+      <price>309</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_tormoznogo_supporta_kolodka_polumesyac_655d_xcmg_zl30g_zl50g_l_w041200040w041200050_75700432a-17570043875_432526.jpg</picture>
+      <description>Ремкомплект тормозного суппорта SL30W (полумесяц)/ZL50/ZL30, арт. 75700432A-1. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Недорогая позиция, которая спасает дорогостоящие агрегаты. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>75700432A-1</vendorCode>
+      <param name="Артикул">75700432A-1</param>
+    </offer>
+    <offer id="2865307909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-palca-kovsha-lw300-60-80-12</url>
+      <name>Сальник пальца ковша LW300 (60*80*12) 803164080</name>
+      <price>245</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_palca_kovsha_lw300_60x80x12_803164080_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_palca_kovsha_lw300_60x80x12_803164080_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_palca_kovsha_lw300_60x80x12_803164080_3.jpg</picture>
+      <description>Сальник пальца ковша LW300 (60*80*12), арт. 803164080. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Недорогая позиция, которая спасает дорогостоящие агрегаты. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>803164080</vendorCode>
+      <param name="Артикул">803164080</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

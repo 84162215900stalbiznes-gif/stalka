@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582709">Фильтры для спецтехники</category>
+      <category id="346585509" parentId="346582709">Фильтры топливные</category>
+    </categories>
+    <offers>
+    <offer id="2865220309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/perehodnik-dlya-toplivnogo-filtra</url>
+      <name>Переходник для топливного фильтра 8645-20</name>
+      <price>450</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/8645-20_68645_perehodnik_dlya_toplivnogo_filtra_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/8645-20_68645_perehodnik_dlya_toplivnogo_filtra_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/8645-20_68645_perehodnik_dlya_toplivnogo_filtra_1.jpg</picture>
+      <description>Переходник для топливного фильтра, арт. 8645-20/68645. Точная сборка и качественные материалы рассчитаны на тяжёлые условия эксплуатации. Устанавливается в топливные системы двигательных установок. Хороший выбор для ремонта с расчётом на долгий ресурс. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>8645-20/68645</vendorCode>
+      <param name="Артикул">8645-20/68645</param>
+    </offer>
+    <offer id="2865220509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-setchatyj-toplivnogo-baka</url>
+      <name>Фильтр сетчатый топливного бака 07056-18416</name>
+      <price>350</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_setchatyj_toplivnogo_baka_07056-18416_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_setchatyj_toplivnogo_baka_07056-18416_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_setchatyj_toplivnogo_baka_07056-18416_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_setchatyj_toplivnogo_baka_07056-18416_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_setchatyj_toplivnogo_baka_07056-18416_6.jpg</picture>
+      <description>Фильтр сетчатый топливного бака, арт. 07056-18416. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в топливные системы двигательных установок. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>07056-18416</vendorCode>
+      <param name="Артикул">07056-18416</param>
+    </offer>
+    <offer id="2865220709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-sistemy-ohlazhdeniya</url>
+      <name>Фильтр системы охлаждения 600-411-1151</name>
+      <price>835</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_sistemy_ohlazhdeniya_antikorrozijnyj_600-411-1151_st60821_sx821_4058965_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_sistemy_ohlazhdeniya_antikorrozijnyj_600-411-1151_st60821_sx821_4058965_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_sistemy_ohlazhdeniya_antikorrozijnyj_600-411-1151_st60821_sx821_4058965_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_sistemy_ohlazhdeniya_antikorrozijnyj_600-411-1151_st60821_sx821_4058965_4.jpg</picture>
+      <description>Фильтр системы охлаждения, арт. 600-411-1151/ST60821/SX821/4058965. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в топливные системы двигательных установок. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>600-411-1151/ST60821/SX821/4058965</vendorCode>
+      <param name="Артикул">600-411-1151/ST60821/SX821/4058965</param>
+    </offer>
+    <offer id="2865220909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-tnvd</url>
+      <name>Фильтр ТНВД 146483</name>
+      <price>627</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_tnvd_146483_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_tnvd_146483_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_tnvd_146483_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_tnvd_146483_5.jpg</picture>
+      <description>Фильтр ТНВД, арт. 146483. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в топливные системы двигательных установок. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>146483</vendorCode>
+      <param name="Артикул">146483</param>
+    </offer>
+    <offer id="2865221109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-tnvd-35-10</url>
+      <name>Фильтр ТНВД 35*10 3090769</name>
+      <price>911</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_tnvd_35x10_3090769_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_tnvd_35x10_3090769_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_tnvd_35x10_3090769_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_tnvd_35x10_3090769_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_tnvd_35x10_3090769_6.jpg</picture>
+      <description>Фильтр ТНВД 35*10, арт. 3090769. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в топливные системы двигательных установок. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3090769</vendorCode>
+      <param name="Артикул">3090769</param>
+    </offer>
+    <offer id="2865221309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj</url>
+      <name>Фильтр топливный A3000-1105030</name>
+      <price>4840</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_a3000-1105030_cx0712b_yc6108_yc6b125_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_a3000-1105030_cx0712b_yc6108_yc6b125_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_a3000-1105030_cx0712b_yc6108_yc6b125_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_a3000-1105030_cx0712b_yc6108_yc6b125_5.jpg</picture>
+      <description>Фильтр топливный, арт. A3000-1105030/CX0712B (YC6108/YC6B125). Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в топливные системы двигательных установок. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>A3000-1105030/CX0712B (YC6108/YC6B125)</vendorCode>
+      <param name="Артикул">A3000-1105030/CX0712B (YC6108/YC6B125)</param>
+    </offer>
+    <offer id="2865221709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-element-separ-2000-10-p954556-sf-7922-81-12503-0086-89-89-54</url>
+      <name>Фильтр топливный (элемент) Separ 01030</name>
+      <price>422</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_element_separ_2000_10_p954556_sf-7922_sfr0103fw_st29030_01030_n_81125030085_stal_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_element_separ_2000_10_p954556_sf-7922_sfr0103fw_st29030_01030_n_81125030085_stal_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_element_separ_2000_10_p954556_sf-7922_sfr0103fw_st29030_01030_n_81125030085_stal_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_element_separ_2000_10_p954556_sf-7922_sfr0103fw_st29030_01030_n_81125030085_stal_5.jpg</picture>
+      <description>Фильтр топливный (элемент) Separ, арт. 01030/FU9003/ST29030/Н 81.12503.0085/2000/10/ P954556/SF-7922/81.12503-0086/89*89*54. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в топливные системы двигательных установок. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>01030/FU9003/ST29030/Н 81.12503.0085/2000/10/ P954556/SF-7922/81.12503-0086/89*89*54</vendorCode>
+      <param name="Артикул">01030/FU9003/ST29030/Н 81.12503.0085/2000/10/ P954556/SF-7922/81.12503-0086/89*89*54</param>
+    </offer>
+    <offer id="2865221909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-element-separ-2000-10-p954556-sf-7922-sfr0103fw</url>
+      <name>Фильтр топливный (элемент) SEPAR ST29030</name>
+      <price>424</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_element_separ_2000_10_p954556_sf-7922_sfr0103fw_st29030_01030_n_81125030085_stal_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_element_separ_2000_10_p954556_sf-7922_sfr0103fw_st29030_01030_n_81125030085_stal_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_element_separ_2000_10_p954556_sf-7922_sfr0103fw_st29030_01030_n_81125030085_stal_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_element_separ_2000_10_p954556_sf-7922_sfr0103fw_st29030_01030_n_81125030085_stal_5.jpg</picture>
+      <description>Фильтр топливный (элемент) SEPAR, арт. ST29030/01030/Н 81.12503.0085/2000/10/P954556/SF-7922/SFR0103FW Stal. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в топливные системы двигательных установок. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST29030/01030/Н 81.12503.0085/2000/10/P954556/SF-7922/SFR0103FW Stal</vendorCode>
+      <param name="Артикул">ST29030/01030/Н 81.12503.0085/2000/10/P954556/SF-7922/SFR0103FW Stal</param>
+    </offer>
+    <offer id="2865222109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-1000424916-1000053557-1000422381</url>
+      <name>Фильтр топливный PL420</name>
+      <price>650</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_1000424916_1000053557_1000422381_pl420_612600081335_1001367882_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_1000424916_1000053557_1000422381_pl420_612600081335_1001367882_3.jpg</picture>
+      <description>Фильтр топливный, арт. PL420/612600081335/1001367882/1000424916/1000053557/1000422381. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в топливные системы двигательных установок. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>PL420/612600081335/1001367882/1000424916/1000053557/1000422381</vendorCode>
+      <param name="Артикул">PL420/612600081335/1001367882/1000424916/1000053557/1000422381</param>
+    </offer>
+    <offer id="2865222309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-1000964807-1000747688</url>
+      <name>Фильтр топливный 1000964807/1000747688 ST20049</name>
+      <price>1130</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_1000964807_1000747688_st20049_612640080444_fu-1001_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_1000964807_1000747688_st20049_612640080444_fu-1001_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_1000964807_1000747688_st20049_612640080444_fu-1001_3.jpg</picture>
+      <description>Фильтр топливный 1000964807/1000747688, арт. ST20049/612640080444/FU-1001. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в топливные системы двигательных установок. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST20049/612640080444/FU-1001</vendorCode>
+      <param name="Артикул">ST20049/612640080444/FU-1001</param>
+    </offer>
+    <offer id="2865222709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-3308638-sfc5705-65-12503-5016b-1-13240044-1-97743178</url>
+      <name>Фильтр топливный ST20806 CX806 / FS1212 / 113240-0441 / 3308638</name>
+      <price>382</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/st20806_fs1212_sfc5705_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st20806_fs1212_sfc5705_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st20806_fs1212_sfc5705_4.jpg</picture>
+      <description>Фильтр топливный, арт. ST20806/CX806/FS1212/113240-0441/3308638/SFC5705/65.12503-5016B/1-13240044-1/97743178. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в топливные системы двигательных установок. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST20806/CX806/FS1212/113240-0441/3308638/SFC5705/65.12503-5016B/1-13240044-1/97743178</vendorCode>
+      <param name="Артикул">ST20806/CX806/FS1212/113240-0441/3308638/SFC5705/65.12503-5016B/1-13240044-1/97743178</param>
+    </offer>
+    <offer id="2865222909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-551329-bf1280-11e1-70210</url>
+      <name>Фильтр топливный ST20812</name>
+      <price>365</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_551329_bf1280_11e1-70210_st20812_cx812_fs1280_sfc5706_stal_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_551329_bf1280_11e1-70210_st20812_cx812_fs1280_sfc5706_stal_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_551329_bf1280_11e1-70210_st20812_cx812_fs1280_sfc5706_stal_3.jpg</picture>
+      <description>Фильтр топливный, арт. ST20812/CX812/FS1280/SFC5706/551329/BF1280/11E1-70210 Stal. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в топливные системы двигательных установок. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>ST20812/CX812/FS1280/SFC5706/551329/BF1280/11E1-70210 Stal</vendorCode>
+      <param name="Артикул">ST20812/CX812/FS1280/SFC5706/551329/BF1280/11E1-70210 Stal</param>
+    </offer>
+    <offer id="2865223109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-600-311-3750</url>
+      <name>Фильтр топливный 600-311-3750 ST20313</name>
+      <price>487</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_600-311-3750_st20313_ff5488_fc5713_p550774_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_600-311-3750_st20313_ff5488_fc5713_p550774_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_600-311-3750_st20313_ff5488_fc5713_p550774_4.jpg</picture>
+      <description>Фильтр топливный 600-311-3750, арт. ST20313/FF5488/FC5713/P550774. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в топливные системы двигательных установок. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>ST20313/FF5488/FC5713/P550774</vendorCode>
+      <param name="Артикул">ST20313/FF5488/FC5713/P550774</param>
+    </offer>
+    <offer id="2865223309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-600-311-8293-ff5253-p550106</url>
+      <name>Фильтр топливный 600-311-8293/FF5253/P550106 ST20733</name>
+      <price>324</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_600-311-8293_ff5253_p550106_st20733_cx733_600-311-8281_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_600-311-8293_ff5253_p550106_st20733_cx733_600-311-8281_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_600-311-8293_ff5253_p550106_st20733_cx733_600-311-8281_3.jpg</picture>
+      <description>Фильтр топливный 600-311-8293/FF5253/P550106, арт. ST20733/CX733/600-311-8281. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в топливные системы двигательных установок. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST20733/CX733/600-311-8281</vendorCode>
+      <param name="Артикул">ST20733/CX733/600-311-8281</param>
+    </offer>
+    <offer id="2865223509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-600-319-3111-fs1006-fs1216-p551006</url>
+      <name>Фильтр топливный ST20829</name>
+      <price>1021</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_600-319-3111_fs1006_fs1216_p551006_st20829_cx829_sfc-5601-02_3089916_stal_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_600-319-3111_fs1006_fs1216_p551006_st20829_cx829_sfc-5601-02_3089916_stal_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_600-319-3111_fs1006_fs1216_p551006_st20829_cx829_sfc-5601-02_3089916_stal_4.jpg</picture>
+      <description>Фильтр топливный, арт. ST20829/CX829/SFC-5601-02/3089916/600-319-3111/FS1006/FS1216/P551006. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в топливные системы двигательных установок. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST20829/CX829/SFC-5601-02/3089916/600-319-3111/FS1006/FS1216/P551006</vendorCode>
+      <param name="Артикул">ST20829/CX829/SFC-5601-02/3089916/600-319-3111/FS1006/FS1216/P551006</param>
+    </offer>
+    <offer id="2865223709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-612630080087-1000422382-1000053555</url>
+      <name>Фильтр топливный ST20627</name>
+      <price>937</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/st20627_stcx627_20430751_fc7104_stal.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st20627_stcx627_20430751_fc7104_stal_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st20627_stcx627_20430751_fc7104_stal_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st20627_stcx627_20430751_fc7104_stal_2.jpg</picture>
+      <description>Фильтр топливный, арт. ST20627/STCX627/20430751/FC7104/612630080087/1000422382/1000053555 stal. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в топливные системы двигательных установок. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST20627/STCX627/20430751/FC7104/612630080087/1000422382/1000053555 stal</vendorCode>
+      <param name="Артикул">ST20627/STCX627/20430751/FC7104/612630080087/1000422382/1000053555 stal</param>
+    </offer>
+    <offer id="2865223909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-7511-1117010-80676462-8193841-p550372-4110000727162</url>
+      <name>Фильтр топливный 7511.1117010/80676462/8193841/P550372/4110000727162 ST20629</name>
+      <price>568</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_75111117010_80676462_8193841_p550372_4110000727162_st20629_cx629_ff5272_20805349_fc7102_wdk940_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_75111117010_80676462_8193841_p550372_4110000727162_st20629_cx629_ff5272_20805349_fc7102_wdk940_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_75111117010_80676462_8193841_p550372_4110000727162_st20629_cx629_ff5272_20805349_fc7102_wdk940_3.jpg</picture>
+      <description>Фильтр топливный 7511.1117010/80676462/8193841/P550372/4110000727162, арт. ST20629/CX629/FF5272/20805349/FC7102/WDK940. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в топливные системы двигательных установок. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST20629/CX629/FF5272/20805349/FC7102/WDK940</vendorCode>
+      <param name="Артикул">ST20629/CX629/FF5272/20805349/FC7102/WDK940</param>
+    </offer>
+    <offer id="2865224109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-898075-8540-898075-8540-t2</url>
+      <name>Фильтр топливный 898075-8540/898075-8540-Т2 ST20880</name>
+      <price>624</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_898075-8540_898075-8540-t2_st20880_4679981_ef2702_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_898075-8540_898075-8540-t2_st20880_4679981_ef2702_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_898075-8540_898075-8540-t2_st20880_4679981_ef2702_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_898075-8540_898075-8540-t2_st20880_4679981_ef2702_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_898075-8540_898075-8540-t2_st20880_4679981_ef2702_3.jpg</picture>
+      <description>Фильтр топливный 898075-8540/898075-8540-Т2, арт. ST20880/4679981/EF2702. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в топливные системы двигательных установок. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>ST20880/4679981/EF2702</vendorCode>
+      <param name="Артикул">ST20880/4679981/EF2702</param>
+    </offer>
+    <offer id="2865224309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-9y-4421-p550440-fc-7903-st20811-75208272</url>
+      <name>Фильтр топливный FF5052</name>
+      <price>440</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_9y-4421_p550440_fc-7903_st20811_75208272_ff5052_3931063_g-150564_6742-01-3790_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_9y-4421_p550440_fc-7903_st20811_75208272_ff5052_3931063_g-150564_6742-01-3790_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_9y-4421_p550440_fc-7903_st20811_75208272_ff5052_3931063_g-150564_6742-01-3790_4.jpg</picture>
+      <description>Фильтр топливный, арт. FF5052/3931063/G-150564/6742-01-3790/9Y-4421/P550440/FC-7903/ST20811/75208272. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в топливные системы двигательных установок. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>FF5052/3931063/G-150564/6742-01-3790/9Y-4421/P550440/FC-7903/ST20811/75208272</vendorCode>
+      <param name="Артикул">FF5052/3931063/G-150564/6742-01-3790/9Y-4421/P550440/FC-7903/ST20811/75208272</param>
+    </offer>
+    <offer id="2865224509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-cx2040-073-01-0038-sf191310-sf191330</url>
+      <name>Фильтр топливный CX2040/073-01-0038/SF191310/SF191330 ST22040</name>
+      <price>360</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_cx2040_073-01-0038_sf191310_sf191330_st22040_p552040_fs1207_fs20403_glq007357390_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_cx2040_073-01-0038_sf191310_sf191330_st22040_p552040_fs1207_fs20403_glq007357390_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_cx2040_073-01-0038_sf191310_sf191330_st22040_p552040_fs1207_fs20403_glq007357390_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_cx2040_073-01-0038_sf191310_sf191330_st22040_p552040_fs1207_fs20403_glq007357390_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_cx2040_073-01-0038_sf191310_sf191330_st22040_p552040_fs1207_fs20403_glq007357390_3.jpg</picture>
+      <description>Фильтр топливный CX2040/073-01-0038/SF191310/SF191330, арт. ST22040/P552040/FS1207/FS20403/GLQ007357390. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в топливные системы двигательных установок. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST22040/P552040/FS1207/FS20403/GLQ007357390</vendorCode>
+      <param name="Артикул">ST22040/P552040/FS1207/FS20403/GLQ007357390</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

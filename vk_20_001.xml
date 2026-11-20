@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346582509">Адаптеры, коронки, зубья</category>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346584509" parentId="346582109">XCMG LW300 и ZL30</category>
+      <category id="346584709" parentId="346582109">XCMG LW500 и ZL50</category>
+      <category id="346584909" parentId="346582109">SEM 655D</category>
+      <category id="346586309" parentId="346582909">Cummins NTA855C280, NTA855C360</category>
+      <category id="346586709" parentId="346582909">Weichai WD10, WD615, TD226, WP6G</category>
+      <category id="346587109" parentId="346582909">Shanghai SC9D220G2B1, C6114, D9-220</category>
+      <category id="346587309" parentId="346582909">Yuchai YC6108G, YC6B125, YC4108</category>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="1684113" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gidrocilindr-povorota-rulevoj-sem-653d-655d-656d</url>
+      <name>Гидроцилиндр поворота (рулевой) SEM 653D 655D 656D W054500000B</name>
+      <price>34600</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/gidrocilindr_povorota_rulevoj_sem_653d_655d_656d_50f-2_w054500000b_5227739_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidrocilindr_povorota_rulevoj_sem_653d_655d_656d_50f-2_w054500000b_5227739_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidrocilindr_povorota_rulevoj_sem_653d_655d_656d_50f-2_w054500000b_5227739_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidrocilindr_povorota_rulevoj_sem_653d_655d_656d_50f-2_w054500000b_5227739_1.jpg</picture>
+      <description>Рулевой гидроцилиндр для SEM 653D, 655D, 656D (арт. W054500000B / 5227739) отвечает за точный и плавный поворот машины. Надёжное уплотнение и прочный шток рассчитаны на тяжёлые нагрузки в карьере и на стройплощадке. Подберём по артикулу. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W054500000B/5227739</vendorCode>
+      <param name="Артикул">W054500000B/5227739</param>
+    </offer>
+    <offer id="1684513" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gidrocilindr-povorotnyj-rulevoj-lw300f</url>
+      <name>Гидроцилиндр поворотный/рулевой LW300F 250100220</name>
+      <price>23600</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/gidrocilindr_povorotnyjrulevoj_lw300f_250100220_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidrocilindr_povorotnyjrulevoj_lw300f_250100220_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidrocilindr_povorotnyjrulevoj_lw300f_250100220_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidrocilindr_povorotnyjrulevoj_lw300f_250100220_5.jpg</picture>
+      <description>Гидроцилиндр поворота (рулевой) для погрузчика LW300F, арт. 250100220. Обеспечивает уверенное управление машиной даже под полной нагрузкой. Если руль стал «ватным» или появились подтёки масла, замена этого узла быстро вернёт технике послушность. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>250100220</vendorCode>
+      <param name="Артикул">250100220</param>
+    </offer>
+    <offer id="1684713" available="true">
+      <url>https://stalbiznes.ru/magazin/product/glushitel-yc6108g</url>
+      <name>Глушитель YC6108G 1640H-1201100B</name>
+      <price>12600</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587309</categoryId>
+      <picture>https://stalbiznes.ru/d/glushitel_yc6108g_1640h-1201100b_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/glushitel_yc6108g_1640h-1201100b_11.jpg</picture>
+      <picture>https://stalbiznes.ru/d/glushitel_yc6108g_1640h-1201100b_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/glushitel_yc6108g_1640h-1201100b_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/glushitel_yc6108g_1640h-1201100b_5.jpg</picture>
+      <description>Глушитель для двигателей YC6108G, арт. 1640H-1201100B. Снижает уровень шума выхлопа и отводит газы от оператора. Устанавливается взамен прогоревшего или повреждённого и помогает спокойно отработать смену без лишнего гула. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>1640H-1201100B</vendorCode>
+      <param name="Артикул">1640H-1201100B</param>
+    </offer>
+    <offer id="1685113" available="true">
+      <url>https://stalbiznes.ru/magazin/product/zamok-zazhiganiya-lw300-lw500</url>
+      <name>Замок зажигания LW300 LW500 803604500</name>
+      <price>2145</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/zamok_zazhiganiya_lw300_lw500_803604500_08086-10000_jk406c-2_jk412_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zamok_zazhiganiya_lw300_lw500_803604500_08086-10000_jk406c-2_jk412_4.jpg</picture>
+      <description>Замок зажигания для погрузчиков LW300 и LW500. Подбор под артикулы 803604500, JK406C-2, JK412. Если техника запускается с трудом или ключ заедает, замена замка избавит от простоев в самый неподходящий момент. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>803604500/JK406C-2/JK412</vendorCode>
+      <param name="Артикул">803604500/JK406C-2/JK412</param>
+    </offer>
+    <offer id="1706713" available="true">
+      <url>https://stalbiznes.ru/magazin/product/motor-otopitelya</url>
+      <name>Мотор отопителя 860118419</name>
+      <price>7900</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582109</categoryId>
+      <picture>https://stalbiznes.ru/d/motor_otopitelya_860118419_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motor_otopitelya_860118419_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motor_otopitelya_860118419_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motor_otopitelya_860118419_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motor_otopitelya_860118419_6.jpg</picture>
+      <description>Мотор отопителя кабины, арт. 860118419. Обеспечивает стабильный поток тёплого воздуха в холодное время года и помогает не запотевать стёклам. Комфортная кабина — это внимательный оператор и безопасная работа в любую погоду. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>860118419</vendorCode>
+      <param name="Артикул">860118419</param>
+    </offer>
+    <offer id="1707313" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-vodyanoj-pompa-dvigatelya-shanghai-sc9d-d6114-d9-220-d6114zqb</url>
+      <name>Насос водяной (помпа) двигателя Shanghai SC9D D6114 D9-220 D6114ZQB</name>
+      <price>3900</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587109</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_pompa_dvigatelya_shanghai_sc9d_d6114_d9-220_d6114zqb_d20-000-32b_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_pompa_dvigatelya_shanghai_sc9d_d6114_d9-220_d6114zqb_d20-000-32b_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_pompa_dvigatelya_shanghai_sc9d_d6114_d9-220_d6114zqb_d20-000-32b_1.jpg</picture>
+      <description>Водяной насос (помпа) для двигателей Shanghai SC9D, D6114, D9-220, арт. D6114ZQB / D20-000-32+B. Обеспечивает бесперебойную циркуляцию охлаждающей жидкости и защищает мотор от перегрева. Заменить помпу вовремя дешевле, чем ремонтировать двигатель. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>D6114ZQB/D20-000-32+B</vendorCode>
+      <param name="Артикул">D6114ZQB/D20-000-32+B</param>
+    </offer>
+    <offer id="1710313" available="true">
+      <url>https://stalbiznes.ru/magazin/product/natyazhitel-remnya-d16a-003-03-c</url>
+      <name>Натяжитель ремня D16A-003-03+C</name>
+      <price>2500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587109</categoryId>
+      <picture>https://stalbiznes.ru/d/natyazhitel_remnya_d16a-003-03c_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/natyazhitel_remnya_d16a-003-03c_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/natyazhitel_remnya_d16a-003-03c_1.jpg</picture>
+      <description>Натяжитель приводного ремня, арт. D16A-003-03+C. Поддерживает правильное натяжение ремня, чтобы генератор, помпа и вентилятор работали без пробуксовки. Продлевает срок службы самого ремня и навесных агрегатов. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>D16A-003-03+C</vendorCode>
+      <param name="Артикул">D16A-003-03+C</param>
+    </offer>
+    <offer id="1711313" available="true">
+      <url>https://stalbiznes.ru/magazin/product/otopitel-lw500f</url>
+      <name>Отопитель LW500F 251800933</name>
+      <price>16000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/otopitel_lw500f_251800933_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/otopitel_lw500f_251800933_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/otopitel_lw500f_251800933_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/otopitel_lw500f_251800933_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/otopitel_lw500f_251800933_6.jpg</picture>
+      <description>Отопитель кабины для LW500F, арт. 251800933. Создаёт тёплую и сухую обстановку в кабине в любое время года и помогает быстро оттаивать стёкла. Работа в комфортных условиях повышает концентрацию и производительность оператора. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>251800933</vendorCode>
+      <param name="Артикул">251800933</param>
+    </offer>
+    <offer id="1712713" available="true">
+      <url>https://stalbiznes.ru/magazin/product/pereklyuchatel-podrulevoj-500kv-xcmg-zl50fv</url>
+      <name>Переключатель подрулевой 500KV XCMG ZL50FV 252911971</name>
+      <price>4700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/pereklyuchatel_podrulevoj_500kv_xcmg_zl50fv_252911971_251708483_252911971_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/pereklyuchatel_podrulevoj_500kv_xcmg_zl50fv_252911971_251708483_252911971_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/pereklyuchatel_podrulevoj_500kv_xcmg_zl50fv_252911971_251708483_252911971_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/pereklyuchatel_podrulevoj_500kv_xcmg_zl50fv_252911971_251708483_252911971_1.jpg</picture>
+      <description>Подрулевой переключатель 500KV для XCMG ZL50FV, арт. 252911971 / 251708483. Управление световыми приборами и сигналами у оператора всегда под рукой. Замена изношенного переключателя возвращает чёткий отклик и безопасность на площадке. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>252911971/251708483/252911971</vendorCode>
+      <param name="Артикул">252911971/251708483/252911971</param>
+    </offer>
+    <offer id="1713513" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podushka-krepleniya-kabiny-v-sbore-xcmg-zl50gv</url>
+      <name>Подушка крепления кабины в сборе XCMG ZL50GV 252900306</name>
+      <price>4357</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/podushka_krepleniya_kabiny_v_sbore_xcmg_zl50gv_252900306_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podushka_krepleniya_kabiny_v_sbore_xcmg_zl50gv_252900306_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podushka_krepleniya_kabiny_v_sbore_xcmg_zl50gv_252900306_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podushka_krepleniya_kabiny_v_sbore_xcmg_zl50gv_252900306_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podushka_krepleniya_kabiny_v_sbore_xcmg_zl50gv_252900306_2.jpg</picture>
+      <description>Подушка крепления кабины в сборе для XCMG ZL50GV, арт. 252900306. Гасит вибрации и удары, не передавая их оператору, и надёжно удерживает кабину на раме. Свежая подушка заметно снижает усталость за смену. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>252900306</vendorCode>
+      <param name="Артикул">252900306</param>
+    </offer>
+    <offer id="1713713" available="true">
+      <url>https://stalbiznes.ru/magazin/product/privod-ventilyatora-1</url>
+      <name>Привод вентилятора D16A-010-01A</name>
+      <price>11515</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/privod_ventilyatora_612600100143_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/privod_ventilyatora_d16a-010-01a_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/privod_ventilyatora_d16a-010-01a_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/privod_ventilyatora_d16a-010-01a_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/privod_ventilyatora_d16a-010-01a_1.jpg</picture>
+      <description>Привод вентилятора, арт. D16A-010-01A. Отвечает за стабильную работу вентилятора системы охлаждения. Исправный привод держит температуру двигателя в норме и защищает технику от перегрева в жару и под нагрузкой. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>D16A-010-01A</vendorCode>
+      <param name="Артикул">D16A-010-01A</param>
+    </offer>
+    <offer id="1714113" available="true">
+      <url>https://stalbiznes.ru/magazin/product/signal-zadnego-hoda-yc-208</url>
+      <name>Сигнал заднего хода 803506821</name>
+      <price>4173</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/signal_zadnego_hoda_803506821_yc-208_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/signal_zadnego_hoda_803506821_yc-208_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/signal_zadnego_hoda_803506821_yc-208_5.jpg</picture>
+      <description>Сигнал заднего хода, арт. 803506821 (YC-208). Громкий предупреждающий звук при движении назад помогает избежать столкновений и травм на площадке. Простая в установке и важная для безопасности деталь. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>803506821 (YC-208)</vendorCode>
+      <param name="Артикул">803506821 (YC-208)</param>
+    </offer>
+    <offer id="1717913" available="true">
+      <url>https://stalbiznes.ru/magazin/product/support-tormoznoj-kolodka-pryamougolnik-6-otv-otv-12mm</url>
+      <name>Суппорт тормозной (колодка прямоугольник, 6 отв.) отв.12мм W-18-00177</name>
+      <price>12700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582109</categoryId>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_zl50gn_956gt_kolodka_pryamougolnik_6_otv_otv12mm_w-18-00177_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_zl50gn_956gt_kolodka_pryamougolnik_6_otv_otv12mm_w-18-00177_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_zl50gn_956gt_kolodka_pryamougolnik_6_otv_otv12mm_w-18-00177_3.jpg</picture>
+      <description>Тормозной суппорт (колодка прямоугольник, 6 отверстий, отверстие 12 мм), арт. W-18-00177. Обеспечивает уверенное торможение под нагрузкой и на спусках. Надёжные тормоза — это безопасность оператора и сохранность техники. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>W-18-00177</vendorCode>
+      <param name="Артикул">W-18-00177</param>
+    </offer>
+    <offer id="15640113" available="true">
+      <url>https://stalbiznes.ru/magazin/product/turbokompressor-sc9d-220-d9-220-d38-000-720-td07s</url>
+      <name>Турбокомпрессор SC9D-220 D9-220 D38-000-720 TD07S</name>
+      <price>13100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587109</categoryId>
+      <picture>https://stalbiznes.ru/d/turbokompressor_sc9d-220_d9-220_d38-000-720_td07s_860119546_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_sc9d-220_d9-220_d38-000-720_td07s_860119546_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_sc9d-220_d9-220_d38-000-720_td07s_860119546_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_sc9d-220_d9-220_d38-000-720_td07s_860119546_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_sc9d-220_d9-220_d38-000-720_td07s_860119546_6.jpg</picture>
+      <description>Турбокомпрессор для двигателей SC9D-220 и D9-220, арт. D38-000-720 / TD07S / 860119546. Повышает мощность и отзывчивость мотора, помогает экономить топливо. Подходит для замены изношенной турбины и возвращает тягу под нагрузкой. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>D38-000-720/TD07S/860119546</vendorCode>
+      <param name="Артикул">D38-000-720/TD07S/860119546</param>
+    </offer>
+    <offer id="15725913" available="true">
+      <url>https://stalbiznes.ru/magazin/product/turbokompressor-wd615-j90s-2</url>
+      <name>Турбокомпрессор WD615 J90S-2 61560113227</name>
+      <price>11369</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/turbokompressor_wd615_61560113227_j90s-2_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_wd615_61560113227_j90s-2_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_wd615_61560113227_j90s-2_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_wd615_61560113227_j90s-2_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_wd615_61560113227_j90s-2_4.jpg</picture>
+      <description>Турбокомпрессор J90S-2 для двигателей Weichai WD615, арт. 61560113227. Возвращает мощность и приёмистость двигателя, снижает дымность выхлопа. Хороший способ вернуть технике прежнюю тягу без капитального ремонта. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>61560113227</vendorCode>
+      <param name="Артикул">61560113227</param>
+    </offer>
+    <offer id="203002716" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-shesternya-shlifovannaya-usilennaya</url>
+      <name>Вал шестерня 175-27-31233 (шлифованная, усиленная)</name>
+      <price>36500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_shesternya_shlifovannaya_usilennaya_175-27-31233_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_shesternya_shlifovannaya_usilennaya_175-27-31233_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_shesternya_shlifovannaya_usilennaya_175-27-31233_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_shesternya_shlifovannaya_usilennaya_175-27-31233_1.jpg</picture>
+      <description>Вал шестерня, арт. 175-27-31233. Вал в системе управления поворотом и бортовом редукторе передаёт вращение и рассчитан на высокие нагрузки. Исполнение: шлифованная, усиленная. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Износ шлицев и посадочных мест даёт люфт, замена вовремя защищает смежные узлы. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-27-31233 (шлифованная, усиленная)</vendorCode>
+      <param name="Артикул">175-27-31233 (шлифованная, усиленная)</param>
+    </offer>
+    <offer id="203004916" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-transmissii-vyhod-pod-shtucer-s-rezboj-original-07433-71103</url>
+      <name>Насос трансмиссии 07433-71103 оригинал</name>
+      <price>10700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_transmissii_vyhod_pod_shtucer_s_rezboj_original_07433-71103_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_transmissii_vyhod_pod_shtucer_s_rezboj_original_07433-71103_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_transmissii_vyhod_pod_shtucer_s_rezboj_original_07433-71103_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_transmissii_vyhod_pod_shtucer_s_rezboj_original_07433-71103_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_transmissii_vyhod_pod_shtucer_s_rezboj_original_07433-71103_8.jpg</picture>
+      <description>Насос трансмиссии, арт. 07433-71103 (выход под штуцер с резьбой) оригинал. Насос трансмиссии подаёт масло в гидротрансформатор и коробку передач и создаёт рабочее давление. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Просадка давления масла — главный признак износа, замена насоса возвращает трансмиссии нормальную работу. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>07433-71103 (выход под штуцер с резьбой) оригинал</vendorCode>
+      <param name="Артикул">07433-71103 (выход под штуцер с резьбой) оригинал</param>
+    </offer>
+    <offer id="203005316" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-transmissii-sd32-zd220-3-original</url>
+      <name>Насос трансмиссии SD32 ZD220-3 07433-71103 (оригинал)</name>
+      <price>12109</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_transmissii_sd32_zd220-3_original_07433-71103_004903049a5600000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_transmissii_sd32_zd220-3_original_07433-71103_004903049a5600000_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_transmissii_sd32_zd220-3_original_07433-71103_004903049a5600000_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_transmissii_sd32_zd220-3_original_07433-71103_004903049a5600000_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_transmissii_sd32_zd220-3_original_07433-71103_004903049a5600000_11.jpg</picture>
+      <description>Насос трансмиссии SD32 ZD220-3, арт. 07433-71103/004903049A5600000. Насос трансмиссии подаёт масло в гидротрансформатор и коробку передач и создаёт рабочее давление. Исполнение: оригинал. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Просадка давления масла — главный признак износа, замена насоса возвращает трансмиссии нормальную работу. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>07433-71103/004903049A5600000 (оригинал)</vendorCode>
+      <param name="Артикул">07433-71103/004903049A5600000 (оригинал)</param>
+    </offer>
+    <offer id="203006116" available="true">
+      <url>https://stalbiznes.ru/magazin/product/koronka-dx420-520-solar420-500</url>
+      <name>Коронка DX420/520/Solar420/500/Sany500 2713-1236RC</name>
+      <price>4149</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/koronka_dx420_520_solar420_500_2713-1236rc_230111-00031_2713-1271_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_dx420_520_solar420_500_2713-1236rc_230111-00031_2713-1271_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_dx420_520_solar420_500_2713-1236rc_230111-00031_2713-1271_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_dx420_520_solar420_500_2713-1236rc_230111-00031_2713-1271_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_dx420_520_solar420_500_2713-1236rc_230111-00031_2713-1271_1.jpg</picture>
+      <description>Коронка DX420/520/Solar420/500/Sany500, арт. 2713-1236RC/230111-00031/2713-1271/60265885. Деталь, которая определяет эффективность навесного оборудования. Вовремя замените изношенные элементы, чтобы не повредить основу ковша или отвала. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>2713-1236RC/230111-00031/2713-1271/60265885</vendorCode>
+      <param name="Артикул">2713-1236RC/230111-00031/2713-1271/60265885</param>
+    </offer>
+    <offer id="203347116" available="true">
+      <url>https://stalbiznes.ru/magazin/product/forsunka-toplivnaya-original-4914505</url>
+      <name>Форсунка топливная 4914505 оригинал</name>
+      <price>11764</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/forsunka_toplivnaya_original_4914505_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/forsunka_toplivnaya_original_4914505_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/forsunka_toplivnaya_original_4914505_1.jpg</picture>
+      <description>Форсунка топливная, арт. 4914505 ORIGINAL. Точная сборка и качественные материалы рассчитаны на тяжёлые условия эксплуатации. Своевременная замена возвращает технике мощность и надёжность. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>4914505 ORIGINAL</vendorCode>
+      <param name="Артикул">4914505 ORIGINAL</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

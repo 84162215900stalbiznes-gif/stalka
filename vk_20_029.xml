@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346587309" parentId="346582909">Yuchai YC6108G, YC6B125, YC4108</category>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865147109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-kpp-sd16</url>
+      <name>Ремкомплект КПП SD16 16Y-15-00000B</name>
+      <price>4285</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_kpp_sd16_16y-15-00000b_1.jpg</picture>
+      <description>Ремкомплект КПП SD16, арт. 16Y-15-00000B. Ремкомплект содержит детали для восстановления коробки передач без замены узла целиком. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Нужные детали собраны в одном заказе, поэтому ремонт идёт быстрее. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-15-00000B</vendorCode>
+      <param name="Артикул">16Y-15-00000B</param>
+    </offer>
+    <offer id="2865147509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/solnechnaya-shesternya-v-kpp-sd16</url>
+      <name>Солнечная шестерня в КПП SD16 16Y-15-00016</name>
+      <price>2453</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/solnechnaya_shesternya_v_kpp_sd16_16y-15-00016_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/solnechnaya_shesternya_v_kpp_sd16_16y-15-00016_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/solnechnaya_shesternya_v_kpp_sd16_16y-15-00016_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/solnechnaya_shesternya_v_kpp_sd16_16y-15-00016_1.jpg</picture>
+      <description>Солнечная шестерня в КПП SD16, арт. 16Y-15-00016. Солнечная шестерня передаёт крутящий момент на сателлиты планетарного механизма. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Износ зубьев даёт шум и потерю передаваемого момента, замена возвращает коробке плавную работу. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-15-00016</vendorCode>
+      <param name="Артикул">16Y-15-00016</param>
+    </offer>
+    <offer id="2865147709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/stator-turbiny-gidrotransformatora</url>
+      <name>Статор турбины гидротрансформатора 16Y-11-00012</name>
+      <price>3848</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/stator_turbiny_gidrotransformatora_16y-11-00012_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/stator_turbiny_gidrotransformatora_16y-11-00012_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/stator_turbiny_gidrotransformatora_16y-11-00012_4.jpg</picture>
+      <description>Статор турбины гидротрансформатора, арт. 16Y-11-00012. Статор направляет поток масла между турбиной и насосным колесом и повышает передаваемый момент. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Замена изношенного статора возвращает гидротрансформатору эффективность. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-11-00012</vendorCode>
+      <param name="Артикул">16Y-11-00012</param>
+    </offer>
+    <offer id="2865147909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/stopornoe-kolco</url>
+      <name>Стопорное кольцо 16Y-15-00082</name>
+      <price>50</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/16y-15-00082_kolco_stopornoe_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-15-00082_kolco_stopornoe_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-15-00082_kolco_stopornoe_4.jpg</picture>
+      <description>Стопорное кольцо, арт. 16Y-15-00082. Стопорное кольцо удерживает детали на валу или в корпусе в гидротрансформаторе и коробке передач от смещения. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Деформированное или ослабшее кольцо лучше менять при каждой разборке узла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-15-00082</vendorCode>
+      <param name="Артикул">16Y-15-00082</param>
+    </offer>
+    <offer id="2865148109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/turbina-gidrotransformatora</url>
+      <name>Турбина гидротрансформатора 16Y-11-20000</name>
+      <price>11876</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/turbina_gidrotransformatora_16y-11-20000_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbina_gidrotransformatora_16y-11-20000_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbina_gidrotransformatora_16y-11-20000_3.jpg</picture>
+      <description>Турбина гидротрансформатора, арт. 16Y-11-20000. Турбина гидротрансформатора воспринимает поток масла от насосного колеса и передаёт момент на вал турбины. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Повреждённые лопатки снижают тягу и греют масло, поэтому замена возвращает трансмиссии отзывчивость. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-11-20000</vendorCode>
+      <param name="Артикул">16Y-11-20000</param>
+    </offer>
+    <offer id="2865148309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/uplotnenie-maslyannoe-salnik-80-105-13-07011-00080</url>
+      <name>Уплотнение масляное (сальник) (80*105*13) 07011-00080 07011-50080</name>
+      <price>235</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/uplotnenie_maslyannoe_salnik_80x105x13_07011-00080_07011-50080_07011-10080_07011-70080_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/uplotnenie_maslyannoe_salnik_80x105x13_07011-00080_07011-50080_07011-10080_07011-70080_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/uplotnenie_maslyannoe_salnik_80x105x13_07011-00080_07011-50080_07011-10080_07011-70080_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/uplotnenie_maslyannoe_salnik_80x105x13_07011-00080_07011-50080_07011-10080_07011-70080_1.jpg</picture>
+      <description>Уплотнение маслянное (сальник) (80*105*13) 07011-00080, арт. 07011-50080/07011-10080/07011-70080. Масляное уплотнение в гидротрансформаторе и коробке передач удерживает смазку и защищает от грязи. Типоразмер 80х105х13 мм. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Заменяйте при подтёках масла, чтобы не потерять смазку. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>07011-50080/07011-10080/07011-70080</vendorCode>
+      <param name="Артикул">07011-50080/07011-10080/07011-70080</param>
+    </offer>
+    <offer id="2865148509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/uplotnenie-plavayushchee-salnik</url>
+      <name>Уплотнение плавающее (сальник) 16Y-15-11000</name>
+      <price>415</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/16y-15-11000_uplotnenie_plavayushchee_salnik_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-15-11000_uplotnenie_plavayushchee_salnik_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-15-11000_uplotnenie_plavayushchee_salnik_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-15-11000_uplotnenie_plavayushchee_salnik_1.jpg</picture>
+      <description>Уплотнение плавающее (сальник), арт. 16Y-15-11000. Плавающее уплотнение герметизирует вращающийся узел и удерживает масло внутри. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Заменяйте при подтёках масла, чтобы не потерять смазку и не повредить подшипники. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-15-11000</vendorCode>
+      <param name="Артикул">16Y-15-11000</param>
+    </offer>
+    <offer id="2865148709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/flanec-stupica-napravlyayushchaya</url>
+      <name>Фланец/ступица направляющая 16Y-11-00019</name>
+      <price>3580</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/flanec_stupica_napravlyayushchaya_16y-11-00019_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_stupica_napravlyayushchaya_16y-11-00019_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_stupica_napravlyayushchaya_16y-11-00019_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_stupica_napravlyayushchaya_16y-11-00019_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_stupica_napravlyayushchaya_16y-11-00019_6.jpg</picture>
+      <description>Фланец/ступица направляющая, арт. 16Y-11-00019. Фланец соединяет гидротрансформатор с приводом и передаёт крутящий момент. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Замена изношенного фланца убирает биение и вибрацию узла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-11-00019</vendorCode>
+      <param name="Артикул">16Y-11-00019</param>
+    </offer>
+    <offer id="2865148909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-solnechnaya</url>
+      <name>Шестерня солнечная 16Y-15-00014</name>
+      <price>3283</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_solnechnaya_16y-15-00014_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_solnechnaya_16y-15-00014_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_solnechnaya_16y-15-00014_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_solnechnaya_16y-15-00014_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_solnechnaya_16y-15-00014_1.jpg</picture>
+      <description>Шестерня солнечная, арт. 16Y-15-00014. Солнечная шестерня передаёт крутящий момент на сателлиты планетарного механизма. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Износ зубьев даёт шум и потерю передаваемого момента, замена возвращает коробке плавную работу. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-15-00014</vendorCode>
+      <param name="Артикул">16Y-15-00014</param>
+    </offer>
+    <offer id="2865149109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shpilka</url>
+      <name>Шпилька 16Y-75-13003</name>
+      <price>150</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shpilka_16y-75-13003_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shpilka_16y-75-13003_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shpilka_16y-75-13003_4.jpg</picture>
+      <description>Шпилька, арт. 16Y-75-13003. Крепёж в гидротрансформаторе и коробке передач надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. При ремонте заменяйте изношенный или деформированный крепёж. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-75-13003</vendorCode>
+      <param name="Артикул">16Y-75-13003</param>
+    </offer>
+    <offer id="2865149309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shtucer</url>
+      <name>Штуцер 16Y-75-17000</name>
+      <price>1850</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shtucer_16y-75-17000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shtucer_16y-75-17000_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shtucer_16y-75-17000_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shtucer_16y-75-17000_1.jpg</picture>
+      <description>Штуцер, арт. 16Y-75-17000. Штуцер обеспечивает герметичное подключение трубок и рукавов в гидротрансформаторе и коробке передач. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Заменяйте при сорванной резьбе и подтёках масла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-75-17000</vendorCode>
+      <param name="Артикул">16Y-75-17000</param>
+    </offer>
+    <offer id="2865149509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shchup-zamera-urovnya-masla</url>
+      <name>Щуп замера уровня масла 16Y-15-02300</name>
+      <price>1023</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shchup_zamera_urovnya_masla_16y-15-02300_13m_3.jpg</picture>
+      <description>Щуп замера уровня масла, арт. 16Y-15-02300. Щуп позволяет быстро проверить уровень масла в коробке передач. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Правильный уровень масла продлевает ресурс шестерён и подшипников коробки. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-15-02300</vendorCode>
+      <param name="Артикул">16Y-15-02300</param>
+    </offer>
+    <offer id="2865149709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-privod-nasos-g</url>
+      <name>Вал (привод насос Г ) 16Y-02A-00033</name>
+      <price>3988</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_privod_nasos_g_16y-02a-00033_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_privod_nasos_g_16y-02a-00033_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_privod_nasos_g_16y-02a-00033_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_privod_nasos_g_16y-02a-00033_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_privod_nasos_g_16y-02a-00033_7.jpg</picture>
+      <description>Вал (привод насос Г ), арт. 16Y-02A-00033. Вал привода насоса передаёт крутящий момент от двигателя на насос и рассчитан на высокие нагрузки. Является частью двигательной установки бульдозера Shantui SD16. Износ вала проявляется вибрацией и падением подачи, поэтому замену лучше не откладывать: так вы убережёте насос и шестерни привода. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-02A-00033</vendorCode>
+      <param name="Артикул">16Y-02A-00033</param>
+    </offer>
+    <offer id="2865149909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/patrubok-radiatora</url>
+      <name>Патрубок радиатора 16Y-03B-00004</name>
+      <price>450</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/patrubok_radiatora_16y-03b-00004_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_radiatora_16y-03b-00004_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_radiatora_16y-03b-00004_1.jpg</picture>
+      <description>Патрубок радиатора, арт. 16Y-03B-00004. Патрубок радиатора соединяет радиатор с двигателем и обеспечивает циркуляцию охлаждающей жидкости. Является частью двигательной установки бульдозера Shantui SD16. Меняйте при трещинах, расслоении резины и подтёках, чтобы двигатель не ушёл в перегрев. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-03B-00004</vendorCode>
+      <param name="Артикул">16Y-03B-00004</param>
+    </offer>
+    <offer id="2865150309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/patrubok-radiatora-verhnij-uglovoj-90-grad-d-70</url>
+      <name>Патрубок радиатора верхний угловой 90 градусов D70мм 16Y-03A-00005</name>
+      <price>1200</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/patrubok_radiatora_nizhnij_uglovoj_90_grad_d-65_16y-03a-00008_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_radiatora_nizhnij_uglovoj_90_grad_d-65_16y-03a-00008_1.jpg</picture>
+      <description>Патрубок радиатора верхний угловой 90 градусов D70мм, арт. 16Y-03A-00005. Верхний угловой патрубок диаметром 70 мм с изгибом 90° подводит нагретую охлаждающую жидкость от двигателя к радиатору. Является частью двигательной установки бульдозера Shantui SD16. Точная геометрия упрощает установку без натяга, а целый патрубок исключает течи в соединении. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-03A-00005</vendorCode>
+      <param name="Артикул">16Y-03A-00005</param>
+    </offer>
+    <offer id="2865150709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/proushina-tyagi-nakonechnik</url>
+      <name>Проушина тяги (наконечник) 04250-50847</name>
+      <price>505</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/proushina_tyagi_nakonechnik_04250-50847_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/proushina_tyagi_nakonechnik_04250-50847_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/proushina_tyagi_nakonechnik_04250-50847_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/proushina_tyagi_nakonechnik_04250-50847_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/proushina_tyagi_nakonechnik_04250-50847_6.jpg</picture>
+      <description>Проушина тяги (наконечник), арт. 04250-50847. Наконечник (проушина) тяги образует шарнирное соединение и передаёт усилие без люфтов. Является частью двигательной установки бульдозера Shantui SD16. Выработанный наконечник даёт люфт и неточное управление, а замена возвращает чёткий отклик. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>04250-50847</vendorCode>
+      <param name="Артикул">04250-50847</param>
+    </offer>
+    <offer id="2865151509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/tros-gaza-sd-16</url>
+      <name>Трос газа (SD-16) 16Y-05C-01000</name>
+      <price>600</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/tros_gaza_sd-16_16y-05c-01000_4110001015003_193m_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tros_gaza_sd-16_16y-05c-01000_4110001015003_193m_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tros_gaza_sd-16_16y-05c-01000_4110001015003_193m_6.jpg</picture>
+      <description>Трос газа (SD-16), арт. 16Y-05C-01000/4110001015003. Трос газа передаёт усилие от органа управления на двигатель и регулирует подачу топлива. Является частью двигательной установки бульдозера Shantui SD16. Заменяйте при заедании и растяжении: двигатель будет отзывчиво менять обороты, а оператор сохранит контроль над машиной. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-05C-01000/4110001015003</vendorCode>
+      <param name="Артикул">16Y-05C-01000/4110001015003</param>
+    </offer>
+    <offer id="2865151709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/generator-yc6108-6b125-28v-35a</url>
+      <name>Генератор YC6108/6B125 (28V, 35A) 6105QA-3701010A</name>
+      <price>8500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587309</categoryId>
+      <picture>https://stalbiznes.ru/d/generator_yc6108_6b125_28v_35a_6105qa-3701010a_397-3701100_jfwz29_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_yc6108_6b125_28v_35a_6105qa-3701010a_397-3701100_jfwz29_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_yc6108_6b125_28v_35a_6105qa-3701010a_397-3701100_jfwz29_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_yc6108_6b125_28v_35a_6105qa-3701010a_397-3701100_jfwz29_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_yc6108_6b125_28v_35a_6105qa-3701010a_397-3701100_jfwz29_1.jpg</picture>
+      <description>Генератор YC6108/6B125 (28V, 35A), арт. 6105QA-3701010A/397-3701100/JFWZ29. Агрегат или деталь двигателя и силовой установки обеспечивает стабильную работу машины. Устанавливается в двигательные установки YUCHAI YC6108G YC6B125 YC4108. Своевременная замена возвращает технике мощность и надёжность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>6105QA-3701010A/397-3701100/JFWZ29</vendorCode>
+      <param name="Артикул">6105QA-3701010A/397-3701100/JFWZ29</param>
+    </offer>
+    <offer id="2865151909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-vodyanoj-pompa-dvigatelya-yuchai-yc6b125-yc6108</url>
+      <name>Насос водяной (помпа) двигателя Yuchai YC6B125/YC6108 630-1307010B</name>
+      <price>5252</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587309</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_pompa_dvigatelya_yuchai_yc6b125_yc6108_630-1307010b_630-1307010c_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_pompa_dvigatelya_yuchai_yc6b125_yc6108_630-1307010b_630-1307010c_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_pompa_dvigatelya_yuchai_yc6b125_yc6108_630-1307010b_630-1307010c_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_pompa_dvigatelya_yuchai_yc6b125_yc6108_630-1307010b_630-1307010c_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_pompa_dvigatelya_yuchai_yc6b125_yc6108_630-1307010b_630-1307010c_8.jpg</picture>
+      <description>Насос водяной (помпа) двигателя Yuchai YC6B125/YC6108, арт. 630-1307010B/630-1307010C. Точная сборка гарантирует нужную производительность. Устанавливается в двигательные установки YUCHAI YC6108G YC6B125 YC4108. Хороший способ вернуть технике производительность. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>630-1307010B/630-1307010C</vendorCode>
+      <param name="Артикул">630-1307010B/630-1307010C</param>
+    </offer>
+    <offer id="2865152309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-vodyanoj-yc6108g</url>
+      <name>Насос водяной YC6108G 6QAJ-1307010</name>
+      <price>4000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587309</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_pompa_dvigatelya_yuchai_yc6b125_yc6108_6qaj-1307010_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_pompa_dvigatelya_yuchai_yc6b125_yc6108_6qaj-1307010_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_pompa_dvigatelya_yuchai_yc6b125_yc6108_6qaj-1307010_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_pompa_dvigatelya_yuchai_yc6b125_yc6108_6qaj-1307010_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_pompa_dvigatelya_yuchai_yc6b125_yc6108_6qaj-1307010_9.jpg</picture>
+      <description>Насос водяной YC6108G, арт. 6QAJ-1307010/6QAJ-1307010D. Насос обеспечивает стабильную подачу рабочей среды в системе. Устанавливается в двигательные установки YUCHAI YC6108G YC6B125 YC4108. Хороший способ вернуть технике производительность. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>6QAJ-1307010/6QAJ-1307010D</vendorCode>
+      <param name="Артикул">6QAJ-1307010/6QAJ-1307010D</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

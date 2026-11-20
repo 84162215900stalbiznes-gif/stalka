@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582709">Фильтры для спецтехники</category>
+      <category id="346585709" parentId="346582709">Фильтры гидравлические</category>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2891746109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/prostavka-2</url>
+      <name>Проставка 16Y-18-00023</name>
+      <price>80</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/16y-18-00023_prostavka_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-18-00023_prostavka_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-18-00023_prostavka_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-18-00023_prostavka_1.jpg</picture>
+      <description>Проставка, арт. 16Y-18-00023. Проставка задаёт нужный зазор и положение деталей в узле. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Правильная проставка нужна для точной сборки и долгого ресурса узла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-18-00023</vendorCode>
+      <param name="Артикул">16Y-18-00023</param>
+    </offer>
+    <offer id="2891746309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-g-sistemy-rab-oborudovaniya-element-2</url>
+      <name>Фильтр г/системы раб. оборудования (элемент) 16Y-60-13000 оригинал</name>
+      <price>680</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_g_sistemy_rab_oborudovaniya_element_16y-60-13000_fy5064_st30834_hf6213_h5601_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_g_sistemy_rab_oborudovaniya_element_16y-60-13000_fy5064_st30834_hf6213_h5601_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_g_sistemy_rab_oborudovaniya_element_16y-60-13000_fy5064_st30834_hf6213_h5601_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_g_sistemy_rab_oborudovaniya_element_16y-60-13000_fy5064_st30834_hf6213_h5601_original_4.jpg</picture>
+      <description>Фильтр г/системы раб. оборудования (элемент), арт. 16Y-60-13000/FY5064/ST30834/HF6213/H5601 оригинал. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические узлы и агрегаты. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-60-13000/FY5064/ST30834/HF6213/H5601 оригинал</vendorCode>
+      <param name="Артикул">16Y-60-13000/FY5064/ST30834/HF6213/H5601 оригинал</param>
+    </offer>
+    <offer id="2891746509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-gidravlicheskij-3</url>
+      <name>Насос гидравлический 16Y-61-01000</name>
+      <price>32069</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_16y-61-01000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_16y-61-01000_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_16y-61-01000_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_16y-61-01000_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_16y-61-01000_10.jpg</picture>
+      <description>Насос гидравлический, арт. 16Y-61-01000. Гидравлический насос создаёт давление масла для работы отвала и рыхлителя. Применяется в бульдозерах Shantui. Просадка давления — признак износа насоса, замена возвращает оборудованию скорость и мощность. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-61-01000</vendorCode>
+      <param name="Артикул">16Y-61-01000</param>
+    </offer>
+    <offer id="2891746709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/trubka-polaya-2</url>
+      <name>Трубка полая 16Y-63-07000</name>
+      <price>1856</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/trubka_polaya_16y-63-07000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trubka_polaya_16y-63-07000_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trubka_polaya_16y-63-07000_1.jpg</picture>
+      <description>Трубка полая, арт. 16Y-63-07000. Полая трубка подводит рабочую жидкость в гидросистеме и рассчитана на давление. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD16. Замена повреждённой трубки исключает течи масла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-63-07000</vendorCode>
+      <param name="Артикул">16Y-63-07000</param>
+    </offer>
+    <offer id="2891746909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-gajka-5</url>
+      <name>Болт+гайка 170-21-12170+01580-11613</name>
+      <price>390</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/170-21-1217001580-11613_boltgajka_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/170-21-1217001580-11613_boltgajka_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/170-21-1217001580-11613_boltgajka_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/170-21-1217001580-11613_boltgajka_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/170-21-1217001580-11613_boltgajka_1.jpg</picture>
+      <description>Болт+гайка, арт. 170-21-12170+01580-11613. Крепёж в системе управления поворотом и бортовом редукторе надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>170-21-12170+01580-11613</vendorCode>
+      <param name="Артикул">170-21-12170+01580-11613</param>
+    </offer>
+    <offer id="2891747109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/porshen-7</url>
+      <name>Поршень 170-30-14211</name>
+      <price>1861</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/porshen_170-30-14211_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_170-30-14211_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_170-30-14211_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_170-30-14211_6.jpg</picture>
+      <description>Поршень, арт. 170-30-14211. Деталь в ходовой части создаёт и передаёт давление масла. Применяется в ходовой части бульдозера Shantui SD32. Замена при износе возвращает узлу рабочее усилие. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>170-30-14211</vendorCode>
+      <param name="Артикул">170-30-14211</param>
+    </offer>
+    <offer id="2891747309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shtift-3</url>
+      <name>Штифт 170-70-15190</name>
+      <price>269</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/170-70-15190_shtift_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/170-70-15190_shtift_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/170-70-15190_shtift_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/170-70-15190_shtift_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/170-70-15190_shtift_1.jpg</picture>
+      <description>Штифт, арт. 170-70-15190. Штифт фиксирует взаимное положение деталей и не даёт им смещаться. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD32. Замена износившегося штифта сохраняет точную сборку узла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>170-70-15190</vendorCode>
+      <param name="Артикул">170-70-15190</param>
+    </offer>
+    <offer id="2891747509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-reguliruyushchij-2</url>
+      <name>Клапан регулирующий 171-86-05000</name>
+      <price>16224</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/klapan_reguliruyushchij_171-86-05000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_reguliruyushchij_171-86-05000_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_reguliruyushchij_171-86-05000_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_reguliruyushchij_171-86-05000_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_reguliruyushchij_171-86-05000_9.jpg</picture>
+      <description>Клапан регулирующий, арт. 171-86-05000. Клапан регулирует давление и распределяет масло в системе управления поворотом. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD32. Замена изношенного клапана возвращает системе стабильное давление. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>171-86-05000</vendorCode>
+      <param name="Артикул">171-86-05000</param>
+    </offer>
+    <offer id="2891747709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/patrubok-vodyanoj-2</url>
+      <name>Патрубок водяной 175-03-C1380</name>
+      <price>661</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/patrubok_vodyanoj_175-03-c1380_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_vodyanoj_175-03-c1380_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_vodyanoj_175-03-c1380_1.jpg</picture>
+      <description>Патрубок водяной, арт. 175-03-C1380. Водяной патрубок подводит охлаждающую жидкость и герметично соединяет детали системы охлаждения. Применяется в двигательной установке бульдозера Shantui SD32. Заменяйте при трещинах и подтёках, чтобы не потерять охлаждающую жидкость. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-03-C1380</vendorCode>
+      <param name="Артикул">175-03-C1380</param>
+    </offer>
+    <offer id="2891747909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/obojma-3</url>
+      <name>Обойма 175-13-22122</name>
+      <price>4774</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/obojma_175-13-22122_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/obojma_175-13-22122_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/obojma_175-13-22122_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/obojma_175-13-22122_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/obojma_175-13-22122_7.jpg</picture>
+      <description>Обойма, арт. 175-13-22122. Деталь в гидротрансформаторе и коробке передач задаёт посадку подшипника и держит его в нужном положении. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Износ посадочного места даёт люфт и разрушает подшипник, замена возвращает узлу точность. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-13-22122</vendorCode>
+      <param name="Артикул">175-13-22122</param>
+    </offer>
+    <offer id="2891748109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-21</url>
+      <name>Вал 175-15-42112</name>
+      <price>10475</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_175-15-42112_1.jpg</picture>
+      <description>Вал, арт. 175-15-42112. Вал в гидротрансформаторе и коробке передач передаёт вращение и рассчитан на высокие нагрузки. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Износ шлицев и посадочных мест даёт люфт, замена вовремя защищает смежные узлы. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-15-42112</vendorCode>
+      <param name="Артикул">175-15-42112</param>
+    </offer>
+    <offer id="2891748309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vodilo-v-sbore-5</url>
+      <name>Водило в сборе 175-15-42322T</name>
+      <price>72305</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vodilo_v_sbore_175-15-42322t_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vodilo_v_sbore_175-15-42322t_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vodilo_v_sbore_175-15-42322t_11.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vodilo_v_sbore_175-15-42322t_16.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vodilo_v_sbore_175-15-42322t_13.jpg</picture>
+      <description>Водило в сборе, арт. 175-15-42322T. Водило удерживает сателлиты планетарного механизма и передаёт крутящий момент. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Деталь работает под большой нагрузкой, поэтому изношенное водило лучше заменить, пока не повредились сателлиты. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-15-42322T</vendorCode>
+      <param name="Артикул">175-15-42322T</param>
+    </offer>
+    <offer id="2891748509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/o-kolco-32</url>
+      <name>О-Кольцо 175-15-42430</name>
+      <price>67</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/175-15-42430_o-kolco_1.jpg</picture>
+      <description>О-Кольцо, арт. 175-15-42430. Уплотнительное кольцо в гидротрансформаторе и коробке передач герметизирует соединение и удерживает давление масла. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-15-42430</vendorCode>
+      <param name="Артикул">175-15-42430</param>
+    </offer>
+    <offer id="2891748709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/pruzhina-7</url>
+      <name>Пружина 175-15-42780</name>
+      <price>70</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/pruzhina_175-15-42780_1.jpg</picture>
+      <description>Пружина, арт. 175-15-42780. Пружина в гидротрансформаторе и коробке передач возвращает детали в исходное положение и поджимает их. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Просевшую пружину лучше заменить, пока не нарушилась работа узла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-15-42780</vendorCode>
+      <param name="Артикул">175-15-42780</param>
+    </offer>
+    <offer id="2891748909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/porshen-kpp-1</url>
+      <name>Поршень КПП 175-15-42870</name>
+      <price>7028</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/porshen_kpp_175-15-42870_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_kpp_175-15-42870_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_kpp_175-15-42870_4.jpg</picture>
+      <description>Поршень КПП, арт. 175-15-42870. Поршень под давлением масла сжимает пакет дисков и включает передачу. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Износ поршня и уплотнений даёт пробуксовку, замена возвращает чёткое включение. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-15-42870</vendorCode>
+      <param name="Артикул">175-15-42870</param>
+    </offer>
+    <offer id="2891749109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-smazki-2</url>
+      <name>Клапан смазки 175-15-44005</name>
+      <price>5911</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/klapan_smazki_175-15-44005_175-15-00352_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_smazki_175-15-44005_175-15-00352_4.jpg</picture>
+      <description>Клапан смазки, арт. 175-15-44005/175-15-00352. Клапан регулирует подачу масла для смазки узлов. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Замена изношенного клапана обеспечивает стабильную смазку. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-15-44005/175-15-00352</vendorCode>
+      <param name="Артикул">175-15-44005/175-15-00352</param>
+    </offer>
+    <offer id="2891749309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-rolikovyj-kpp-2</url>
+      <name>Подшипник роликовый КПП 175-15-49340</name>
+      <price>2535</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_kpp_175-15-49340_nf1021mc4_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_kpp_175-15-49340_nf1021mc4_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_kpp_175-15-49340_nf1021mc4_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_kpp_175-15-49340_nf1021mc4_1.jpg</picture>
+      <description>Подшипник роликовый КПП, арт. 175-15-49340/NF1021MC4. Роликовый подшипник в гидротрансформаторе и коробке передач выдерживает высокие радиальные нагрузки и обеспечивает плавное вращение. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-15-49340/NF1021MC4</vendorCode>
+      <param name="Артикул">175-15-49340/NF1021MC4</param>
+    </offer>
+    <offer id="2891749509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-kardannyj-3</url>
+      <name>Вал карданный 175-20-30000</name>
+      <price>11934</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_kardannyj_175-20-30000_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_kardannyj_175-20-30000_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_kardannyj_175-20-30000_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_kardannyj_175-20-30000_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_kardannyj_175-20-30000_7.jpg</picture>
+      <description>Вал карданный, арт. 175-20-30000. Вал передаёт крутящий момент между узлами трансмиссии и рассчитан на высокие нагрузки. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Износ шлицев и биение вала дают вибрацию, замена вовремя защищает соседние узлы. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-20-30000</vendorCode>
+      <param name="Артикул">175-20-30000</param>
+    </offer>
+    <offer id="2891749709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/disk-frikcionnyj-2</url>
+      <name>Диск фрикционный 175-22-21160</name>
+      <price>1008</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/disk_frikcionnyj_175-22-21160_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/disk_frikcionnyj_175-22-21160_5.jpg</picture>
+      <description>Диск фрикционный, арт. 175-22-21160. Диск фрикциона создаёт сцепление при включении передачи и передаёт крутящий момент. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Изношенные диски дают пробуксовку и нагрев, поэтому замену лучше делать комплектом. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-22-21160</vendorCode>
+      <param name="Артикул">175-22-21160</param>
+    </offer>
+    <offer id="2891749909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/korpus-podshipnika-6</url>
+      <name>Корпус подшипника 175-27-31161</name>
+      <price>6825</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/korpus_podshipnika_175-27-31161_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/korpus_podshipnika_175-27-31161_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/korpus_podshipnika_175-27-31161_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/korpus_podshipnika_175-27-31161_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/korpus_podshipnika_175-27-31161_5.jpg</picture>
+      <description>Корпус подшипника, арт. 175-27-31161. Деталь в системе управления поворотом и бортовом редукторе задаёт посадку подшипника и держит его в нужном положении. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Износ посадочного места даёт люфт и разрушает подшипник, замена возвращает узлу точность. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-27-31161</vendorCode>
+      <param name="Артикул">175-27-31161</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

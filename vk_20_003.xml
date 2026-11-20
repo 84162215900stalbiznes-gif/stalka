@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582709">Фильтры для спецтехники</category>
+      <category id="346585709" parentId="346582709">Фильтры гидравлические</category>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="569235918" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-katka-2</url>
+      <name>Болт катка 01011-62710</name>
+      <price>177</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/bolt_katka_01011-62710_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_katka_01011-62710_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_katka_01011-62710_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_katka_01011-62710_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_katka_01011-62710_5.jpg</picture>
+      <description>Болт катка, арт. 01011-62710. Болт надёжно крепит каток к раме ходовой части. Применяется в ходовой части бульдозера Shantui SD32. Слабый или изношенный болт лучше заменить сразу, чтобы не повредить посадочное место. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>01011-62710</vendorCode>
+      <param name="Артикул">01011-62710</param>
+    </offer>
+    <offer id="569236918" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-grovernaya</url>
+      <name>Шайба гроверная 01601-23075</name>
+      <price>205</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_01601-23075_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_01601-23075_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_01601-23075_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_01601-23075_4.jpg</picture>
+      <description>Шайба гроверная, арт. 01601-23075. Шайба предотвращает самоотвинчивание резьбового соединения под вибрацией. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Недорогая деталь, которая защищает узел от серьёзной поломки. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>01601-23075</vendorCode>
+      <param name="Артикул">01601-23075</param>
+    </offer>
+    <offer id="569259318" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-pruzhinnaya-3</url>
+      <name>Шайба пружинная 01602-01442</name>
+      <price>19.5</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_01602-01442_01602-21442_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_01602-01442_01602-21442_1.jpg</picture>
+      <description>Шайба пружинная, арт. 01602-01442. Шайба предотвращает самоотвинчивание резьбового соединения под вибрацией. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Недорогая деталь, которая защищает узел от серьёзной поломки. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>01602-01442</vendorCode>
+      <param name="Артикул">01602-01442</param>
+    </offer>
+    <offer id="569270918" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-stopornoe-14</url>
+      <name>Кольцо стопорное 04064-08530</name>
+      <price>67</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_stopornoe_04064-08530_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_stopornoe_04064-08530_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_stopornoe_04064-08530_1.jpg</picture>
+      <description>Кольцо стопорное, арт. 04064-08530. Стопорное кольцо удерживает детали на валу или в корпусе в гидротрансформаторе и коробке передач от смещения. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Деформированное или ослабшее кольцо лучше менять при каждой разборке узла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>04064-08530</vendorCode>
+      <param name="Артикул">04064-08530</param>
+    </offer>
+    <offer id="569272318" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-24</url>
+      <name>Кольцо 07000-05090</name>
+      <price>61</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_07000-05090_07000-15090_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_07000-05090_07000-15090_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_07000-05090_07000-15090_1.jpg</picture>
+      <description>Кольцо, арт. 07000-05090/07000-15090. Уплотнительное кольцо в гидротрансформаторе и коробке передач герметизирует соединение и удерживает давление масла. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>07000-05090/07000-15090</vendorCode>
+      <param name="Артикул">07000-05090/07000-15090</param>
+    </offer>
+    <offer id="569272518" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-25</url>
+      <name>Кольцо 07000-05250</name>
+      <price>79</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/o-kolco_07000-05250_07000-15250_1.jpg</picture>
+      <description>Кольцо, арт. 07000-05250/07000-15250. Кольцо герметизирует соединение и удерживает рабочее давление в узле. Правильное уплотнение предотвращает дорогостоящие простои. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>07000-05250/07000-15250</vendorCode>
+      <param name="Артикул">07000-05250/07000-15250</param>
+    </offer>
+    <offer id="569310518" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-26</url>
+      <name>Кольцо 07000-13034</name>
+      <price>46</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_07000-13034_07002-13034_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_07000-13034_07002-13034_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_07000-13034_07002-13034_1.jpg</picture>
+      <description>Кольцо, арт. 07000-13034/07002-13034. Уплотнительное кольцо в гидротрансформаторе и коробке передач герметизирует соединение и удерживает давление масла. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>07000-13034/07002-13034</vendorCode>
+      <param name="Артикул">07000-13034/07002-13034</param>
+    </offer>
+    <offer id="569312118" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-27</url>
+      <name>Кольцо 07000-13048</name>
+      <price>41</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/o-kolco_07000-03048_07000-13048_07000-53048_07000-43048_07000-23048_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/o-kolco_07000-03048_07000-13048_07000-53048_07000-43048_07000-23048_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/o-kolco_07000-03048_07000-13048_07000-53048_07000-43048_07000-23048_1.jpg</picture>
+      <description>Кольцо, арт. 07000-13048/07000-53048/07000-43048/07000-23048. Уплотнительное кольцо в гидротрансформаторе и коробке передач герметизирует соединение и удерживает давление масла. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>07000-13048/07000-53048/07000-43048/07000-23048</vendorCode>
+      <param name="Артикул">07000-13048/07000-53048/07000-43048/07000-23048</param>
+    </offer>
+    <offer id="569313518" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-cvet-met</url>
+      <name>Кольцо цвет. мет 07018-12605</name>
+      <price>2392</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_cvet_met_07018-12605_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_cvet_met_07018-12605_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_cvet_met_07018-12605_1.jpg</picture>
+      <description>Кольцо цвет. мет., арт. 07018-12605. Уплотнительное кольцо в гидротрансформаторе и коробке передач герметизирует соединение и удерживает давление масла. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>07018-12605</vendorCode>
+      <param name="Артикул">07018-12605</param>
+    </offer>
+    <offer id="569324718" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-stopornoe-15</url>
+      <name>кольцо стопорное 130-09-15740</name>
+      <price>273</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_stopornoe_130-09-15740_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_stopornoe_130-09-15740_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_stopornoe_130-09-15740_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_stopornoe_130-09-15740_1.jpg</picture>
+      <description>кольцо стопорное, арт. 130-09-15740. Стопорное кольцо удерживает детали на валу или в корпусе в гидротрансформаторе и коробке передач от смещения. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Деформированное или ослабшее кольцо лучше менять при каждой разборке узла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>130-09-15740</vendorCode>
+      <param name="Артикул">130-09-15740</param>
+    </offer>
+    <offer id="569330118" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vodilo-v-sbore-6</url>
+      <name>Водило в сборе 154-15-42321T</name>
+      <price>52295</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vodilo_v_sbore_154-15-42321t_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vodilo_v_sbore_154-15-42321t_11.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vodilo_v_sbore_154-15-42321t_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vodilo_v_sbore_154-15-42321t_15.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vodilo_v_sbore_154-15-42321t_16.jpg</picture>
+      <description>Водило в сборе, арт. 154-15-42321T. Водило удерживает сателлиты планетарного механизма и передаёт крутящий момент. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Деталь работает под большой нагрузкой, поэтому изношенное водило лучше заменить, пока не повредились сателлиты. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-15-42321T</vendorCode>
+      <param name="Артикул">154-15-42321T</param>
+    </offer>
+    <offer id="569350518" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-uplotnitelnoe-27</url>
+      <name>Кольцо уплотнительное 154-15-49260</name>
+      <price>2318</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_154-15-49260_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_154-15-49260_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_154-15-49260_1.jpg</picture>
+      <description>Кольцо уплотнительное, арт. 154-15-49260. Уплотнительное кольцо в гидротрансформаторе и коробке передач герметизирует соединение и удерживает давление масла. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-15-49260</vendorCode>
+      <param name="Артикул">154-15-49260</param>
+    </offer>
+    <offer id="569353318" available="true">
+      <url>https://stalbiznes.ru/magazin/product/opora-6</url>
+      <name>Опора 154-27-12240</name>
+      <price>9720</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/opora_154-27-12240_154-27-12334_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/opora_154-27-12240_154-27-12334_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/opora_154-27-12240_154-27-12334_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/opora_154-27-12240_154-27-12334_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/opora_154-27-12240_154-27-12334_6.jpg</picture>
+      <description>Опора, арт. 154-27-12240/154-27-12334. Опора в системе управления поворотом и бортовом редукторе удерживает узел и гасит вибрации. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD22. Замена изношенной опоры снижает вибрацию. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>154-27-12240/154-27-12334</vendorCode>
+      <param name="Артикул">154-27-12240/154-27-12334</param>
+    </offer>
+    <offer id="569356118" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shchup-1</url>
+      <name>Щуп 16Y-04C-00001</name>
+      <price>2387</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shchup_toplivnogo_baka_16y-04c-00001_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shchup_toplivnogo_baka_16y-04c-00001_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shchup_toplivnogo_baka_16y-04c-00001_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shchup_toplivnogo_baka_16y-04c-00001_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shchup_toplivnogo_baka_16y-04c-00001_3.jpg</picture>
+      <description>Щуп, арт. 16Y-04C-00001. Щуп позволяет быстро проверить уровень масла в двигателе перед сменой и в процессе работы. Является частью двигательной установки бульдозера Shantui SD16. Целый и читаемый щуп страхует двигатель от работы при недостатке или избытке масла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-04C-00001</vendorCode>
+      <param name="Артикул">16Y-04C-00001</param>
+    </offer>
+    <offer id="569357918" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-30</url>
+      <name>Кольцо 16Y-40-03006</name>
+      <price>78</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_16y-40-03006_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_16y-40-03006_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_16y-40-03006_1.jpg</picture>
+      <description>Кольцо, арт. 16Y-40-03006. Уплотнительное кольцо удерживает смазку в узле направляющего колеса и защищает его от грязи. Применяется в ходовой части бульдозера Shantui SD16. Заменяйте при каждой разборке узла, чтобы не потерять смазку. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-40-03006</vendorCode>
+      <param name="Артикул">16Y-40-03006</param>
+    </offer>
+    <offer id="569383118" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-stopornoe-16</url>
+      <name>Кольцо стопорное 170-27-12480</name>
+      <price>177</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_stopornoe_170-27-12480_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_stopornoe_170-27-12480_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_stopornoe_170-27-12480_1.jpg</picture>
+      <description>Кольцо стопорное, арт. 170-27-12480. Стопорное кольцо удерживает детали на валу или в корпусе в системе управления поворотом и бортовом редукторе от смещения. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Деформированное или ослабшее кольцо лучше менять при каждой разборке узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>170-27-12480</vendorCode>
+      <param name="Артикул">170-27-12480</param>
+    </offer>
+    <offer id="582349718" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-31</url>
+      <name>Кольцо 175-15-69230</name>
+      <price>1633</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_175-15-69230_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_175-15-69230_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_175-15-69230_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_175-15-69230_1.jpg</picture>
+      <description>Кольцо, арт. 175-15-69230. Уплотнительное кольцо в гидротрансформаторе и коробке передач герметизирует соединение и удерживает давление масла. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-15-69230</vendorCode>
+      <param name="Артикул">175-15-69230</param>
+    </offer>
+    <offer id="582365318" available="true">
+      <url>https://stalbiznes.ru/magazin/product/zashchita-nizhnyaya-perednyaya</url>
+      <name>Защита нижняя передняя 175-54-C1261</name>
+      <price>110324</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/zashchita_nizhnyaya_perednyaya_175-54-c1261.png</picture>
+      <description>Защита нижняя передняя, арт. 175-54-C1261. Защитная пластина закрывает узлы от грязи и ударов. Применяется в кабине бульдозера Shantui SD32. Замена изношенной пластины сохраняет узлы. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-54-C1261</vendorCode>
+      <param name="Артикул">175-54-C1261</param>
+    </offer>
+    <offer id="582365518" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-bak-h5610-07063-01100-1</url>
+      <name>Фильтр гидравлический (бак) 175-60-27380</name>
+      <price>757</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_bak_h5610_07063-01100_st30820_sp820_175-60-27380_stal_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_bak_h5610_07063-01100_st30820_sp820_175-60-27380_stal_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_bak_h5610_07063-01100_st30820_sp820_175-60-27380_stal_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_bak_h5610_07063-01100_st30820_sp820_175-60-27380_stal_5.jpg</picture>
+      <description>Фильтр гидравлический (бак), арт. 175-60-27380/FY-5008/ST30820/P557380/HF6101. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические узлы и агрегаты. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-60-27380/FY-5008/ST30820/P557380/HF6101</vendorCode>
+      <param name="Артикул">175-60-27380/FY-5008/ST30820/P557380/HF6101</param>
+    </offer>
+    <offer id="582367918" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-44</url>
+      <name>Втулка 175-78-61271</name>
+      <price>6962</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_175-78-61271_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_175-78-61271_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_175-78-61271_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_175-78-61271_2.jpg</picture>
+      <description>Втулка, арт. 175-78-61271. Втулка в узлах отвала и рыхлителя принимает на себя трение и снижает износ соединения. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Замена изношенной втулки убирает люфт и продлевает ресурс соседних деталей. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-78-61271</vendorCode>
+      <param name="Артикул">175-78-61271</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

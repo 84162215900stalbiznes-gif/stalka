@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346584509" parentId="346582109">XCMG LW300 и ZL30</category>
+      <category id="346584709" parentId="346582109">XCMG LW500 и ZL50</category>
+    </categories>
+    <offers>
+    <offer id="2865298109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shpilka-gajka-kolesnaya-m22-1-5-127</url>
+      <name>Шпилька+гайка колесная M22*1.5*127 80067001</name>
+      <price>500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/shpilkagajka_kolesnaya_m22x15x127_80067001_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shpilkagajka_kolesnaya_m22x15x127_80067001_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shpilkagajka_kolesnaya_m22x15x127_80067001_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shpilkagajka_kolesnaya_m22x15x127_80067001_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shpilkagajka_kolesnaya_m22x15x127_80067001_7.jpg</picture>
+      <description>Шпилька+гайка колесная M22*1.5*127, арт. 80067001. Прочный крепёж рассчитан на высокие нагрузки спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Мелочь, которую удобно заказать вместе с основной деталью. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>80067001</vendorCode>
+      <param name="Артикул">80067001</param>
+    </offer>
+    <offer id="2865298509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/blok-satellitov-lw300f-assembled</url>
+      <name>Блок сателлитов LW300F assembled 832402201</name>
+      <price>20150</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/blok_satellitov_lw300f_assembled_832402201_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/blok_satellitov_lw300f_assembled_832402201_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/blok_satellitov_lw300f_assembled_832402201_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/blok_satellitov_lw300f_assembled_832402201_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/blok_satellitov_lw300f_assembled_832402201_1.jpg</picture>
+      <description>Блок сателлитов LW300F assembled, арт. 832402201. Точная сборка и качественные материалы рассчитаны на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Своевременная замена возвращает технике мощность и надёжность. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>832402201</vendorCode>
+      <param name="Артикул">832402201</param>
+    </offer>
+    <offer id="2865298709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-krepleniya-mosta-k-rame-lw300-gajka-shajba</url>
+      <name>Болт+гайка+шайба крепления моста к раме LW300 805002107+805201458+80530</name>
+      <price>650</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/bolt_krepleniya_mosta_k_rame_lw300gajkashajba_m24x2x240_80500210780520145880530_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_krepleniya_mosta_k_rame_lw300gajkashajba_m24x2x240_80500210780520145880530_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_krepleniya_mosta_k_rame_lw300gajkashajba_m24x2x240_80500210780520145880530_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_krepleniya_mosta_k_rame_lw300gajkashajba_m24x2x240_80500210780520145880530_5.jpg</picture>
+      <description>Болт+гайка+шайба крепления моста к раме LW300, арт. (М24*2*240) 805002107+805201458+80530. Крепёжный элемент, от которого зависит надёжность соединения. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Замените изношенный или деформированный крепёж при ремонте, чтобы не рисковать узлом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>(М24*2*240) 805002107+805201458+80530</vendorCode>
+      <param name="Артикул">(М24*2*240) 805002107+805201458+80530</param>
+    </offer>
+    <offer id="2865298909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-gajka-zuba-kovsha-m20-80</url>
+      <name>Болт+гайка зуба ковша (M20*80) 252100838</name>
+      <price>150</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/252100838_z5g81-2805200052_zl30g_lw300f_boltgajka_zuba_kovsha_m20x80_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/252100838_z5g81-2805200052_zl30g_lw300f_boltgajka_zuba_kovsha_m20x80_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/252100838_z5g81-2805200052_zl30g_lw300f_boltgajka_zuba_kovsha_m20x80_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/252100838_z5g81-2805200052_zl30g_lw300f_boltgajka_zuba_kovsha_m20x80_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/252100838_z5g81-2805200052_zl30g_lw300f_boltgajka_zuba_kovsha_m20x80_6.jpg</picture>
+      <description>Болт+гайка зуба ковша (M20*80), арт. 252100838/Z5G.8.1-2+805200052 ZL30G. Прочный крепёж рассчитан на высокие нагрузки спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Правильный крепёж помогает избежать самораскручивания и поломок. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>252100838/Z5G.8.1-2+805200052 ZL30G</vendorCode>
+      <param name="Артикул">252100838/Z5G.8.1-2+805200052 ZL30G</param>
+    </offer>
+    <offer id="2865299309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ventilyator-ohlazhdeniya-dvigatelya-yuchai-6108-6b125</url>
+      <name>Вентилятор охлаждения двигателя Yuchai 6108/6B125 398-1308010A</name>
+      <price>4000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/ventilyator_ohlazhdeniya_dvigatelya_yuchai_6108_6b125_398-1308010a_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ventilyator_ohlazhdeniya_dvigatelya_yuchai_6108_6b125_398-1308010a_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ventilyator_ohlazhdeniya_dvigatelya_yuchai_6108_6b125_398-1308010a_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ventilyator_ohlazhdeniya_dvigatelya_yuchai_6108_6b125_398-1308010a_3.jpg</picture>
+      <description>Вентилятор охлаждения двигателя Yuchai 6108/6B125, арт. 398-1308010A. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Хороший выбор для ремонта и ТО. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>398-1308010A</vendorCode>
+      <param name="Артикул">398-1308010A</param>
+    </offer>
+    <offer id="2865299509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-kovsha-lw300f-60-80-60</url>
+      <name>Втулка ковша LW300F 60*80*60 9327562</name>
+      <price>1200</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_kovsha_lw300f_60x80x78_9327562_252600343_250100510_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_kovsha_lw300f_60x80x78_9327562_252600343_250100510_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_kovsha_lw300f_60x80x78_9327562_252600343_250100510_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_kovsha_lw300f_60x80x78_9327562_252600343_250100510_1.jpg</picture>
+      <description>Втулка ковша LW300F 60*80*60, арт. 9327562/252600343/250100510. Снижает люфты и биения в сопряжении. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Хороший выбор для ремонта и планового обслуживания. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>9327562/252600343/250100510</vendorCode>
+      <param name="Артикул">9327562/252600343/250100510</param>
+    </offer>
+    <offer id="2865299709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-koromysla-srednyaya-lw300fn-105-85-80</url>
+      <name>Втулка коромысла средняя LW300FN (105*85*80) 250100245</name>
+      <price>1045</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_koromysla_srednyaya_lw300fn_105x85x90_250100245_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_koromysla_srednyaya_lw300fn_105x85x90_250100245_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_koromysla_srednyaya_lw300fn_105x85x90_250100245_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_koromysla_srednyaya_lw300fn_105x85x90_250100245_1.jpg</picture>
+      <description>Втулка коромысла средняя LW300FN (105*85*80), арт. 250100245. Снижает люфты и биения в сопряжении. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Недорогая деталь, которая заметно продлевает ресурс всего узла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>250100245</vendorCode>
+      <param name="Артикул">250100245</param>
+    </offer>
+    <offer id="2865299909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-nasosa-gidravliki-lw300f-10-14</url>
+      <name>Втулка насоса гидравлики LW300F (10/14) 251700222</name>
+      <price>1010</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_nasosa_gidravliki_lw300f_10x14_251700222_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_nasosa_gidravliki_lw300f_10x14_251700222_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_nasosa_gidravliki_lw300f_10x14_251700222_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_nasosa_gidravliki_lw300f_10x14_251700222_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_nasosa_gidravliki_lw300f_10x14_251700222_1.jpg</picture>
+      <description>Втулка насоса гидравлики LW300F (10/14), арт. 251700222. Износостойкая деталь обеспечивает плавный ход и точную посадку в узле. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Хороший выбор для ремонта и планового обслуживания. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>251700222</vendorCode>
+      <param name="Артикул">251700222</param>
+    </offer>
+    <offer id="2865300109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-palca-balansira-xcmg-lw300-50-62-46</url>
+      <name>Втулка пальца балансира XCMG LW300 (50*62*46) Z3.8-2</name>
+      <price>600</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_palca_balansira_xcmg_lw300_50x62x46_z38-2_250100180_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_palca_balansira_xcmg_lw300_50x62x46_z38-2_250100180_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_palca_balansira_xcmg_lw300_50x62x46_z38-2_250100180_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_palca_balansira_xcmg_lw300_50x62x46_z38-2_250100180_1.jpg</picture>
+      <description>Втулка пальца балансира XCMG LW300 (50*62*46), арт. Z3.8-2 250100180. Снижает люфты и биения в сопряжении. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Хороший выбор для ремонта и планового обслуживания. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>Z3.8-2 250100180</vendorCode>
+      <param name="Артикул">Z3.8-2 250100180</param>
+    </offer>
+    <offer id="2865300309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-palca-cilindra-pod-ema-strely-lw300f</url>
+      <name>Втулка пальца цилиндра-подъема/стрелы LW300F 252600350</name>
+      <price>840</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_palca_cilindra-podema_strely_lw300f_60x75x68_252600350_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_palca_cilindra-podema_strely_lw300f_60x75x68_252600350_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_palca_cilindra-podema_strely_lw300f_60x75x68_252600350_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_palca_cilindra-podema_strely_lw300f_60x75x68_252600350_1.jpg</picture>
+      <description>Втулка пальца цилиндра-подъема/стрелы LW300F, арт. 252600350 (75*60*60). Износостойкая деталь обеспечивает плавный ход и точную посадку в узле. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Хороший выбор для ремонта и планового обслуживания. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>252600350 (75*60*60)</vendorCode>
+      <param name="Артикул">252600350 (75*60*60)</param>
+    </offer>
+    <offer id="2865300509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-privoda-nasosa-chernyj-z30-14-10</url>
+      <name>Втулка привода насоса Z30</name>
+      <price>2317</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_privoda_nasosa_z30_14x10_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_privoda_nasosa_z30_14x10_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_privoda_nasosa_z30_14x10_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_privoda_nasosa_z30_14x10_3.jpg</picture>
+      <description>Втулка привода насоса, арт. Z30 14/10. Износостойкая деталь обеспечивает плавный ход и точную посадку в узле. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Замена изношенной втулки вовремя возвращает узлу точность и спасает соседние детали. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>Z30 14/10</vendorCode>
+      <param name="Артикул">Z30 14/10</param>
+    </offer>
+    <offer id="2865300709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-sochleneniya-lw300f-z3-8-7-68-56-20</url>
+      <name>Втулка сочленения LW300F Z3.8-7 (68*56*20) 250100127</name>
+      <price>460</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_sochleneniya_lw300f_z38-7_68x56x20_250100127_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_sochleneniya_lw300f_z38-7_68x56x20_250100127_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_sochleneniya_lw300f_z38-7_68x56x20_250100127_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_sochleneniya_lw300f_z38-7_68x56x20_250100127_1.jpg</picture>
+      <description>Втулка сочленения LW300F Z3.8-7 (68*56*20), арт. 250100127. Снижает люфты и биения в сопряжении. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Недорогая деталь, которая заметно продлевает ресурс всего узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>250100127</vendorCode>
+      <param name="Артикул">250100127</param>
+    </offer>
+    <offer id="2865301109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gidrousilitel-gur-lw300f-shlic</url>
+      <name>Гидроусилитель ГУР LW300F шлиц BZZ5-E500</name>
+      <price>11215</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/gidrousilitel_gur_lw300f_shlic_bzz5-e500_803004125.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidrousilitel_gur_lw300f_shlic_bzz5-e500_803004125_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidrousilitel_gur_lw300f_shlic_bzz5-e500_803004125_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidrousilitel_gur_lw300f_shlic_bzz5-e500_803004125_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidrousilitel_gur_lw300f_shlic_bzz5-e500_803004125_4.jpg</picture>
+      <description>Гидроусилитель ГУР LW300F шлиц, арт. BZZ5-E500/803004125. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Хороший выбор для ремонта и ТО. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>BZZ5-E500/803004125</vendorCode>
+      <param name="Артикул">BZZ5-E500/803004125</param>
+    </offer>
+    <offer id="2865301509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/zub-kovsha-levyj-lw300f</url>
+      <name>Зуб ковша левый LW300F 250900264</name>
+      <price>2750</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_levyj_lw300f_250900264_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_levyj_lw300f_250900264_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_levyj_lw300f_250900264_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_levyj_lw300f_250900264_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_levyj_lw300f_250900264_4.jpg</picture>
+      <description>Зуб ковша левый LW300F, арт. 250900264. Деталь, которая определяет эффективность навесного оборудования. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Рекомендуем менять комплектом для равномерного износа. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>250900264</vendorCode>
+      <param name="Артикул">250900264</param>
+    </offer>
+    <offer id="2865301709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/zub-kovsha-levyj-lw300f-chernyj</url>
+      <name>Зуб ковша левый LW300F 250900264 черный</name>
+      <price>2540</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_levyj_lw300f_chernyj_250900264_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_levyj_lw300f_chernyj_250900264_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_levyj_lw300f_chernyj_250900264_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_levyj_lw300f_chernyj_250900264_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_levyj_lw300f_chernyj_250900264_1.jpg</picture>
+      <description>Зуб ковша левый LW300F, арт. 250900264 черный. Деталь, которая определяет эффективность навесного оборудования. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Вовремя замените изношенные элементы, чтобы не повредить основу ковша или отвала. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>250900264 черный</vendorCode>
+      <param name="Артикул">250900264 черный</param>
+    </offer>
+    <offer id="2865301909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/zub-kovsha-pravyj-lw300f</url>
+      <name>Зуб ковша правый LW300F 250900263</name>
+      <price>2750</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_pravyj_lw300f_250900263_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_pravyj_lw300f_250900263_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_pravyj_lw300f_250900263_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_pravyj_lw300f_250900263_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_pravyj_lw300f_250900263_1.jpg</picture>
+      <description>Зуб ковша правый LW300F, арт. 250900263. Деталь, которая определяет эффективность навесного оборудования. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Рекомендуем менять комплектом для равномерного износа. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>250900263</vendorCode>
+      <param name="Артикул">250900263</param>
+    </offer>
+    <offer id="2865302109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/zub-kovsha-pravyj-lw300f-chernyj</url>
+      <name>Зуб ковша правый LW300F 250900263 черный</name>
+      <price>2540</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_pravyj_lw300f_chernyj_250900263_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_pravyj_lw300f_chernyj_250900263_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_pravyj_lw300f_chernyj_250900263_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_pravyj_lw300f_chernyj_250900263_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_pravyj_lw300f_chernyj_250900263_1.jpg</picture>
+      <description>Зуб ковша правый LW300F, арт. 250900263 черный. Деталь, которая определяет эффективность навесного оборудования. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Рекомендуем менять комплектом для равномерного износа. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>250900263 черный</vendorCode>
+      <param name="Артикул">250900263 черный</param>
+    </offer>
+    <offer id="2865302509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/zub-kovsha-centralnyj-lw300f</url>
+      <name>Зуб ковша центральный LW300F ZL40A.11.1-18B</name>
+      <price>2100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_centralnyj_lw300f_zl40a111-18b_9304904_250200234_250200251_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_centralnyj_lw300f_zl40a111-18b_9304904_250200234_250200251_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_centralnyj_lw300f_zl40a111-18b_9304904_250200234_250200251_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_centralnyj_lw300f_zl40a111-18b_9304904_250200234_250200251_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zub_kovsha_centralnyj_lw300f_zl40a111-18b_9304904_250200234_250200251_5.jpg</picture>
+      <description>Зуб ковша центральный LW300F, арт. ZL40A.11.1-18B/9304904/250200234/250200251. Износостойкий металл рассчитан на абразивную среду и ударные нагрузки. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Вовремя замените изношенные элементы, чтобы не повредить основу ковша или отвала. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ZL40A.11.1-18B/9304904/250200234/250200251</vendorCode>
+      <param name="Артикул">ZL40A.11.1-18B/9304904/250200234/250200251</param>
+    </offer>
+    <offer id="2865302709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolodka-stoyanochnogo-ruchnogo-tormoza-lw300f-lw321f-zl30g</url>
+      <name>Колодка стояночного ручного тормоза LW300F/LW321F/ZL30G 860114726</name>
+      <price>6950</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/kolodka_stoyanochnogo_ruchnogo_tormoza_lw300f_lw321f_zl30g_860114726_zl20-038103_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolodka_stoyanochnogo_ruchnogo_tormoza_lw300f_lw321f_zl30g_860114726_zl20-038103_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolodka_stoyanochnogo_ruchnogo_tormoza_lw300f_lw321f_zl30g_860114726_zl20-038103_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolodka_stoyanochnogo_ruchnogo_tormoza_lw300f_lw321f_zl30g_860114726_zl20-038103_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolodka_stoyanochnogo_ruchnogo_tormoza_lw300f_lw321f_zl30g_860114726_zl20-038103_3.jpg</picture>
+      <description>Колодка стояночного ручного тормоза LW300F/LW321F/ZL30G, арт. 860114726/ZL20-038103. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Своевременная замена снижает риск простоя и дорогого ремонта. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>860114726/ZL20-038103</vendorCode>
+      <param name="Артикул">860114726/ZL20-038103</param>
+    </offer>
+    <offer id="2865303109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-uplotnitelnoe-palca-kovsha-lw300f</url>
+      <name>Кольцо уплотнительное пальца ковша LW300F 251700167</name>
+      <price>120</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_palca_kovsha_lw300f_d8-10mm_251700167_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_palca_kovsha_lw300f_d8-10mm_251700167_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_palca_kovsha_lw300f_d8-10mm_251700167_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_palca_kovsha_lw300f_d8-10mm_251700167_1.jpg</picture>
+      <description>Кольцо уплотнительное пальца ковша LW300F, арт. 251700167. Небольшая деталь, от которой зависит герметичность всей системы. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>251700167</vendorCode>
+      <param name="Артикул">251700167</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

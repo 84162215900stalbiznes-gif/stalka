@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865426909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-4</url>
+      <name>Палец 228MA-00042</name>
+      <price>1473</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_zveno_228ma-00042_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_zveno_228ma-00042_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_zveno_228ma-00042_1.jpg</picture>
+      <description>Палец, арт. 228MA-00042. Палец в ходовой части образует шарнирное соединение и воспринимает ударные нагрузки. Применяется в ходовой части бульдозера Shantui SD32. Замена изношенного пальца убирает люфт. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>228MA-00042</vendorCode>
+      <param name="Артикул">228MA-00042</param>
+    </offer>
+    <offer id="2865427309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-6</url>
+      <name>Палец 175-30-24361</name>
+      <price>4687</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_175-30-24361_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_175-30-24361_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_175-30-24361_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_175-30-24361_4.jpg</picture>
+      <description>Палец, арт. 175-30-24361. Палец в ходовой части образует шарнирное соединение и воспринимает ударные нагрузки. Применяется в ходовой части бульдозера Shantui SD32. Замена изношенного пальца убирает люфт. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-30-24361</vendorCode>
+      <param name="Артикул">175-30-24361</param>
+    </offer>
+    <offer id="2865427909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-7</url>
+      <name>Болт 01010-51225</name>
+      <price>48</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/01010-51225_01010-31225_bolt_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-51225_01010-31225_bolt_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-51225_01010-31225_bolt_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-51225_01010-31225_bolt_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-51225_01010-31225_bolt_6.jpg</picture>
+      <description>Болт, арт. 01010-51225/01010-31225. Крепёж в системе управления поворотом и бортовом редукторе надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>01010-51225/01010-31225</vendorCode>
+      <param name="Артикул">01010-51225/01010-31225</param>
+    </offer>
+    <offer id="2865428109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-8</url>
+      <name>Болт 01010-52455</name>
+      <price>125</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/01010-52455_bolt_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-52455_bolt_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-52455_bolt_1.jpg</picture>
+      <description>Болт, арт. 01010-52455. Крепёж в системе управления поворотом и бортовом редукторе надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>01010-52455</vendorCode>
+      <param name="Артикул">01010-52455</param>
+    </offer>
+    <offer id="2865428309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-9</url>
+      <name>Болт 01010-31440</name>
+      <price>73</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/01010-31440_01010-51440_bolt_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-31440_01010-51440_bolt_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-31440_01010-51440_bolt_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-31440_01010-51440_bolt_1.jpg</picture>
+      <description>Болт, арт. 01010-31440/01010-51440. Крепёж в системе управления поворотом и бортовом редукторе надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>01010-31440/01010-51440</vendorCode>
+      <param name="Артикул">01010-31440/01010-51440</param>
+    </offer>
+    <offer id="2865428509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-10</url>
+      <name>Болт 01010-51645</name>
+      <price>55</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/01010-51645_203-27-51120_01010-31645_bolt_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-51645_203-27-51120_01010-31645_bolt_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-51645_203-27-51120_01010-31645_bolt_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-51645_203-27-51120_01010-31645_bolt_5.jpg</picture>
+      <description>Болт, арт. 01010-51645/203-27-51120/01010-31645. Крепёж в системе управления поворотом и бортовом редукторе надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>01010-51645/203-27-51120/01010-31645</vendorCode>
+      <param name="Артикул">01010-51645/203-27-51120/01010-31645</param>
+    </offer>
+    <offer id="2865428709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-11</url>
+      <name>Болт 01010-51260</name>
+      <price>54</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/01010-51260_bolt_krepleniya_kardana_sd32_sd22_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-51260_bolt_krepleniya_kardana_sd32_sd22_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-51260_bolt_krepleniya_kardana_sd32_sd22_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-51260_bolt_krepleniya_kardana_sd32_sd22_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-51260_bolt_krepleniya_kardana_sd32_sd22_1.jpg</picture>
+      <description>Болт, арт. 01010-51260. Крепёж в системе управления поворотом и бортовом редукторе надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>01010-51260</vendorCode>
+      <param name="Артикул">01010-51260</param>
+    </offer>
+    <offer id="2865428909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-gajka-1</url>
+      <name>Болт+гайка 175-27-12181+01582-02419</name>
+      <price>193</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/boltgajka_175-27-1218101582-02419_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_175-27-1218101582-02419_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_175-27-1218101582-02419_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_175-27-1218101582-02419_4.jpg</picture>
+      <description>Болт+гайка, арт. 175-27-12181+01582-02419. Крепёж в системе управления поворотом и бортовом редукторе надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-27-12181+01582-02419</vendorCode>
+      <param name="Артикул">175-27-12181+01582-02419</param>
+    </offer>
+    <offer id="2865429109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-4</url>
+      <name>Втулка 175-27-31441</name>
+      <price>3800</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_175-27-31441_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_175-27-31441_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_175-27-31441_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_175-27-31441_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_175-27-31441_4.jpg</picture>
+      <description>Втулка, арт. 175-27-31441. Втулка в системе управления поворотом и бортовом редукторе принимает на себя трение и снижает износ соединения. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Замена изношенной втулки убирает люфт и продлевает ресурс соседних деталей. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-27-31441</vendorCode>
+      <param name="Артикул">175-27-31441</param>
+    </offer>
+    <offer id="2865429309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-5</url>
+      <name>Втулка 175-50-31160</name>
+      <price>2453</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_175-50-31160_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_175-50-31160_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_175-50-31160_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_175-50-31160_1.jpg</picture>
+      <description>Втулка, арт. 175-50-31160. Втулка в системе управления поворотом и бортовом редукторе принимает на себя трение и снижает износ соединения. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Замена изношенной втулки убирает люфт и продлевает ресурс соседних деталей. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-50-31160</vendorCode>
+      <param name="Артикул">175-50-31160</param>
+    </offer>
+    <offer id="2865429509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-6</url>
+      <name>Втулка 177-50-11160</name>
+      <price>2453</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_177-50-11160_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_177-50-11160_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_177-50-11160_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_177-50-11160_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_177-50-11160_1.jpg</picture>
+      <description>Втулка, арт. 177-50-11160. Втулка в системе управления поворотом и бортовом редукторе принимает на себя трение и снижает износ соединения. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Замена изношенной втулки убирает люфт и продлевает ресурс соседних деталей. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>177-50-11160</vendorCode>
+      <param name="Артикул">177-50-11160</param>
+    </offer>
+    <offer id="2865429709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-7</url>
+      <name>Втулка 175-27-31411</name>
+      <price>6145</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_175-27-31411_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_175-27-31411_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_175-27-31411.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_175-27-31411_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_175-27-31411_3.jpg</picture>
+      <description>Втулка, арт. 175-27-31411. Втулка в системе управления поворотом и бортовом редукторе принимает на себя трение и снижает износ соединения. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Замена изношенной втулки убирает люфт и продлевает ресурс соседних деталей. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-27-31411</vendorCode>
+      <param name="Артикул">175-27-31411</param>
+    </offer>
+    <offer id="2865429909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gajka-1</url>
+      <name>Гайка 170-27-12472</name>
+      <price>1420</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/gajka_170-27-12472_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_170-27-12472_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_170-27-12472_1.jpg</picture>
+      <description>Гайка, арт. 170-27-12472. Крепёж в системе управления поворотом и бортовом редукторе надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>170-27-12472</vendorCode>
+      <param name="Артикул">170-27-12472</param>
+    </offer>
+    <offer id="2865430109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gajka-2</url>
+      <name>Гайка 175-27-22272</name>
+      <price>1758</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/gajka_175-27-22272_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_175-27-22272_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_175-27-22272_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_175-27-22272_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_175-27-22272_1.jpg</picture>
+      <description>Гайка, арт. 175-27-22272. Крепёж в системе управления поворотом и бортовом редукторе надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-27-22272</vendorCode>
+      <param name="Артикул">175-27-22272</param>
+    </offer>
+    <offer id="2865430309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gajka-3</url>
+      <name>Гайка 175-27-22150</name>
+      <price>12574</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/gajka_175-27-22150_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_175-27-22150_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_175-27-22150_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_175-27-22150_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_175-27-22150_3.jpg</picture>
+      <description>Гайка, арт. 175-27-22150. Крепёж в системе управления поворотом и бортовом редукторе надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-27-22150</vendorCode>
+      <param name="Артикул">175-27-22150</param>
+    </offer>
+    <offer id="2865430509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-1</url>
+      <name>Кольцо 04071-00280</name>
+      <price>1205</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/04071-00280_kolco_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/04071-00280_kolco_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/04071-00280_kolco_4.jpg</picture>
+      <description>Кольцо, арт. 04071-00280. Уплотнительное кольцо в системе управления поворотом и бортовом редукторе герметизирует соединение и удерживает давление масла. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>04071-00280</vendorCode>
+      <param name="Артикул">04071-00280</param>
+    </offer>
+    <offer id="2865430709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-2</url>
+      <name>Кольцо 07145-00055</name>
+      <price>134</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/07145-00055_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/07145-00055_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/07145-00055_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/07145-00055_1.jpg</picture>
+      <description>Кольцо, арт. 07145-00055. Уплотнительное кольцо в системе управления поворотом и бортовом редукторе герметизирует соединение и удерживает давление масла. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>07145-00055</vendorCode>
+      <param name="Артикул">07145-00055</param>
+    </offer>
+    <offer id="2865430909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-3</url>
+      <name>Кольцо 07000-15410</name>
+      <price>121</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_07000-15410_07000-05410_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_07000-15410_07000-05410_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_07000-15410_07000-05410_1.jpg</picture>
+      <description>Кольцо, арт. 07000-15410/07000-05410. Уплотнительное кольцо в системе управления поворотом и бортовом редукторе герметизирует соединение и удерживает давление масла. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>07000-15410/07000-05410</vendorCode>
+      <param name="Артикул">07000-15410/07000-05410</param>
+    </offer>
+    <offer id="2865431109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-4</url>
+      <name>Кольцо 07000-15315</name>
+      <price>100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_07000-15315_07000-05315_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_07000-15315_07000-05315_1.jpg</picture>
+      <description>Кольцо, арт. 07000-15315/07000-05315. Уплотнительное кольцо в системе управления поворотом и бортовом редукторе герметизирует соединение и удерживает давление масла. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>07000-15315/07000-05315</vendorCode>
+      <param name="Артикул">07000-15315/07000-05315</param>
+    </offer>
+    <offer id="2865431509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-uplotnitelnoe-1</url>
+      <name>Кольцо уплотнительное 07000-12015</name>
+      <price>30</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/07000-12015_07000-02015_07000-62015_07000-72015_kolco_uplotnitelnoe_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/07000-12015_07000-02015_07000-62015_07000-72015_kolco_uplotnitelnoe_1.jpg</picture>
+      <description>Кольцо уплотнительное, арт. 07000-12015/07000-02015/07000-62015/07000-72015. Уплотнительное кольцо в системе управления поворотом и бортовом редукторе герметизирует соединение и удерживает давление масла. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>07000-12015/07000-02015/07000-62015/07000-72015</vendorCode>
+      <param name="Артикул">07000-12015/07000-02015/07000-62015/07000-72015</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

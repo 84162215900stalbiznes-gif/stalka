@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865133509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/mufta-povorota-v-sbore-frikcion-original</url>
+      <name>Муфта поворота в сборе (фрикцион) 16Y-16-00000 оригинал</name>
+      <price>61300</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/mufta_povorota_v_sbore_frikcion_16y-16-00000_3.png</picture>
+      <description>Муфта поворота в сборе (фрикцион), арт. 16Y-16-00000. Муфта поворота (фрикцион) включает и выключает передачу момента на гусеницу и позволяет бульдозеру поворачивать. Исполнение: оригинал. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Износ фрикциона даёт пробуксовку и увод машины, замена возвращает чёткий поворот. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-16-00000 ORIGINAL</vendorCode>
+      <param name="Артикул">16Y-16-00000 ORIGINAL</param>
+    </offer>
+    <offer id="2865133709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ograzhdenie-pylnik</url>
+      <name>Ограждение/пыльник 16Y-18-00041</name>
+      <price>5846</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/ograzhdenie_pylnik_16y-18-00041_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ograzhdenie_pylnik_16y-18-00041_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ograzhdenie_pylnik_16y-18-00041_1.jpg</picture>
+      <description>Ограждение/пыльник, арт. 16Y-18-00041. Пыльник защищает бортовой механизм от грязи и абразивной пыли. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Целый пыльник продлевает ресурс подшипников и уплотнений. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-18-00041</vendorCode>
+      <param name="Артикул">16Y-18-00041</param>
+    </offer>
+    <offer id="2865133909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ohladitel-maslyanyj-teploobmennik</url>
+      <name>Охладитель масляный/теплообменник 16Y-76-02000A</name>
+      <price>16100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/ohladitel_maslyanyj_teploobmennik_16y-76-02000a_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ohladitel_maslyanyj_teploobmennik_16y-76-02000a_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ohladitel_maslyanyj_teploobmennik_16y-76-02000a_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ohladitel_maslyanyj_teploobmennik_16y-76-02000a_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ohladitel_maslyanyj_teploobmennik_16y-76-02000a_7.jpg</picture>
+      <description>Охладитель масляный/теплообменник, арт. 16Y-76-02000A. Масляный охладитель отводит тепло от рабочего масла и поддерживает его температуру. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Исправный охладитель защищает масло и уплотнения от перегрева. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-76-02000A</vendorCode>
+      <param name="Артикул">16Y-76-02000A</param>
+    </offer>
+    <offer id="2865134109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/plastina-prizhimnaya</url>
+      <name>Пластина прижимная 16Y-31-00003</name>
+      <price>1007</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/plastina_prizhimnaya_16y-31-00003_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_prizhimnaya_16y-31-00003_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_prizhimnaya_16y-31-00003_1.jpg</picture>
+      <description>Пластина прижимная, арт. 16Y-31-00003. Прижимная пластина фиксирует детали узла и не даёт им смещаться. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Деформированную пластину лучше заменить при разборке. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-31-00003</vendorCode>
+      <param name="Артикул">16Y-31-00003</param>
+    </offer>
+    <offer id="2865134309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-rolikovyj-70-150</url>
+      <name>Подшипник роликовый 70*150 16Y-18-02000</name>
+      <price>2453</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_70x150_16y-18-02000_gb283-nj314c4_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_70x150_16y-18-02000_gb283-nj314c4_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_70x150_16y-18-02000_gb283-nj314c4_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_70x150_16y-18-02000_gb283-nj314c4_1.jpg</picture>
+      <description>Подшипник роликовый 70*150, арт. 16Y-18-02000/GB283-NJ314C4. Роликовый подшипник в системе управления поворотом и бортовом редукторе выдерживает высокие радиальные нагрузки и обеспечивает плавное вращение. Типоразмер 70х150 мм. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-18-02000/GB283-NJ314C4</vendorCode>
+      <param name="Артикул">16Y-18-02000/GB283-NJ314C4</param>
+    </offer>
+    <offer id="2865134509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-rolikovyj-80-170</url>
+      <name>Подшипник роликовый 80*170 16Y-18-03000</name>
+      <price>4597</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_80h170_16y-18-03000_gb283-nj2316_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_80h170_16y-18-03000_gb283-nj2316_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_80h170_16y-18-03000_gb283-nj2316_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_80h170_16y-18-03000_gb283-nj2316_6.jpg</picture>
+      <description>Подшипник роликовый 80*170, арт. 16Y-18-03000/GB283-NJ2316. Роликовый подшипник в системе управления поворотом и бортовом редукторе выдерживает высокие радиальные нагрузки и обеспечивает плавное вращение. Типоразмер 80х170 мм. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-18-03000/GB283-NJ2316</vendorCode>
+      <param name="Артикул">16Y-18-03000/GB283-NJ2316</param>
+    </offer>
+    <offer id="2865134709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-sharnirnogo-soedineniya</url>
+      <name>Подшипник шарнирного соединения GB297-81</name>
+      <price>1500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharnirnogo_soedineniya_gb297-81_gb297-32215_7518.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharnirnogo_soedineniya_gb297-81_gb297-32215_7517.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharnirnogo_soedineniya_gb297-81_gb297-32215_7515.jpg</picture>
+      <description>Подшипник шарнирного соединения, арт. GB297-81/GB297-32215. Конический роликовый подшипник в системе управления поворотом и бортовом редукторе воспринимает радиальные и осевые нагрузки и обеспечивает плавное вращение. Исполнение: вариант 7515. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>GB297-81/GB297-32215 (7515)</vendorCode>
+      <param name="Артикул">GB297-81/GB297-32215 (7515)</param>
+    </offer>
+    <offer id="2865135109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/prokladka-pod-kryshku-bortovogo-reduktora</url>
+      <name>Прокладка (под крышку бортового редуктора) 16Y-18-00037</name>
+      <price>831</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/prokladka_pod_kryshku_bortovogo_reduktora_16y-18-00037.jpg</picture>
+      <description>Прокладка (под крышку бортового редуктора), арт. 16Y-18-00037. Прокладка герметизирует крышку бортового редуктора и не пропускает масло. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Заменяйте при каждом снятии крышки. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-18-00037</vendorCode>
+      <param name="Артикул">16Y-18-00037</param>
+    </offer>
+    <offer id="2865135309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/prostavka</url>
+      <name>Проставка 16Y-11-00004</name>
+      <price>241</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/16y-11-00004_prostavka_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-11-00004_prostavka_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-11-00004_prostavka_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-11-00004_prostavka_1.jpg</picture>
+      <description>Проставка, арт. 16Y-11-00004. Проставка задаёт нужный зазор и положение деталей в узле. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Правильная проставка нужна для точной сборки и долгого ресурса узла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-11-00004</vendorCode>
+      <param name="Артикул">16Y-11-00004</param>
+    </offer>
+    <offer id="2865135509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/stupica-frikciona-vnutrennyaya</url>
+      <name>Ступица фрикциона (внутренняя ) 16Y-16-03001</name>
+      <price>9194</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/stupica_frikciona_vnutrennyaya_16y-16-03001_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/stupica_frikciona_vnutrennyaya_16y-16-03001_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/stupica_frikciona_vnutrennyaya_16y-16-03001_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/stupica_frikciona_vnutrennyaya_16y-16-03001_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/stupica_frikciona_vnutrennyaya_16y-16-03001_7.jpg</picture>
+      <description>Ступица фрикциона (внутренняя ), арт. 16Y-16-03001. Муфта поворота (фрикцион) включает и выключает передачу момента на гусеницу и позволяет бульдозеру поворачивать. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Износ фрикциона даёт пробуксовку и увод машины, замена возвращает чёткий поворот. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-16-03001</vendorCode>
+      <param name="Артикул">16Y-16-03001</param>
+    </offer>
+    <offer id="2865135709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/trosik-rulevogo-upravleniya</url>
+      <name>Тросик рулевого управления 16Y-26C-05000</name>
+      <price>429</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/trosik_rulevogo_upravleniya_16y-26c-05000_14m_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trosik_rulevogo_upravleniya_16y-26c-05000_14m_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trosik_rulevogo_upravleniya_16y-26c-05000_14m_5.jpg</picture>
+      <description>Тросик рулевого управления, арт. 16Y-26C-05000. Тросик (тяга) передаёт усилие от рычагов в кабине на механизм поворота. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Люфт и заедание сигнализируют о износе, замена возвращает машине чёткое управление. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-26C-05000</vendorCode>
+      <param name="Артикул">16Y-26C-05000</param>
+    </offer>
+    <offer id="2865136109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/uplotnenie-maslyanoe</url>
+      <name>Уплотнение масляное 16Y-40-11500</name>
+      <price>350</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/16y-40-11500_uplotnenie_maslyanoe_95x125x20_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-40-11500_uplotnenie_maslyanoe_95x125x20_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-40-11500_uplotnenie_maslyanoe_95x125x20_4.jpg</picture>
+      <description>Уплотнение масляное, арт. 16Y-40-11500. Масляное уплотнение в системе управления поворотом и бортовом редукторе удерживает смазку и защищает от грязи. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Заменяйте при подтёках масла, чтобы не потерять смазку. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-40-11500</vendorCode>
+      <param name="Артикул">16Y-40-11500</param>
+    </offer>
+    <offer id="2865136309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/uplotnenie-salnik</url>
+      <name>Уплотнение/сальник 07013-00090</name>
+      <price>292</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/uplotnenie_salnik_07013-00090_07013-10090_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/uplotnenie_salnik_07013-00090_07013-10090_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/uplotnenie_salnik_07013-00090_07013-10090_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/uplotnenie_salnik_07013-00090_07013-10090_1.jpg</picture>
+      <description>Уплотнение/сальник, арт. 07013-00090/07013-10090. Масляное уплотнение в системе управления поворотом и бортовом редукторе удерживает смазку и защищает от грязи. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Заменяйте при подтёках масла, чтобы не потерять смазку. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>07013-00090/07013-10090</vendorCode>
+      <param name="Артикул">07013-00090/07013-10090</param>
+    </offer>
+    <offer id="2865136509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-stopornaya</url>
+      <name>Шайба стопорная 16Y-18-00026</name>
+      <price>469</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_stopornaya_16y-18-00026_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_stopornaya_16y-18-00026_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_stopornaya_16y-18-00026_1.jpg</picture>
+      <description>Шайба стопорная, арт. 16Y-18-00026. Крепёж в системе управления поворотом и бортовом редукторе надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. При ремонте заменяйте изношенный или деформированный крепёж. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-18-00026</vendorCode>
+      <param name="Артикул">16Y-18-00026</param>
+    </offer>
+    <offer id="2865136709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-zubchatyj-venec</url>
+      <name>Шестерня (зубчатый венец) 16Y-18-00036</name>
+      <price>46410</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_zubchatyj_venec_16y-18-00036.png</picture>
+      <description>Шестерня (зубчатый венец), арт. 16Y-18-00036. Зубчатая передача передаёт крутящий момент в бортовом механизме и рассчитана на высокие нагрузки. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Износ зубьев даёт шум и потерю момента, замена вовремя защищает смежные узлы. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-18-00036</vendorCode>
+      <param name="Артикул">16Y-18-00036</param>
+    </offer>
+    <offer id="2865136909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-konicheskaya</url>
+      <name>Шестерня коническая 16Y-16-00014</name>
+      <price>21850</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_konicheskaya_16y-16-00014_1.jpg</picture>
+      <description>Шестерня коническая, арт. 16Y-16-00014. Зубчатая передача передаёт крутящий момент в бортовом механизме и рассчитана на высокие нагрузки. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Износ зубьев даёт шум и потерю момента, замена вовремя защищает смежные узлы. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-16-00014</vendorCode>
+      <param name="Артикул">16Y-16-00014</param>
+    </offer>
+    <offer id="2865137109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-vedushchij</url>
+      <name>Вал ведущий 16Y-15-00061</name>
+      <price>17503</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_vedushchij_16y-15-00061_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_vedushchij_16y-15-00061_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_vedushchij_16y-15-00061_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_vedushchij_16y-15-00061_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_vedushchij_16y-15-00061_8.jpg</picture>
+      <description>Вал ведущий, арт. 16Y-15-00061. Вал передаёт крутящий момент между узлами трансмиссии и рассчитан на высокие нагрузки. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Износ шлицев и биение вала дают вибрацию, замена вовремя защищает соседние узлы. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-15-00061</vendorCode>
+      <param name="Артикул">16Y-15-00061</param>
+    </offer>
+    <offer id="2865137309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-satelita-dlinnyj</url>
+      <name>Вал сателита (длинный) 16Y-15-00031</name>
+      <price>875</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_satelita_dlinnyj_16y-15-00031_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_satelita_dlinnyj_16y-15-00031_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_satelita_dlinnyj_16y-15-00031_1.jpg</picture>
+      <description>Вал сателита (длинный), арт. 16Y-15-00031. Вал сателлита служит осью сателлита и воспринимает нагрузку планетарного механизма. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Замена вала при износе предотвращает люфт сателлита и повреждение шестерён. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-15-00031</vendorCode>
+      <param name="Артикул">16Y-15-00031</param>
+    </offer>
+    <offer id="2865137509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-satellita</url>
+      <name>Вал сателлита 16Y-15-00048</name>
+      <price>398</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_satellita_16y-15-00048_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_satellita_16y-15-00048_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_satellita_16y-15-00048_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_satellita_16y-15-00048_1.jpg</picture>
+      <description>Вал сателлита, арт. 16Y-15-00048. Вал сателлита служит осью сателлита и воспринимает нагрузку планетарного механизма. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Замена вала при износе предотвращает люфт сателлита и повреждение шестерён. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-15-00048</vendorCode>
+      <param name="Артикул">16Y-15-00048</param>
+    </offer>
+    <offer id="2865137709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-statora</url>
+      <name>Вал статора 16Y-11-00011</name>
+      <price>9775</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_statora_16y-11-00011_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_statora_16y-11-00011_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_statora_16y-11-00011_1.jpg</picture>
+      <description>Вал статора, арт. 16Y-11-00011. Статор направляет поток масла между турбиной и насосным колесом и повышает передаваемый момент. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Замена изношенного статора возвращает гидротрансформатору эффективность. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-11-00011</vendorCode>
+      <param name="Артикул">16Y-11-00011</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

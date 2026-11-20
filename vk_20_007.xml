@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865035509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/motorchik-otopitelya-salona-v-sbore</url>
+      <name>Моторчик отопителя салона в сборе D2850-50000B</name>
+      <price>4732</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/motorchik_otopitelya_salona_v_sbore_d2850-50000b_17y-58b-09000_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motorchik_otopitelya_salona_v_sbore_d2850-50000b_17y-58b-09000_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motorchik_otopitelya_salona_v_sbore_d2850-50000b_17y-58b-09000_1.jpg</picture>
+      <description>Моторчик отопителя салона в сборе, арт. D2850-50000B/17Y-58B-09000. Мотор приводит вентилятор отопителя и обеспечивает поток тёплого воздуха. Применяется в кабине бульдозера Shantui SD32. Замена вышедшего из строя мотора возвращает кабине тепло. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>D2850-50000B/17Y-58B-09000</vendorCode>
+      <param name="Артикул">D2850-50000B/17Y-58B-09000</param>
+    </offer>
+    <offer id="2865035709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/motorchik-perednij-sd32-zadnij-sd16-22</url>
+      <name>Стеклоочиститель в сборе передний SD32 D2801-05030</name>
+      <price>6695</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/motorchik_perednij_sd32_zadnij_sd16-22_d2801-05030_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motorchik_perednij_sd32_zadnij_sd16-22_d2801-05030_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motorchik_perednij_sd32_zadnij_sd16-22_d2801-05030_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motorchik_perednij_sd32_zadnij_sd16-22_d2801-05030_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motorchik_perednij_sd32_zadnij_sd16-22_d2801-05030_6.jpg</picture>
+      <description>Стеклоочиститель в сборе передний SD32, арт. D2801-05030. Стеклоочиститель в сборе очищает переднее стекло от воды и грязи. Применяется в кабине бульдозера Shantui SD32. Исправный стеклоочиститель — безопасность в дождь и снег. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>D2801-05030</vendorCode>
+      <param name="Артикул">D2801-05030</param>
+    </offer>
+    <offer id="2865035909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/otopitel-kabiny</url>
+      <name>Отопитель кабины D2850-50000</name>
+      <price>13650</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/otopitel_kabiny_v_sbore_d2850-50000_17y-58b-09000_posadochnoe_350h190mm_1.jpg</picture>
+      <description>Отопитель кабины, арт. D2850-50000/17Y-58B-09000. Отопитель греет воздух в кабине и помогает прогревать стёкла. Применяется в кабине бульдозера Shantui SD32. Исправный отопитель — комфорт оператора в холодное время года. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>D2850-50000/17Y-58B-09000</vendorCode>
+      <param name="Артикул">D2850-50000/17Y-58B-09000</param>
+    </offer>
+    <offer id="2865036109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/panel-pribornaya-v-sbore-displej</url>
+      <name>Панель приборная в сборе (дисплей) D2211-04320</name>
+      <price>67330</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/panel_pribornaya_v_sbore_displej_d2211-04320_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/panel_pribornaya_v_sbore_displej_d2211-04320_1.jpg</picture>
+      <description>Панель приборная в сборе (дисплей), арт. D2211-04320. Приборная панель показывает оператору состояние систем машины. Применяется в кабине бульдозера Shantui SD32. Замена вышедшей из строя панели возвращает контроль над машиной. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>D2211-04320</vendorCode>
+      <param name="Артикул">D2211-04320</param>
+    </offer>
+    <offer id="2865036309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/panel-upravleniya-v-sbore-murphy</url>
+      <name>Панель управления в сборе Murphy D2210-00060</name>
+      <price>13970</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/panel_upravleniya_v_sbore_murphy_d2210-00060_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/panel_upravleniya_v_sbore_murphy_d2210-00060_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/panel_upravleniya_v_sbore_murphy_d2210-00060_4.jpg</picture>
+      <description>Панель управления в сборе Murphy, арт. D2210-00060. Панель управления объединяет приборы и органы управления в кабине. Применяется в кабине бульдозера Shantui SD32. Замена вышедшей из строя панели возвращает контроль над машиной. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>D2210-00060</vendorCode>
+      <param name="Артикул">D2210-00060</param>
+    </offer>
+    <offer id="2865036509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/panel-upravleniya-v-sbore-vdo</url>
+      <name>Панель управления в сборе VDO D2210-00000</name>
+      <price>8860</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/panel_upravleniya_v_sbore_vdo_d2210-00000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/panel_upravleniya_v_sbore_vdo_d2210-00000_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/panel_upravleniya_v_sbore_vdo_d2210-00000_1.jpg</picture>
+      <description>Панель управления в сборе VDO, арт. D2210-00000. Панель управления объединяет приборы и органы управления в кабине. Применяется в кабине бульдозера Shantui SD32. Замена вышедшей из строя панели возвращает контроль над машиной. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>D2210-00000</vendorCode>
+      <param name="Артикул">D2210-00000</param>
+    </offer>
+    <offer id="2865036709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/pereklyuchatel-kontrolya-temperatury-blok-klimat-kontrolya</url>
+      <name>Переключатель контроля температуры (Блок климат контроля) 250010</name>
+      <price>4157</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/blok_klimat_kontrolya_250010_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/blok_klimat_kontrolya_250010_1.jpg</picture>
+      <description>Переключатель контроля температуры (Блок климат контроля), арт. 250010/23Y-58D-15000. Переключатель задаёт режим отопления и температуру в кабине. Применяется в кабине бульдозера Shantui SD32. Замена неисправного блока возвращает комфортный климат в кабине. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>250010/23Y-58D-15000</vendorCode>
+      <param name="Артикул">250010/23Y-58D-15000</param>
+    </offer>
+    <offer id="2865036909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/radiator-otopitelya-0432</url>
+      <name>Радиатор отопителя D2850-50000SX (0432)</name>
+      <price>5597</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/radiator_otopitelya_434_d2850-50000sx_d2850-50000.jpg</picture>
+      <picture>https://stalbiznes.ru/d/radiator_otopitelya_436_d2850-50000sx_d2850-50000.jpg</picture>
+      <picture>https://stalbiznes.ru/d/radiator_otopitelya_437_d2850-50000sx_d2850-50000.jpg</picture>
+      <picture>https://stalbiznes.ru/d/radiator_otopitelya_439_d2850-50000sx_d2850-50000.jpg</picture>
+      <picture>https://stalbiznes.ru/d/radiator_otopitelya_435_d2850-50000sx_d2850-50000.jpg</picture>
+      <description>Радиатор отопителя, арт. D2850-50000SX/D2850-50000. Радиатор отопителя греет воздух в кабине и помогает прогревать стёкла. Исполнение: вариант 0432. Применяется в кабине бульдозера Shantui SD32. Замена протекающего радиатора возвращает кабине тепло. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>D2850-50000SX/D2850-50000 (0432)</vendorCode>
+      <param name="Артикул">D2850-50000SX/D2850-50000 (0432)</param>
+    </offer>
+    <offer id="2865037309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rychag-dzhojstika-upravleniya</url>
+      <name>Рычаг джойстика управления 171-87-02000</name>
+      <price>4878</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/rychag_dzhojstika_upravleniya_171-87-02000_1.jpg</picture>
+      <description>Рычаг джойстика управления, арт. 171-87-02000. Рычаг джойстика передаёт движения оператора на систему управления. Применяется в кабине бульдозера Shantui SD32. Замена изношенного рычага возвращает управлению чёткость. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>171-87-02000</vendorCode>
+      <param name="Артикул">171-87-02000</param>
+    </offer>
+    <offer id="2865037909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/steklo-zadnee-sd23-diagonal-130-sm-vysota-78-5-sm</url>
+      <name>Стекло заднее SD23 (диагональ 130 см, высота 78,5 см) 17Y-56-00011</name>
+      <price>8840</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/steklo_zadnee_sd23_diagonal_130_sm_vysota_785_sm_17y-56-00011_17y-56-00009_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_zadnee_sd23_diagonal_130_sm_vysota_785_sm_17y-56-00011_17y-56-00009_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_zadnee_sd23_diagonal_130_sm_vysota_785_sm_17y-56-00011_17y-56-00009_1.jpg</picture>
+      <description>Стекло заднее SD23 (диагональ 130 см, высота 78,5 см), арт. 17Y-56-00011/17Y-56-00009. Заднее стекло защищает оператора и обеспечивает обзор назад. Размеры: диагональ 130 см, высота 78,5 см. Применяется в кабине бульдозера Shantui SD23. Целое стекло — это безопасность и обзор для оператора. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>17Y-56-00011/17Y-56-00009</vendorCode>
+      <param name="Артикул">17Y-56-00011/17Y-56-00009</param>
+    </offer>
+    <offer id="2865038109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/steklo-lobovoe-sd-32</url>
+      <name>Стекло лобовое SD32 171-56-00005</name>
+      <price>7500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/steklo_lobovoe_sd32_171-56-00005_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_lobovoe_sd32_171-56-00005_3_510709.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_lobovoe_sd32_171-56-00005_4_877216.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_lobovoe_sd32_171-56-00005_1_424917.jpg</picture>
+      <description>Стекло лобовое SD32, арт. 171-56-00005. Лобовое стекло защищает оператора и даёт нужный обзор. Применяется в кабине бульдозера Shantui SD32. Целое стекло — это безопасность и обзор для оператора. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>171-56-00005</vendorCode>
+      <param name="Артикул">171-56-00005</param>
+    </offer>
+    <offer id="2865038309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/stojka-ryhlitelya-sd32-odnostoechnyj</url>
+      <name>Стойка рыхлителя SD32 (одностоечный) 24Y-89-30000</name>
+      <price>158002</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/24y-89-30000_stojka_ryhlitelya_sd32_odnostoechnyj.png</picture>
+      <description>Стойка рыхлителя SD32 (одностоечный), арт. 24Y-89-30000/175-79-32131. Стойка рыхлителя держит зуб и воспринимает нагрузку при рыхлении. Применяется в кабине бульдозера Shantui SD32. Замена деформированной стойки восстанавливает работу рыхлителя. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>24Y-89-30000/175-79-32131</vendorCode>
+      <param name="Артикул">24Y-89-30000/175-79-32131</param>
+    </offer>
+    <offer id="2865038509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/stojka-s-panelyu-priborov-v-sbore-murphy</url>
+      <name>Стойка с панелью приборов в сборе Murphy (Два варианта исполнения металл и пластик) 17Y-91-01000</name>
+      <price>31065</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/stojka_s_panelyu_priborov_v_sbore_murphy_17y-91-01000_23y-91b-01000d2210-00060_plastik.jpg</picture>
+      <picture>https://stalbiznes.ru/d/stojka_s_panelyu_priborov_v_sbore_murphy_17y-91-01000_23y-91b-01000d2210-00060_metall.jpg</picture>
+      <description>Стойка с панелью приборов в сборе Murphy (Два варианта исполнения металл и пластик), арт. 17Y-91-01000/23Y-91B-01000+D2210-00060. Стойка с панелью приборов размещает приборы перед оператором. Применяется в кабине бульдозера Shantui SD32. Замена повреждённой стойки возвращает кабине порядок и удобство. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>17Y-91-01000/23Y-91B-01000+D2210-00060</vendorCode>
+      <param name="Артикул">17Y-91-01000/23Y-91B-01000+D2210-00060</param>
+    </offer>
+    <offer id="2865038709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/stojka-s-panelyu-priborov-v-sbore-vdo</url>
+      <name>Стойка с панелью приборов в сборе VDO 17Y-91-01000+D2210-00000</name>
+      <price>29757</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/stojka_s_panelyu_priborov_v_sbore_vdo_17y-91-01000d2210-00000_plastik_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/stojka_s_panelyu_priborov_v_sbore_vdo_17y-91-01000d2210-00000_metall.jpg</picture>
+      <description>Стойка с панелью приборов в сборе VDO (Два варианта исполнения металл и пластик), арт. 17Y-91-01000+D2210-00000. Стойка с панелью приборов размещает приборы перед оператором. Применяется в кабине бульдозера Shantui SD32. Замена повреждённой стойки возвращает кабине порядок и удобство. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>17Y-91-01000+D2210-00000</vendorCode>
+      <param name="Артикул">17Y-91-01000+D2210-00000</param>
+    </offer>
+    <offer id="2865038909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ukazatel-davleniya-masla-novyj-obrazec</url>
+      <name>Указатель давления масла новый образец D2102-00700</name>
+      <price>2232</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/ukazatel_davleniya_masla_novyj_obrazec_d2102-00700_murphy_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ukazatel_davleniya_masla_novyj_obrazec_d2102-00700_murphy_1.jpg</picture>
+      <description>Указатель давления масла новый образец, арт. D2102-00700 murphy. Указатель показывает оператору давление масла и позволяет вовремя заметить неисправность. Исполнение: Murphy. Применяется в кабине бульдозера Shantui SD32. Исправный указатель сберегает двигатель. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>D2102-00700 murphy</vendorCode>
+      <param name="Артикул">D2102-00700 murphy</param>
+    </offer>
+    <offer id="2865039109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ukazatel-motochasov</url>
+      <name>Указатель моточасов VDO D2170-00000</name>
+      <price>1522</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/ukazatel_motochasov_vdo_d2170-00000_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ukazatel_motochasov_vdo_d2170-00000_3.jpg</picture>
+      <description>Указатель моточасов VDO, арт. D2170-00000. Указатель моточасов фиксирует наработку и помогает планировать ТО. Применяется в кабине бульдозера Shantui SD32. Замена вышедшего из строя указателя возвращает контроль наработки. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>D2170-00000</vendorCode>
+      <param name="Артикул">D2170-00000</param>
+    </offer>
+    <offer id="2865039309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ukazatel-temperatury-vody</url>
+      <name>Указатель температуры воды D2112-12000</name>
+      <price>1487</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/ukazatel_temperatury_vody_vdo_d2112-12000_d2122-12000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ukazatel_temperatury_vody_vdo_d2112-12000_d2122-12000_1.jpg</picture>
+      <description>Указатель температуры воды, арт. D2112-12000/D2122-12000. Указатель показывает оператору температуру и позволяет вовремя заметить перегрев. Применяется в кабине бульдозера Shantui SD32. Исправный указатель сберегает двигатель. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>D2112-12000/D2122-12000</vendorCode>
+      <param name="Артикул">D2112-12000/D2122-12000</param>
+    </offer>
+    <offer id="2865039509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ukazatel-temperatury-vody-novyj-obrazec</url>
+      <name>Указатель температуры воды новый образец D2112-12020</name>
+      <price>2254</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/ukazatel_temperatury_vody_novyj_obrazec_d2112-12020_murphy_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ukazatel_temperatury_vody_novyj_obrazec_d2112-12020_murphy_1.jpg</picture>
+      <description>Указатель температуры воды новый образец, арт. D2112-12020 murphy. Указатель показывает оператору температуру и позволяет вовремя заметить перегрев. Исполнение: Murphy. Применяется в кабине бульдозера Shantui SD32. Исправный указатель сберегает двигатель. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>D2112-12020 murphy</vendorCode>
+      <param name="Артикул">D2112-12020 murphy</param>
+    </offer>
+    <offer id="2865039709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ukazatel-temperatury-masla</url>
+      <name>Указатель температуры масла VDO D2122-15000</name>
+      <price>1473</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/ukazatel_temperatury_masla_d2122-15000_vdo_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ukazatel_temperatury_masla_d2122-15000_vdo_3.jpg</picture>
+      <description>Указатель температуры масла VDO, арт. D2122-15000. Указатель показывает оператору температуру и позволяет вовремя заметить перегрев. Применяется в кабине бульдозера Shantui SD32. Исправный указатель сберегает двигатель. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>D2122-15000</vendorCode>
+      <param name="Артикул">D2122-15000</param>
+    </offer>
+    <offer id="2865039909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ukazatel-temperatury-masla-novyj-obrazec</url>
+      <name>Указатель температуры масла (новый образец) D2122-15010</name>
+      <price>2163</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/ukazatel_temperatury_masla_novyj_obrazec_d2122-15010_murphy_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ukazatel_temperatury_masla_novyj_obrazec_d2122-15010_murphy_6.jpg</picture>
+      <description>Указатель температуры масла (новый образец), арт. D2122-15010 murphy. Указатель показывает оператору температуру и позволяет вовремя заметить перегрев. Исполнение: Murphy. Применяется в кабине бульдозера Shantui SD32. Исправный указатель сберегает двигатель. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>D2122-15010 murphy</vendorCode>
+      <param name="Артикул">D2122-15010 murphy</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346584909" parentId="346582109">SEM 655D</category>
+    </categories>
+    <offers>
+    <offer id="2865243509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-stupicy-zl50gn-sem655d-150-180-15-150-180-16-w041401081-w041401481</url>
+      <name>Сальник ступицы ZL50GN SEM655D (150*180*15/150*180*16) W041401081/W041401481 803164086</name>
+      <price>430</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_stupicy_zl50gn_sem655d_150x180x15_150x180x16_w041401081_w041401481_803164086_53500009_4030000047_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_stupicy_zl50gn_sem655d_150x180x15_150x180x16_w041401081_w041401481_803164086_53500009_4030000047_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_stupicy_zl50gn_sem655d_150x180x15_150x180x16_w041401081_w041401481_803164086_53500009_4030000047_3.jpg</picture>
+      <description>Сальник ступицы ZL50GN SEM655D (150*180*15/150*180*16) W041401081/W041401481, арт. 803164086/53500009/4030000047. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Недорогая позиция, которая спасает дорогостоящие агрегаты. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>803164086/53500009/4030000047</vendorCode>
+      <param name="Артикул">803164086/53500009/4030000047</param>
+    </offer>
+    <offer id="2865243709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/steklo-perednee</url>
+      <name>Стекло переднее Z5B71011000</name>
+      <price>4859</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/steklo_perednee_levoe_z5b71011000_5368968_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_perednee_levoe_z5b71011000_5368968_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_perednee_levoe_z5b71011000_5368968_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_perednee_levoe_z5b71011000_5368968_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_perednee_levoe_z5b71011000_5368968_10.jpg</picture>
+      <description>Стекло переднее, арт. Z5B71011000/5368968. Деталь кабины повышает безопасность и комфорт оператора. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший способ обновить кабину без дорогостоящего ремонта. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>Z5B71011000/5368968</vendorCode>
+      <param name="Артикул">Z5B71011000/5368968</param>
+    </offer>
+    <offer id="2865244109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-zalivnoj-gorloviny-gidrobaka-s-kryshkoj</url>
+      <name>Фильтр заливной горловины гидробака (с крышкой) 5367851</name>
+      <price>4037</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_zalivnoj_gorloviny_gidrobaka_s_kryshkoj_5367851_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_zalivnoj_gorloviny_gidrobaka_s_kryshkoj_5367851_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_zalivnoj_gorloviny_gidrobaka_s_kryshkoj_5367851_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_zalivnoj_gorloviny_gidrobaka_s_kryshkoj_5367851_4.jpg</picture>
+      <description>Фильтр заливной горловины гидробака (с крышкой), арт. 5367851. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>5367851</vendorCode>
+      <param name="Артикул">5367851</param>
+    </offer>
+    <offer id="2865244309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gidroraspredelitel</url>
+      <name>Гидрораспределитель W273700000</name>
+      <price>54469</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/gidroraspredelitel_w273700000_d32a_5337921_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidroraspredelitel_w273700000_d32a_5337921_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidroraspredelitel_w273700000_d32a_5337921_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidroraspredelitel_w273700000_d32a_5337921_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidroraspredelitel_w273700000_d32a_5337921_10.jpg</picture>
+      <description>Гидрораспределитель, арт. W273700000/D32.A/5337921. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта и ТО. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>W273700000/D32.A/5337921</vendorCode>
+      <param name="Артикул">W273700000/D32.A/5337921</param>
+    </offer>
+    <offer id="2865244509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gidrotransformator-v-sbore-gtr-sem655d</url>
+      <name>Гидротрансформатор в сборе ГТР SEM655D W021800000B</name>
+      <price>147000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/gidrotransformator_v_sbore_gtr_sem655d_w021800000b_yj375_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidrotransformator_v_sbore_gtr_sem655d_w021800000b_yj375_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidrotransformator_v_sbore_gtr_sem655d_w021800000b_yj375_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidrotransformator_v_sbore_gtr_sem655d_w021800000b_yj375_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidrotransformator_v_sbore_gtr_sem655d_w021800000b_yj375_8.jpg</picture>
+      <description>Гидротрансформатор в сборе ГТР SEM655D, арт. W021800000B/YJ375. Агрегат или деталь двигателя и силовой установки обеспечивает стабильную работу машины. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта с расчётом на долгий ресурс. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W021800000B/YJ375</vendorCode>
+      <param name="Артикул">W021800000B/YJ375</param>
+    </offer>
+    <offer id="2865244909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gidrousilitel-rulya-gur-rulevoj-dozator-shponka-sem650d</url>
+      <name>Гидроусилитель руля (ГУР, рулевой дозатор, шпонка) SEM650D W090900000A</name>
+      <price>16200</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/gidrousilitel_rulya_pod_shponku_tlf1-e1000c_803004084_11.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidrousilitel_rulya_pod_shponku_tlf1-e1000c_803004084_13.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidrousilitel_rulya_pod_shponku_tlf1-e1000c_803004084_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidrousilitel_rulya_pod_shponku_tlf1-e1000c_803004084_12.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidrousilitel_rulya_pod_shponku_tlf1-e1000c_803004084_14.jpg</picture>
+      <description>Гидроусилитель руля (ГУР, рулевой дозатор, шпонка) SEM650D, арт. W090900000A. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта и ТО. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>W090900000A</vendorCode>
+      <param name="Артикул">W090900000A</param>
+    </offer>
+    <offer id="2865245109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/glavnyj-tormoznoj-cilindr-parkovochnyj-tormoz-pgu</url>
+      <name>Главный тормозной цилиндр (парковочный тормоз) ПГУ W080400000</name>
+      <price>10900</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/glavnyj_tormoznoj_cilindr_parkovochnyj_tormoz_pgu_w080400000_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/glavnyj_tormoznoj_cilindr_parkovochnyj_tormoz_pgu_w080400000_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/glavnyj_tormoznoj_cilindr_parkovochnyj_tormoz_pgu_w080400000_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/glavnyj_tormoznoj_cilindr_parkovochnyj_tormoz_pgu_w080400000_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/glavnyj_tormoznoj_cilindr_parkovochnyj_tormoz_pgu_w080400000_3.jpg</picture>
+      <description>Главный тормозной цилиндр (парковочный тормоз) ПГУ, арт. W080400000. Точная сборка и качественные материалы рассчитаны на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена возвращает технике мощность и надёжность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W080400000</vendorCode>
+      <param name="Артикул">W080400000</param>
+    </offer>
+    <offer id="2865245309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/datchik-temperatury-masla-v-kpp</url>
+      <name>Датчик температуры масла в КПП W370000070A</name>
+      <price>631</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/datchik_temperatury_masla_v_kpp_w370000070a_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_temperatury_masla_v_kpp_w370000070a_1.jpg</picture>
+      <description>Датчик температуры масла в КПП, арт. W370000070A. Элемент контроля и управления передаёт точные сигналы системе. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замена вышедшего из строя компонента возвращает полный контроль над машиной. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W370000070A</vendorCode>
+      <param name="Артикул">W370000070A</param>
+    </offer>
+    <offer id="2865245709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/botrovoj-reduktor-zadnego-mosta-sem655d-s028</url>
+      <name>Ботровой редуктор заднего моста SEM655D S028 5398892</name>
+      <price>130000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/botrovoj_reduktor_zadnego_mosta_sem655d_s028_5398892_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/botrovoj_reduktor_zadnego_mosta_sem655d_s028_5398892_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/botrovoj_reduktor_zadnego_mosta_sem655d_s028_5398892_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/botrovoj_reduktor_zadnego_mosta_sem655d_s028_5398892_1.jpg</picture>
+      <description>Ботровой редуктор заднего моста SEM655D S028, арт. 5398892. Точная обработка обеспечивает правильное зацепление и плавный ход. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замена изношенных деталей предотвращает дорогой ремонт агрегата. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>5398892</vendorCode>
+      <param name="Артикул">5398892</param>
+    </offer>
+    <offer id="2865246109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gajka-bolta-glavnogo-kardannogo-vala-gajka-krepleniya-differenciala-sem655d-m14-1-5</url>
+      <name>Гайка болта главного карданного вала (Гайка крепления дифференциала) SEM655D M14*1.5 B050411412</name>
+      <price>87</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/gajka_bolta_glavnogo_kardannogo_vala_gajka_krepleniya_differenciala_sem655d_m14x15_b050411412_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_bolta_glavnogo_kardannogo_vala_gajka_krepleniya_differenciala_sem655d_m14x15_b050411412_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_bolta_glavnogo_kardannogo_vala_gajka_krepleniya_differenciala_sem655d_m14x15_b050411412_2.jpg</picture>
+      <description>Гайка болта главного карданного вала (Гайка крепления дифференциала) SEM655D M14*1.5, арт. B050411412. Крепёж надёжно фиксирует узлы и не ослабевает под вибрацией. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Правильный крепёж помогает избежать самораскручивания и поломок. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>B050411412</vendorCode>
+      <param name="Артикул">B050411412</param>
+    </offer>
+    <offer id="2865246509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/reduktor-zadnego-mosta-v-sbore-sem-28-8-37-zubev-41-shlic-poluos-flanec-d-165mm-8-otverstij</url>
+      <name>Редуктор заднего моста в сборе SEM 28 8/37 зубьев 41 шлиц полуось, фланец d Z5B366830/5224378</name>
+      <price>95650</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/reduktor_perednij_most_sem_28_8-37_zubev_41_shlic_poluos_flanec_d_165mm_8_otverstij_z5b366730_5224345_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/reduktor_perednij_most_sem_28_8-37_zubev_41_shlic_poluos_flanec_d_165mm_8_otverstij_z5b366730_5224345_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/reduktor_perednij_most_sem_28_8-37_zubev_41_shlic_poluos_flanec_d_165mm_8_otverstij_z5b366730_5224345_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/reduktor_perednij_most_sem_28_8-37_zubev_41_shlic_poluos_flanec_d_165mm_8_otverstij_z5b366730_5224345_8.jpg</picture>
+      <description>Редуктор заднего моста в сборе SEM 28 8/37 зубьев 41 шлиц полуось, фланец d 165mm-8 отверстий, арт. Z5B366830/5224378. Точная обработка обеспечивает правильное зацепление и плавный ход. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замена изношенных деталей предотвращает дорогой ремонт агрегата. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>Z5B366830/5224378</vendorCode>
+      <param name="Артикул">Z5B366830/5224378</param>
+    </offer>
+    <offer id="2865246909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/zashchita-fary-levoj-perednej-s-kronshtejnom-metal-sem655d</url>
+      <name>Защита фары SEM655D левой передней с кронштейном (метал)</name>
+      <price>3187</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/zashchita_fary_levoj_perednej_s_kronshtejnom_metal_sem655d_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zashchita_fary_levoj_perednej_s_kronshtejnom_metal_sem655d_dobavit.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zashchita_fary_levoj_perednej_s_kronshtejnom_metal_sem655d_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zashchita_fary_levoj_perednej_s_kronshtejnom_metal_sem655d_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zashchita_fary_levoj_perednej_s_kronshtejnom_metal_sem655d_3.jpg</picture>
+      <description>Защита фары, арт. левой передней с кронштейном (метал) SEM655D. Точная геометрия обеспечивает правильную сборку и посадку. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замена деформированной детали сохраняет надёжность всего узла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>левой передней с кронштейном (метал) SEM655D</vendorCode>
+      <param name="Артикул">левой передней с кронштейном (метал) SEM655D</param>
+    </offer>
+    <offer id="2865247109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/zashchita-fary-pravoj-perednej-s-kronshtejnom-metal-sem655d</url>
+      <name>Защита фары SEM655D правой передней с кронштейном (метал)</name>
+      <price>3187</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/zashchita_fary_pravoj_perednej_s_kronshtejnom_metal_sem655d_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zashchita_fary_pravoj_perednej_s_kronshtejnom_metal_sem655d_dobavit.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zashchita_fary_pravoj_perednej_s_kronshtejnom_metal_sem655d_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zashchita_fary_pravoj_perednej_s_kronshtejnom_metal_sem655d_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zashchita_fary_pravoj_perednej_s_kronshtejnom_metal_sem655d_1.jpg</picture>
+      <description>Защита фары, арт. правой передней с кронштейном (метал) SEM655D. Точная геометрия обеспечивает правильную сборку и посадку. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Небольшая деталь, которая защищает весь агрегат. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>правой передней с кронштейном (метал) SEM655D</vendorCode>
+      <param name="Артикул">правой передней с кронштейном (метал) SEM655D</param>
+    </offer>
+    <offer id="2865247309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/zerkalo-zadnego-vida-bokovoe-sem639b-sem655d</url>
+      <name>Зеркало заднего вида боковое SEM639B SEM655D W110000370</name>
+      <price>1100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/zerkalo_zadnego_vida_bokovoe_sem639b_sem655d_w110000370_5228074_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zerkalo_zadnego_vida_bokovoe_sem639b_sem655d_w110000370_5228074_1.jpg</picture>
+      <description>Зеркало заднего вида боковое SEM639B SEM655D, арт. W110000370/5228074. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена снижает риск простоя и дорогого ремонта. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W110000370/5228074</vendorCode>
+      <param name="Артикул">W110000370/5228074</param>
+    </offer>
+    <offer id="2865247509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/igla-satellita-sem-028-sem655d-6-30-mm</url>
+      <name>Игла сателлита SEM 028 SEM655D 6*30 мм Z610240170</name>
+      <price>32</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/igla_satellita_sem_028_sem655d_6h30_mm_z610240170_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/igla_satellita_sem_028_sem655d_6h30_mm_z610240170_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/igla_satellita_sem_028_sem655d_6h30_mm_z610240170_1.jpg</picture>
+      <description>Игла сателлита SEM 028 SEM655D 6*30 мм, арт. Z610240170. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта и ТО. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>Z610240170</vendorCode>
+      <param name="Артикул">Z610240170</param>
+    </offer>
+    <offer id="2865247709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/indikator-ukazatelya-povorota-levyj-s-indikatorom-tormoza-v-sbore</url>
+      <name>Индикатор указателя поворота левый с индикатором тормоза в сборе W370200030A</name>
+      <price>457</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/indikator_ukazatelya_povorota_levyj_s_indikatorom_tormoza_v_sbore_w370200030a_5363125_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/indikator_ukazatelya_povorota_levyj_s_indikatorom_tormoza_v_sbore_w370200030a_5363125_1.jpg</picture>
+      <description>Индикатор указателя поворота левый с индикатором тормоза в сборе, арт. W370200030A/5363125. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта и ТО. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>W370200030A/5363125</vendorCode>
+      <param name="Артикул">W370200030A/5363125</param>
+    </offer>
+    <offer id="2865247909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/indikator-ukazatelya-povorota-pravyj-s-indikatorom-zaryadki-v-sbore</url>
+      <name>Индикатор указателя поворота правый с индикатором зарядки в сборе W370200020A</name>
+      <price>457</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/indikator_ukazatelya_povorota_pravyj_s_indikatorom_zaryadki_v_sbore_w370200020a_5362924_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/indikator_ukazatelya_povorota_pravyj_s_indikatorom_zaryadki_v_sbore_w370200020a_5362924_1.jpg</picture>
+      <description>Индикатор указателя поворота правый с индикатором зарядки в сборе, арт. W370200020A/5362924. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта и ТО. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>W370200020A/5362924</vendorCode>
+      <param name="Артикул">W370200020A/5362924</param>
+    </offer>
+    <offer id="2865248109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vyklyuchatel-avarijnogo-osveshcheniya</url>
+      <name>Выключатель аварийного освещения W370000490B</name>
+      <price>431</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/vyklyuchatel_avarijnogo_osveshcheniya_w370000490b_5384868_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vyklyuchatel_avarijnogo_osveshcheniya_w370000490b_5384868_3.jpg</picture>
+      <description>Выключатель аварийного освещения, арт. W370000490B/5384868. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта и ТО. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>W370000490B/5384868</vendorCode>
+      <param name="Артикул">W370000490B/5384868</param>
+    </offer>
+    <offer id="2865248309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vyklyuchatel-osveshcheniya-priborov</url>
+      <name>Выключатель освещения приборов W46000136</name>
+      <price>431</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/vyklyuchatel_osveshcheniya_priborov_w46000136_5362866_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vyklyuchatel_osveshcheniya_priborov_w46000136_5362866_4.jpg</picture>
+      <description>Выключатель освещения приборов, арт. W46000136/5362866. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена снижает риск простоя и дорогого ремонта. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>W46000136/5362866</vendorCode>
+      <param name="Артикул">W46000136/5362866</param>
+    </offer>
+    <offer id="2865248509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vyklyuchatel-protivotumannyh-far</url>
+      <name>Выключатель противотуманных фар W46000138</name>
+      <price>431</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/vyklyuchatel_protivotumannyh_far_w46000138_5364662_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vyklyuchatel_protivotumannyh_far_w46000138_5364662_1.jpg</picture>
+      <description>Выключатель противотуманных фар, арт. W46000138/5364662. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта и ТО. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W46000138/5364662</vendorCode>
+      <param name="Артикул">W46000138/5364662</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

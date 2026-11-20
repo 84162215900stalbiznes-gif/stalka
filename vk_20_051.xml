@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346584909" parentId="346582109">SEM 655D</category>
+    </categories>
+    <offers>
+    <offer id="2865253509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kryshka-sedlo-salnika</url>
+      <name>Крышка Седло сальника W041400091</name>
+      <price>2325</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/kryshka_sedlo_salnika_w041400091_5228177_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_sedlo_salnika_w041400091_5228177_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_sedlo_salnika_w041400091_5228177_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_sedlo_salnika_w041400091_5228177_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_sedlo_salnika_w041400091_5228177_6.jpg</picture>
+      <description>Крышка Седло сальника, арт. W041400091 5228177. Прочная крышка надёжно удерживает смазку и обеспечивает герметичность. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Новая крышка вернёт узлу защиту и аккуратный вид. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>W041400091 5228177</vendorCode>
+      <param name="Артикул">W041400091 5228177</param>
+    </offer>
+    <offer id="2865253709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-ramy-balansira-60-70-70</url>
+      <name>Втулка рамы балансира 60*70*70 Z520150130</name>
+      <price>800</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_ramy_balansira_60x70x70_z520150130_5177865_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_ramy_balansira_60x70x70_z520150130_5177865_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_ramy_balansira_60x70x70_z520150130_5177865_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_ramy_balansira_60x70x70_z520150130_5177865_1.jpg</picture>
+      <description>Втулка рамы балансира 60*70*70, арт. Z520150130/5177865. Снижает люфты и биения в сопряжении. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта и планового обслуживания. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>Z520150130/5177865</vendorCode>
+      <param name="Артикул">Z520150130/5177865</param>
+    </offer>
+    <offer id="2865253909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-balansira-60-208</url>
+      <name>Палец балансира 60*208 Z520030791</name>
+      <price>3100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_balansir_5230037_z520030791_60x195_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_balansir_5230037_z520030791_60x195_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_balansir_5230037_z520030791_60x195_5.jpg</picture>
+      <description>Палец балансира 60*208, арт. Z520030791 5230037. Термообработанная поверхность рассчитана на тяжёлую работу в грязи и пыли. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Свежий палец возвращает узлу чёткий ход и надёжность. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>Z520030791 5230037</vendorCode>
+      <param name="Артикул">Z520030791 5230037</param>
+    </offer>
+    <offer id="2865254309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-gidravlicheskij-upravleniya-sem-652b-655d</url>
+      <name>Насос гидравлический управления SEM 652B/655D 5338057</name>
+      <price>18000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_upravleniya_sem_652b_655d_5338057_w067500000b_15.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_upravleniya_sem_652b_655d_5338057_w067500000b_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_upravleniya_sem_652b_655d_5338057_w067500000b_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_upravleniya_sem_652b_655d_5338057_w067500000b_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_upravleniya_sem_652b_655d_5338057_w067500000b_6.jpg</picture>
+      <description>Насос гидравлический управления SEM 652B/655D, арт. 5338057/W067500000B. Насос обеспечивает стабильную подачу рабочей среды в системе. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена защищает двигатель и гидравлику от сбоев. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>5338057/W067500000B</vendorCode>
+      <param name="Артикул">5338057/W067500000B</param>
+    </offer>
+    <offer id="2865254509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-gidrosistemy-rabochego-oborudovaniya-14-shlic</url>
+      <name>Насос гидросистемы рабочего оборудования 14 шлиц W067400000B</name>
+      <price>23500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_gidrosistemy_rabochego_oborudovaniya_14_shlic_w067400000b_5337993_1151011001_jhp3112_12.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidrosistemy_rabochego_oborudovaniya_14_shlic_w067400000b_5337993_1151011001_jhp3112_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidrosistemy_rabochego_oborudovaniya_14_shlic_w067400000b_5337993_1151011001_jhp3112_14.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidrosistemy_rabochego_oborudovaniya_14_shlic_w067400000b_5337993_1151011001_jhp3112_11.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidrosistemy_rabochego_oborudovaniya_14_shlic_w067400000b_5337993_1151011001_jhp3112_4.jpg</picture>
+      <description>Насос гидросистемы рабочего оборудования 14 шлиц, арт. W067400000B 5337993 1151011001 JHP3112. Насос обеспечивает стабильную подачу рабочей среды в системе. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший способ вернуть технике производительность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W067400000B 5337993 1151011001 JHP3112</vendorCode>
+      <param name="Артикул">W067400000B 5337993 1151011001 JHP3112</param>
+    </offer>
+    <offer id="2865255109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-kovsha-nizhnij-kovsh-strela</url>
+      <name>Палец ковша нижний (ковш-стрела) 5228212</name>
+      <price>3000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_kovsha_nizhnij_kovsh-strela_70x245_5228212_z510010821_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_kovsha_nizhnij_kovsh-strela_70x245_5228212_z510010821_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_kovsha_nizhnij_kovsh-strela_70x245_5228212_z510010821_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_kovsha_nizhnij_kovsh-strela_70x245_5228212_z510010821_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_kovsha_nizhnij_kovsh-strela_70x245_5228212_z510010821_2.jpg</picture>
+      <description>Палец ковша нижний (ковш-стрела), арт. 5228212 Z510010821. Термообработанная поверхность рассчитана на тяжёлую работу в грязи и пыли. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Заменяйте при люфтах, чтобы не изнашивались проушины и втулки. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>5228212 Z510010821</vendorCode>
+      <param name="Артикул">5228212 Z510010821</param>
+    </offer>
+    <offer id="2865255509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-sochleneniya-verhnij-80-215</url>
+      <name>Палец сочленения верхний 80*215 Z520031220</name>
+      <price>3554</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_sochleneniya_verhnij_80x215_z520031220_4314608_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_sochleneniya_verhnij_80x215_z520031220_4314608_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_sochleneniya_verhnij_80x215_z520031220_4314608_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_sochleneniya_verhnij_80x215_z520031220_4314608_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_sochleneniya_verhnij_80x215_z520031220_4314608_1.jpg</picture>
+      <description>Палец сочленения верхний 80*215, арт. Z520031220 4314608. Термообработанная поверхность рассчитана на тяжёлую работу в грязи и пыли. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Заменяйте при люфтах, чтобы не изнашивались проушины и втулки. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>Z520031220 4314608</vendorCode>
+      <param name="Артикул">Z520031220 4314608</param>
+    </offer>
+    <offer id="2865255709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-sochleneniya-nizhnij-70-211</url>
+      <name>Палец сочленения нижний 70*211 Z520030591</name>
+      <price>3400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_sochleneniya_nizhnij_70x200_z520030591_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_sochleneniya_nizhnij_70x200_z520030591_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_sochleneniya_nizhnij_70x200_z520030591_1.jpg</picture>
+      <description>Палец сочленения нижний 70*211, арт. Z520030591. Термообработанная поверхность рассчитана на тяжёлую работу в грязи и пыли. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Заменяйте при люфтах, чтобы не изнашивались проушины и втулки. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>Z520030591</vendorCode>
+      <param name="Артикул">Z520030591</param>
+    </offer>
+    <offer id="2865255909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/pedal-gaza</url>
+      <name>Педаль газа W110001840</name>
+      <price>1803</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/w110001840_pedal_gaza_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/w110001840_pedal_gaza_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/w110001840_pedal_gaza_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/w110001840_pedal_gaza_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/w110001840_pedal_gaza_5.jpg</picture>
+      <description>Педаль газа, арт. W110001840. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта и ТО. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>W110001840</vendorCode>
+      <param name="Артикул">W110001840</param>
+    </offer>
+    <offer id="2865256109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-m12-30</url>
+      <name>Болт M12*30 B040911230</name>
+      <price>108</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/bolt_m12x30_b040911230_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_m12x30_b040911230_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_m12x30_b040911230_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_m12x30_b040911230_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_m12x30_b040911230_2.jpg</picture>
+      <description>Болт M12*30, арт. B040911230. Крепёжный элемент, от которого зависит надёжность соединения. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Правильный крепёж помогает избежать самораскручивания и поломок. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>B040911230</vendorCode>
+      <param name="Артикул">B040911230</param>
+    </offer>
+    <offer id="2865256309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-m12-40</url>
+      <name>Болт M12*40 B040911240</name>
+      <price>108</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/bolt_m1240_b040911240_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_m1240_b040911240_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_m1240_b040911240_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_m1240_b040911240_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_m1240_b040911240_2.jpg</picture>
+      <description>Болт M12*40, арт. B040911240. Крепёжный элемент, от которого зависит надёжность соединения. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Правильный крепёж помогает избежать самораскручивания и поломок. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>B040911240</vendorCode>
+      <param name="Артикул">B040911240</param>
+    </offer>
+    <offer id="2865256909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-krepleniya-glavnogo-kardannogo-vala-sem655d-m14-1-5-150</url>
+      <name>Болт крепления главного карданного вала SEM655D M14*1.5*150 Z420100040</name>
+      <price>65</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/bolt_krepleniya_glavnogo_kardannogo_vala_sem655d_m14x15x150_z420100040_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_krepleniya_glavnogo_kardannogo_vala_sem655d_m14x15x150_z420100040_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_krepleniya_glavnogo_kardannogo_vala_sem655d_m14x15x150_z420100040_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_krepleniya_glavnogo_kardannogo_vala_sem655d_m14x15x150_z420100040_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_krepleniya_glavnogo_kardannogo_vala_sem655d_m14x15x150_z420100040_4.jpg</picture>
+      <description>Болт крепления главного карданного вала SEM655D M14*1.5*150, арт. Z420100040. Прочный крепёж рассчитан на высокие нагрузки спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замените изношенный или деформированный крепёж при ремонте, чтобы не рисковать узлом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>Z420100040</vendorCode>
+      <param name="Артикул">Z420100040</param>
+    </offer>
+    <offer id="2865257309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-m14-1-5-50-mm</url>
+      <name>Болт М14*1,5*50 мм W041401361</name>
+      <price>44</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/bolt_m14x15x50_mm_w041401361_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_m14x15x50_mm_w041401361_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_m14x15x50_mm_w041401361_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_m14x15x50_mm_w041401361_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_m14x15x50_mm_w041401361_2.jpg</picture>
+      <description>Болт М14*1,5*50 мм, арт. W041401361. Крепёж надёжно фиксирует узлы и не ослабевает под вибрацией. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Мелочь, которую удобно заказать вместе с основной деталью. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W041401361</vendorCode>
+      <param name="Артикул">W041401361</param>
+    </offer>
+    <offer id="2865257509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bortovoj-reduktor-perednego-mosta-sem655d-s028</url>
+      <name>Бортовой редуктор переднего моста SEM655D S028 5224340</name>
+      <price>139100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/5224340_bortovoj_reduktor_perednego_mosta_sem655d_s028_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/5224340_bortovoj_reduktor_perednego_mosta_sem655d_s028_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/5224340_bortovoj_reduktor_perednego_mosta_sem655d_s028_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/5224340_bortovoj_reduktor_perednego_mosta_sem655d_s028_8.jpg</picture>
+      <description>Бортовой редуктор переднего моста SEM655D S028, арт. 5224340. Деталь трансмиссии передаёт крутящий момент и выдерживает высокие нагрузки. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта трансмиссии с расчётом на долгий ресурс. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>5224340</vendorCode>
+      <param name="Артикул">5224340</param>
+    </offer>
+    <offer id="2865257709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vedushchaya-para-gipoidnaya-para-sem028-reduktora-perednego-mosta-8-37-zub-30-shlic</url>
+      <name>Ведущая пара (гипоидная пара SEM028 редуктора переднего моста) 8/37 зуб, 30 шлиц NZ5B36670020</name>
+      <price>22000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/vedushchaya_para_gipoidnaya_para_sem028_reduktora_perednego_mosta_8-37_zub_30_shlic_nz5b36670020_5431595_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vedushchaya_para_gipoidnaya_para_sem028_reduktora_perednego_mosta_8-37_zub_30_shlic_nz5b36670020_5431595_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vedushchaya_para_gipoidnaya_para_sem028_reduktora_perednego_mosta_8-37_zub_30_shlic_nz5b36670020_5431595_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vedushchaya_para_gipoidnaya_para_sem028_reduktora_perednego_mosta_8-37_zub_30_shlic_nz5b36670020_5431595_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vedushchaya_para_gipoidnaya_para_sem028_reduktora_perednego_mosta_8-37_zub_30_shlic_nz5b36670020_5431595_6.jpg</picture>
+      <description>Ведущая пара (гипоидная пара SEM028 редуктора переднего моста) 8/37 зуб, 30 шлиц, арт. NZ5B36670020/5431595. Прочная конструкция рассчитана на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта трансмиссии с расчётом на долгий ресурс. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>NZ5B36670020/5431595</vendorCode>
+      <param name="Артикул">NZ5B36670020/5431595</param>
+    </offer>
+    <offer id="2865257909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-posadochnoe-mesto-salnika-oboda-kolesa</url>
+      <name>Втулка Посадочное место сальника обода колеса 5224363</name>
+      <price>3091</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_posadochnoe_mesto_salnika_oboda_kolesa_5224363_160x135x29_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_posadochnoe_mesto_salnika_oboda_kolesa_5224363_160x135x29_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_posadochnoe_mesto_salnika_oboda_kolesa_5224363_160x135x29_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_posadochnoe_mesto_salnika_oboda_kolesa_5224363_160x135x29_1.jpg</picture>
+      <description>Втулка Посадочное место сальника обода колеса, арт. 5224363. Снижает люфты и биения в сопряжении. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замена изношенной втулки вовремя возвращает узлу точность и спасает соседние детали. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>5224363</vendorCode>
+      <param name="Артикул">5224363</param>
+    </offer>
+    <offer id="2865258509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-stopornoe-zamykayushchee</url>
+      <name>Кольцо стопорное (замыкающее) 5224361</name>
+      <price>899</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_stopornoe_zamykayushchee_5224361_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_stopornoe_zamykayushchee_5224361_1.jpg</picture>
+      <description>Кольцо стопорное (замыкающее), арт. 5224361. Эластичное уплотнение защищает от течи масла и попадания грязи. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Недорогая позиция, которую лучше всегда иметь на складе. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>5224361</vendorCode>
+      <param name="Артикул">5224361</param>
+    </offer>
+    <offer id="2865259109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/posadochnoe-mesto-podshipnika-korpus-podshipnika</url>
+      <name>Посадочное место подшипника (корпус подшипника) 5228176</name>
+      <price>3631</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/posadochnoe_mesto_podshipnika_korpus_podshipnika_5228176_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/posadochnoe_mesto_podshipnika_korpus_podshipnika_5228176_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/posadochnoe_mesto_podshipnika_korpus_podshipnika_5228176_11.jpg</picture>
+      <picture>https://stalbiznes.ru/d/posadochnoe_mesto_podshipnika_korpus_podshipnika_5228176_12.jpg</picture>
+      <picture>https://stalbiznes.ru/d/posadochnoe_mesto_podshipnika_korpus_podshipnika_5228176_13.jpg</picture>
+      <description>Посадочное место подшипника (корпус подшипника), арт. 5228176. Подшипник обеспечивает плавное вращение и снижает трение в узле. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена обходится дешевле ремонта узла целиком. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>5228176</vendorCode>
+      <param name="Артикул">5228176</param>
+    </offer>
+    <offer id="2865259309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/reduktor-perednij-most-sem-28-8-37-zubev-41-shlic-poluos-flanec-d-165mm-8-otverstij</url>
+      <name>Редуктор передний мост SEM 28 8/37 зубьев, 41 шлиц полуось, фланец d 165mm-8 отверстий Z5B366730</name>
+      <price>95650</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/reduktor_perednij_most_sem_28_8-37_zubev_41_shlic_poluos_flanec_d_165mm_8_otverstij_z5b366730_5224345_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/reduktor_perednij_most_sem_28_8-37_zubev_41_shlic_poluos_flanec_d_165mm_8_otverstij_z5b366730_5224345_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/reduktor_perednij_most_sem_28_8-37_zubev_41_shlic_poluos_flanec_d_165mm_8_otverstij_z5b366730_5224345_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/reduktor_perednij_most_sem_28_8-37_zubev_41_shlic_poluos_flanec_d_165mm_8_otverstij_z5b366730_5224345_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/reduktor_perednij_most_sem_28_8-37_zubev_41_shlic_poluos_flanec_d_165mm_8_otverstij_z5b366730_5224345_2.jpg</picture>
+      <description>Редуктор передний мост SEM 28 8/37 зубьев, 41 шлиц полуось , фланец d 165mm-8 отверстий, арт. Z5B366730 5224345. Деталь трансмиссии передаёт крутящий момент и выдерживает высокие нагрузки. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замена изношенных деталей предотвращает дорогой ремонт агрегата. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>Z5B366730 5224345</vendorCode>
+      <param name="Артикул">Z5B366730 5224345</param>
+    </offer>
+    <offer id="2865259909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/tormoznoj-disk</url>
+      <name>Тормозной диск Z5B366786</name>
+      <price>15600</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/tormoznoj_disk_z5b366786_5224368_5364778_16otv_d-480_d-380_h-220_2.jpg</picture>
+      <description>Тормозной диск, арт. Z5B366786 5224368/5364778. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена снижает риск простоя и дорогого ремонта. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>Z5B366786 5224368/5364778</vendorCode>
+      <param name="Артикул">Z5B366786 5224368/5364778</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

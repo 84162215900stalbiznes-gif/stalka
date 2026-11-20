@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346584909" parentId="346582109">SEM 655D</category>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865116109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ruchka-rychaga-podachi-topliva</url>
+      <name>Ручка рычага подачи топлива 09304-01250</name>
+      <price>677</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/ruchka_rychaga_podachi_topliva_09304-01250_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ruchka_rychaga_podachi_topliva_09304-01250_1.jpg</picture>
+      <description>Ручка рычага подачи топлива, арт. 09304-01250. Ручка надёжно сидит на рычаге и удобна для оператора. Применяется в кабине бульдозера Shantui SD16. Замена потрескавшейся ручки возвращает комфорт управления. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>09304-01250</vendorCode>
+      <param name="Артикул">09304-01250</param>
+    </offer>
+    <offer id="2865116309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rychag-upravleniya-v-sbore</url>
+      <name>Рычаг управления (в сборе) 16Y-25C-00000</name>
+      <price>13500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/rychag_upravleniya_v_sbore_16y-25c-00000_3.jpg</picture>
+      <description>Рычаг управления (в сборе), арт. 16Y-25C-00000. Рычаг управления передаёт движения оператора на исполнительные механизмы. Применяется в кабине бульдозера Shantui SD16. Замена изношенного рычага возвращает управлению чёткость. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-25C-00000</vendorCode>
+      <param name="Артикул">16Y-25C-00000</param>
+    </offer>
+    <offer id="2865116509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/sidene-operatora</url>
+      <name>Сиденье оператора 16Y-53C-10000 16Y-53B-01000 (посадочное 28х26,5см)</name>
+      <price>23871</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/sidene_operatora_16y-53c-10000_16y-53b-01000_posadochnoe_28h265sm_4.jpg</picture>
+      <description>Сиденье оператора 16Y-53C-10000 16Y-53B-01000 (посадочное 28х26,5см), арт. 16Y-53C-10000/16Y-53B-01000. Сиденье оператора обеспечивает комфортную посадку и снижает усталость. Посадочные размеры: 28х26,5см. Применяется в кабине бульдозера Shantui SD16. Новое сиденье — меньше усталости за смену. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-53C-10000/16Y-53B-01000</vendorCode>
+      <param name="Артикул">16Y-53C-10000/16Y-53B-01000</param>
+    </offer>
+    <offer id="2865117309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/steklo-dveri-sd16-novogo-obrazca-levoe</url>
+      <name>Стекло двери SD16 нового образца левое 16Y-56E-00003</name>
+      <price>7700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/steklo_dveri_sd16_novogo_obrazca_levoe_16y-56e-00003_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_dveri_sd16_novogo_obrazca_levoe_16y-56e-00003_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_dveri_sd16_novogo_obrazca_levoe_16y-56e-00003_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_dveri_sd16_novogo_obrazca_levoe_16y-56e-00003_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_dveri_sd16_novogo_obrazca_levoe_16y-56e-00003_10.jpg</picture>
+      <description>Стекло двери SD16 нового образца левое, арт. 16Y-56E-00003. Стекло двери защищает оператора и даёт обзор. Применяется в кабине бульдозера Shantui SD16. Целое стекло — это безопасность и обзор для оператора. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-56E-00003</vendorCode>
+      <param name="Артикул">16Y-56E-00003</param>
+    </offer>
+    <offer id="2865117709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/steklo-zadnee-novogo-obr-diagonal-127-5-sm-vysota-84-sm</url>
+      <name>Стекло заднее нового обр. (диагональ 127,5 см, высота 84 см.) 16Y-56C-00012-1</name>
+      <price>7693</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/steklo_zadnee_novogo_obr_diagonal_1275_sm_vysota_84_sm_16y-56c-00012-1_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_zadnee_novogo_obr_diagonal_1275_sm_vysota_84_sm_16y-56c-00012-1_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_zadnee_novogo_obr_diagonal_1275_sm_vysota_84_sm_16y-56c-00012-1_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_zadnee_novogo_obr_diagonal_1275_sm_vysota_84_sm_16y-56c-00012-1_4.jpg</picture>
+      <description>Стекло заднее нового обр. (диагональ 127,5 см, высота 84 см.), арт. 16Y-56C-00012-1. Заднее стекло защищает оператора и обеспечивает обзор назад. Размеры: диагональ 127,5 см, высота 84 см.. Применяется в кабине бульдозера Shantui SD16. Целое стекло — это безопасность и обзор для оператора. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-56C-00012-1</vendorCode>
+      <param name="Артикул">16Y-56C-00012-1</param>
+    </offer>
+    <offer id="2865117909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/steklo-lobovoe-sd16-2011god-745h430mm</url>
+      <name>Стекло лобовое SD16 2011год (745х430мм) 16Y-56C-00003-1</name>
+      <price>8736</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/steklo_lobovoe_sd16_2011god_745h430mm_16y-56c-00003-1_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_lobovoe_sd16_2011god_745h430mm_16y-56c-00003-1_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_lobovoe_sd16_2011god_745h430mm_16y-56c-00003-1_11.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_lobovoe_sd16_2011god_745h430mm_16y-56c-00003-1_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_lobovoe_sd16_2011god_745h430mm_16y-56c-00003-1_7.jpg</picture>
+      <description>Стекло лобовое SD16 2011год (745х430мм), арт. 16Y-56C-00003-1. Лобовое стекло защищает оператора и даёт нужный обзор. Размеры: 745х430мм. Применяется в кабине бульдозера Shantui SD16. Целое стекло — это безопасность и обзор для оператора. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-56C-00003-1</vendorCode>
+      <param name="Артикул">16Y-56C-00003-1</param>
+    </offer>
+    <offer id="2865118109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/schetchik-motochasov</url>
+      <name>Счётчик моточасов W110023670</name>
+      <price>2324</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/schetchik_motochasov_w110023670_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/schetchik_motochasov_w110023670_3.jpg</picture>
+      <description>Счётчик моточасов, арт. W110023670. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена снижает риск простоя и дорогого ремонта. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>W110023670</vendorCode>
+      <param name="Артикул">W110023670</param>
+    </offer>
+    <offer id="2865118309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/tumbler</url>
+      <name>Тумблер D2530-01500</name>
+      <price>203</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/tumbler_d2530-01500_2.jpg</picture>
+      <description>Тумблер, арт. D2530-01500. Тумблер включает и отключает электрическую цепь в кабине. Применяется в кабине бульдозера Shantui SD16. Замена изношенного тумблера возвращает надёжное включение. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>D2530-01500</vendorCode>
+      <param name="Артикул">D2530-01500</param>
+    </offer>
+    <offer id="2865118509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ukazatel-davleniya-masla</url>
+      <name>Указатель давления масла D2102-01000</name>
+      <price>1487</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/ukazatel_davleniya_masla_d2102-01000_1.jpg</picture>
+      <description>Указатель давления масла, арт. D2102-01000. Указатель показывает оператору давление масла и позволяет вовремя заметить неисправность. Применяется в кабине бульдозера Shantui SD16. Исправный указатель сберегает двигатель. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>D2102-01000</vendorCode>
+      <param name="Артикул">D2102-01000</param>
+    </offer>
+    <offer id="2865118709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ukazatel-davleniya-masla-sd16</url>
+      <name>Указатель давления масла SD16 D2102-00100</name>
+      <price>2122</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/ukazatel_davleniya_masla_sd16_d2102-00100_murphy_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ukazatel_davleniya_masla_sd16_d2102-00100_murphy_3.jpg</picture>
+      <description>Указатель давления масла SD16, арт. D2102-00100. Указатель показывает оператору давление масла и позволяет вовремя заметить неисправность. Исполнение: Murphy. Применяется в кабине бульдозера Shantui SD16. Исправный указатель сберегает двигатель. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>D2102-00100 Murphy</vendorCode>
+      <param name="Артикул">D2102-00100 Murphy</param>
+    </offer>
+    <offer id="2865118909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/blok-predohranitelej</url>
+      <name>Блок предохранителей D2762-00100</name>
+      <price>759</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/blok_predohranitelej_d2762-00100_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/blok_predohranitelej_d2762-00100_12.jpg</picture>
+      <picture>https://stalbiznes.ru/d/blok_predohranitelej_d2762-00100_11.jpg</picture>
+      <description>Блок предохранителей, арт. D2762-00100. Блок предохранителей защищает электрические цепи машины от перегрузки и короткого замыкания. Применяется в электрической системе бульдозера Shantui SD16. Исправный блок защищает проводку и приборы. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>D2762-00100</vendorCode>
+      <param name="Артикул">D2762-00100</param>
+    </offer>
+    <offer id="2865119109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/datchik-davleniya-masla</url>
+      <name>Датчик давления масла D2300-00000</name>
+      <price>1400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/datchik_davleniya_masla_d2300-00000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_davleniya_masla_d2300-00000_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_davleniya_masla_d2300-00000_4.jpg</picture>
+      <description>Датчик давления масла, арт. D2300-00000. Датчик давления масла передаёт показания на указатель в кабине и предупреждает о падении давления. Применяется в электрической системе бульдозера Shantui SD16. Исправный датчик вовремя предупредит оператора о неисправности и сбережёт двигатель. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>D2300-00000</vendorCode>
+      <param name="Артикул">D2300-00000</param>
+    </offer>
+    <offer id="2865119509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/korobka-predohranitelej</url>
+      <name>Коробка предохранителей D2763-00900</name>
+      <price>416</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/korobka_predohranitelej_d2763-00900_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/korobka_predohranitelej_d2763-00900_4.jpg</picture>
+      <description>Коробка предохранителей, арт. D2763-00900. Блок предохранителей защищает электрические цепи машины от перегрузки и короткого замыкания. Применяется в электрической системе бульдозера Shantui SD16. Исправный блок защищает проводку и приборы. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>D2763-00900</vendorCode>
+      <param name="Артикул">D2763-00900</param>
+    </offer>
+    <offer id="2865119709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rele</url>
+      <name>Реле D2600-60000</name>
+      <price>6829</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vyklyuchatel_massy_akkumulyatora_d2601-60000_d2600-60000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vyklyuchatel_massy_akkumulyatora_d2601-60000_d2600-60000_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vyklyuchatel_massy_akkumulyatora_d2601-60000_d2600-60000_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vyklyuchatel_massy_akkumulyatora_d2601-60000_d2600-60000_4.jpg</picture>
+      <description>Реле, арт. D2600-60000 D2601-60000. Реле включает и отключает электрическую цепь по сигналу. Применяется в электрической системе бульдозера Shantui SD16. Замена неисправного реле возвращает работу узла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>D2600-60000 D2601-60000</vendorCode>
+      <param name="Артикул">D2600-60000 D2601-60000</param>
+    </offer>
+    <offer id="2865119909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rele-zvukovogo-signala</url>
+      <name>Реле звукового сигнала D2650-01100</name>
+      <price>573</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/rele_zvukovogo_signala_d2650-01100_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rele_zvukovogo_signala_d2650-01100_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rele_zvukovogo_signala_d2650-01100_7.jpg</picture>
+      <description>Реле звукового сигнала, арт. D2650-01100. Реле включает звуковой сигнал машины. Применяется в электрической системе бульдозера Shantui SD16. Исправное реле — это работающий сигнал и безопасность на площадке. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>D2650-01100</vendorCode>
+      <param name="Артикул">D2650-01100</param>
+    </offer>
+    <offer id="2865120309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rele-predohranitelnoe</url>
+      <name>Реле предохранительное D1620-00000</name>
+      <price>329</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/rele_predohranitelnoe_d1620-00000_3006300_3_184038.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rele_predohranitelnoe_d1620-00000_3006300_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rele_predohranitelnoe_d1620-00000_3006300_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rele_predohranitelnoe_d1620-00000_3006300_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rele_predohranitelnoe_d1620-00000_3006300_7.jpg</picture>
+      <description>Реле предохранительное, арт. D1620-00000/3006300. Предохранительное реле защищает электрическую цепь от перегрузки. Применяется в электрической системе бульдозера Shantui SD16. Замена неисправного реле возвращает цепи надёжную защиту. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>D1620-00000/3006300</vendorCode>
+      <param name="Артикул">D1620-00000/3006300</param>
+    </offer>
+    <offer id="2865120509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rele-startera</url>
+      <name>Реле стартера 216537</name>
+      <price>1217</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/rele_startera_216537_3050692-20_d2610-20000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rele_startera_216537_3050692-20_d2610-20000_1.jpg</picture>
+      <description>Реле стартера, арт. 216537/3050692-20/D2610-20000. Реле стартера подаёт ток на стартер при запуске двигателя. Применяется в электрической системе бульдозера Shantui SD16. Замена неисправного реле возвращает уверенный запуск. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>216537/3050692-20/D2610-20000</vendorCode>
+      <param name="Артикул">216537/3050692-20/D2610-20000</param>
+    </offer>
+    <offer id="2865120709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/elektroprovodka-sd16-murphy</url>
+      <name>Электропроводка SD16 Murphy 16Y-07B-01000</name>
+      <price>30217</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/elektroprovodka_sd16_murphy_16y-07b-01000_2.jpg</picture>
+      <description>Электропроводка SD16 Murphy, арт. 16Y-07B-01000. Электропроводка (жгут проводов) соединяет электрические узлы и приборы машины. Применяется в электрической системе бульдозера Shantui SD16. Новая проводка убирает пропадание контактов и перебои в цепях. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-07B-01000</vendorCode>
+      <param name="Артикул">16Y-07B-01000</param>
+    </offer>
+    <offer id="2865120909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/elektroprovodka-sd16-vdo</url>
+      <name>Электропроводка SD16 VDO 16Y-07B-01000</name>
+      <price>29068</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/elektroprovodka_sd16_vdo_16y-07b-01000_16y-07c-0000a.jpg</picture>
+      <description>Электропроводка SD16 VDO, арт. 16Y-07B-01000/16Y-07C-0000A. Электропроводка (жгут проводов) соединяет электрические узлы и приборы машины. Применяется в электрической системе бульдозера Shantui SD16. Новая проводка убирает пропадание контактов и перебои в цепях. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-07B-01000/16Y-07C-0000A</vendorCode>
+      <param name="Артикул">16Y-07B-01000/16Y-07C-0000A</param>
+    </offer>
+    <offer id="2865121309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vint-stojki-otvala</url>
+      <name>Винт стойки отвала 16L-80-00015</name>
+      <price>5773</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vint_stojki_otvala_16l-80-00015_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vint_stojki_otvala_16l-80-00015_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vint_stojki_otvala_16l-80-00015_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vint_stojki_otvala_16l-80-00015_5.jpg</picture>
+      <description>Винт стойки отвала, арт. 16L-80-00015. Крепёж в узлах отвала надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в узлах отвала бульдозера Shantui SD16. При ремонте заменяйте изношенный или деформированный крепёж. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16L-80-00015</vendorCode>
+      <param name="Артикул">16L-80-00015</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

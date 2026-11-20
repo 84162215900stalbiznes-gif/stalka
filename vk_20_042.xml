@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582709">Фильтры для спецтехники</category>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346585709" parentId="346582709">Фильтры гидравлические</category>
+      <category id="346585909" parentId="346582709">Фильтры салонные</category>
+      <category id="346586109" parentId="346582709">Фильтры охлаждающей жидкости</category>
+      <category id="346586309" parentId="346582909">Cummins NTA855C280, NTA855C360</category>
+    </categories>
+    <offers>
+    <offer id="2865211109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shtanga-tolkatel-klapana</url>
+      <name>Штанга (толкатель) клапана 3046420</name>
+      <price>928</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/shtanga_tolkatel_klapana_3046420_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shtanga_tolkatel_klapana_3046420_1.jpg</picture>
+      <description>Штанга (толкатель) клапана, арт. 3046420. Прочная деталь рассчитана на вибрации и ударные нагрузки спецтехники. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Небольшая деталь, которая защищает весь агрегат. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>3046420</vendorCode>
+      <param name="Артикул">3046420</param>
+    </offer>
+    <offer id="2865211309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shtanga-tolkatel-forsunok</url>
+      <name>Штанга (толкатель) форсунок 3046430</name>
+      <price>853</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/shtanga_tolkatel_forsunok_3046430_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shtanga_tolkatel_forsunok_3046430_4.jpg</picture>
+      <description>Штанга (толкатель) форсунок, арт. 3046430. Конструктивная деталь надёжно удерживает узлы и воспринимает нагрузки при работе. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Небольшая деталь, которая защищает весь агрегат. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3046430</vendorCode>
+      <param name="Артикул">3046430</param>
+    </offer>
+    <offer id="2865211509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shtucer-toplivnogo-filtra</url>
+      <name>Штуцер топливного фильтра 129859-20</name>
+      <price>792</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/129859-20_shtucer_toplivnogo_filtra_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/129859-20_shtucer_toplivnogo_filtra_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/129859-20_shtucer_toplivnogo_filtra_1.jpg</picture>
+      <description>Штуцер топливного фильтра, арт. 129859-20. Прочная конструкция выдерживает давление и вибрации. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Подходит для ремонта и плановой замены. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>129859-20</vendorCode>
+      <param name="Артикул">129859-20</param>
+    </offer>
+    <offer id="2865211909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shtucer-uglovoj</url>
+      <name>Штуцер угловой 116936-20</name>
+      <price>490</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/116936-20_shtucer_uglovoj_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/116936-20_shtucer_uglovoj_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/116936-20_shtucer_uglovoj_1.jpg</picture>
+      <description>Штуцер угловой, арт. 116936-20. Деталь обеспечивает надёжную подачу рабочих сред в системе. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Подходит для ремонта и плановой замены. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>116936-20</vendorCode>
+      <param name="Артикул">116936-20</param>
+    </offer>
+    <offer id="2865212109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/element-ohlazhdayushchij-serdcevina</url>
+      <name>Элемент охлаждающий (сердцевина) 208149</name>
+      <price>18928</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/element_ohlazhdayushchij_serdcevina_208149_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/element_ohlazhdayushchij_serdcevina_208149_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/element_ohlazhdayushchij_serdcevina_208149_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/element_ohlazhdayushchij_serdcevina_208149_1.jpg</picture>
+      <description>Элемент охлаждающий (сердцевина), арт. 208149. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Своевременная замена снижает риск простоя и дорогого ремонта. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>208149</vendorCode>
+      <param name="Артикул">208149</param>
+    </offer>
+    <offer id="2865212309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/porshen-s10</url>
+      <name>Поршень S10 3076811</name>
+      <price>5814</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/porshen_s10_3076811_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_s10_3076811_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_s10_3076811_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_s10_3076811_5.jpg</picture>
+      <description>Поршень S10, арт. 3076811. Агрегат или деталь двигателя и силовой установки обеспечивает стабильную работу машины. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хороший выбор для ремонта с расчётом на долгий ресурс. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3076811</vendorCode>
+      <param name="Артикул">3076811</param>
+    </offer>
+    <offer id="2865212509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/porshen-sd32</url>
+      <name>Поршень SD32 3017349</name>
+      <price>5051</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/porshen_sd32_3017349_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_sd32_3017349_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_sd32_3017349_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_sd32_3017349_1.jpg</picture>
+      <description>Поршень SD32, арт. 3017349. Надёжный узел для замены или ремонта. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хороший выбор для ремонта с расчётом на долгий ресурс. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3017349</vendorCode>
+      <param name="Артикул">3017349</param>
+    </offer>
+    <offer id="2865212909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-antikorrozijnyj</url>
+      <name>Фильтр антикоррозийный ST60827</name>
+      <price>920</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586109</categoryId>
+      <picture>https://stalbiznes.ru/d/st60827_wf2073_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st60827_wf2073_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st60827_wf2073_4.jpg</picture>
+      <description>Фильтр антикоррозийный, арт. ST60827/WF2073. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в охлаждающие установки радиаторного типа, так же используются в качестве антикоррозийного элемента. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST60827/WF2073</vendorCode>
+      <param name="Артикул">ST60827/WF2073</param>
+    </offer>
+    <offer id="2865213109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-antikorrozijnyj-tosola</url>
+      <name>Фильтр антикоррозийный (тосола) WF2054</name>
+      <price>655</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_antikorrozijnyj_tosola_wf2054_3305370_st60821_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_antikorrozijnyj_tosola_wf2054_3305370_st60821_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_antikorrozijnyj_tosola_wf2054_3305370_st60821_4.jpg</picture>
+      <description>Фильтр антикоррозийный (тосола), арт. WF2054/3305370. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в охлаждающие установки радиаторного типа, так же используются в качестве антикоррозийного элемента. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>WF2054/3305370</vendorCode>
+      <param name="Артикул">WF2054/3305370</param>
+    </offer>
+    <offer id="2865213309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-antikorrozijnyj-600-411-1420-600-411-1150-wc-5712</url>
+      <name>Фильтр антикоррозийный ST60823</name>
+      <price>777</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_antikorrozijnyj_600-411-1420_600-411-1150_wc-5712_st60823_stsx823_wf2076_3318319_stal_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_antikorrozijnyj_600-411-1420_600-411-1150_wc-5712_st60823_stsx823_wf2076_3318319_stal_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_antikorrozijnyj_600-411-1420_600-411-1150_wc-5712_st60823_stsx823_wf2076_3318319_stal_4.jpg</picture>
+      <description>Фильтр антикоррозийный, арт. ST60823/STSX823/WF2076/3318319/600-411-1420/600-411-1150/WC-5712 stal. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в охлаждающие установки радиаторного типа, так же используются в качестве антикоррозийного элемента. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST60823/STSX823/WF2076/3318319/600-411-1420/600-411-1150/WC-5712 stal</vendorCode>
+      <param name="Артикул">ST60823/STSX823/WF2076/3318319/600-411-1420/600-411-1150/WC-5712 stal</param>
+    </offer>
+    <offer id="2865213509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vodyanoj</url>
+      <name>Фильтр водяной ST60825</name>
+      <price>745</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586109</categoryId>
+      <picture>https://stalbiznes.ru/d/st60825_sx825_sx826_sx827_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st60825_sx825_sx826_sx827_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st60825_sx825_sx826_sx827_5.jpg</picture>
+      <description>Фильтр водяной, арт. ST60825/SX825/SX826/SX827. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в охлаждающие установки радиаторного типа, так же используются в качестве антикоррозийного элемента. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>ST60825/SX825/SX826/SX827</vendorCode>
+      <param name="Артикул">ST60825/SX825/SX826/SX827</param>
+    </offer>
+    <offer id="2865213709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-salona</url>
+      <name>Фильтр салона ST86817</name>
+      <price>576</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585909</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_salona_st86817_11703979_6664161_15052786_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_salona_st86817_11703979_6664161_15052786_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_salona_st86817_11703979_6664161_15052786_6.jpg</picture>
+      <description>Фильтр салона, арт. ST86817/11703979/6664161/15052786. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в отопительные или охладительные установки кабины оператора. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST86817/11703979/6664161/15052786</vendorCode>
+      <param name="Артикул">ST86817/11703979/6664161/15052786</param>
+    </offer>
+    <offer id="2865213909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-salona-vpusknaya-reshetka-vozduhozabornika</url>
+      <name>Фильтр салона (впускная решетка воздухозаборника) 29290009151</name>
+      <price>1083</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585909</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_salona_vpusknaya_reshetka_vozduhozabornika_29290009151_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_salona_vpusknaya_reshetka_vozduhozabornika_29290009151_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_salona_vpusknaya_reshetka_vozduhozabornika_29290009151_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_salona_vpusknaya_reshetka_vozduhozabornika_29290009151_5.jpg</picture>
+      <description>Фильтр салона (впускная решетка воздухозаборника), арт. 29290009151. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в отопительные или охладительные установки кабины оператора. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>29290009151</vendorCode>
+      <param name="Артикул">29290009151</param>
+    </offer>
+    <offer id="2865214109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-salonnyj-sem-655d-660d</url>
+      <name>Фильтр салонный SEM 655D/660D W48000381+W48000382</name>
+      <price>2500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585909</categoryId>
+      <picture>https://stalbiznes.ru/d/w48000381_w48000382_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/w48000381_w48000382_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/w48000381_w48000382_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/w48000381_w48000382_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/w48000381_w48000382_7.jpg</picture>
+      <description>Фильтр салонный SEM 655D/660D, арт. W48000381+W48000382. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в отопительные или охладительные установки кабины оператора. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>W48000381+W48000382</vendorCode>
+      <param name="Артикул">W48000381+W48000382</param>
+    </offer>
+    <offer id="2865214309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-salonnyj-kondicionera-xcmg-lw500fn-kompl</url>
+      <name>Фильтр салонный/кондиционера XCMG LW500FN (компл.) 803588719</name>
+      <price>900</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585909</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_salonnyj_kondicionera_xcmg_lw500fn_kompl_803588719_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/803588719_803588207_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_salonnyj_kondicionera_xcmg_lw500fn_kompl_803588719_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/803588719_803588207_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/803588719_803588207_4.jpg</picture>
+      <description>Фильтр салонный/кондиционера XCMG LW500FN (компл.), арт. 803588719/803588207. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в отопительные или охладительные установки кабины оператора. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>803588719/803588207</vendorCode>
+      <param name="Артикул">803588719/803588207</param>
+    </offer>
+    <offer id="2865214509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-g-sistemy-rab-oborudovaniya-element</url>
+      <name>Фильтр г/системы раб. оборудования (элемент) 16Y-60-13000</name>
+      <price>680</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_g_sistemy_rab_oborudovaniya_element_16y-60-13000_fy5064_st30834_hf6213_h5601_original_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_g_sistemy_rab_oborudovaniya_element_16y-60-13000_fy5064_st30834_hf6213_h5601_original_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_g_sistemy_rab_oborudovaniya_element_16y-60-13000_fy5064_st30834_hf6213_h5601_original_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_g_sistemy_rab_oborudovaniya_element_16y-60-13000_fy5064_st30834_hf6213_h5601_original_3.jpg</picture>
+      <description>Фильтр г/системы раб. оборудования (элемент), арт. 16Y-60-13000/FY5064/ST30834/HF6213/H5601. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в гидравлические узлы и агрегаты. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-60-13000/FY5064/ST30834/HF6213/H5601</vendorCode>
+      <param name="Артикул">16Y-60-13000/FY5064/ST30834/HF6213/H5601</param>
+    </offer>
+    <offer id="2865214709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravliki-podacha-bez-klapana-skvoznoj-lw300f-xgxl2-800-100-150-103-66-30</url>
+      <name>Фильтр гидравлики подача без клапана сквозной LW300F XGXL2-800*100 (150*103*66*30) 803164960</name>
+      <price>1600</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidravliki_podacha_bez_klapana_skvoznoj_lw300f_xgxl2-800x100_150x103x66x30_803164960_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravliki_podacha_bez_klapana_skvoznoj_lw300f_xgxl2-800x100_150x103x66x30_803164960.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravliki_podacha_bez_klapana_skvoznoj_lw300f_xgxl2-800x100_150x103x66x30_803164960_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravliki_podacha_bez_klapana_skvoznoj_lw300f_xgxl2-800x100_150x103x66x30_803164960_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravliki_podacha_bez_klapana_skvoznoj_lw300f_xgxl2-800x100_150x103x66x30_803164960_1.jpg</picture>
+      <description>Фильтр гидравлики подача без клапана сквозной LW300F XGXL2-800*100 (150*103*66*30), арт. 803164960. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические узлы и агрегаты. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>803164960</vendorCode>
+      <param name="Артикул">803164960</param>
+    </offer>
+    <offer id="2865214909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravliki-setchatyj-rulevogo-upravleniya-sd22-32</url>
+      <name>Фильтр гидравлики сетчатый рулевого управления SD22/32 175-49-11221</name>
+      <price>541</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidravliki_setchatyj_rulevogo_upravleniya_sd22_32_175-49-11221_175-49-11222_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravliki_setchatyj_rulevogo_upravleniya_sd22_32_175-49-11221_175-49-11222_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravliki_setchatyj_rulevogo_upravleniya_sd22_32_175-49-11221_175-49-11222_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravliki_setchatyj_rulevogo_upravleniya_sd22_32_175-49-11221_175-49-11222_1.jpg</picture>
+      <description>Фильтр гидравлики сетчатый рулевого управления SD22/32, арт. 175-49-11221/175-49-11222. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические узлы и агрегаты. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-49-11221/175-49-11222</vendorCode>
+      <param name="Артикул">175-49-11221/175-49-11222</param>
+    </offer>
+    <offer id="2865215109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij</url>
+      <name>Фильтр гидравлический ST30083</name>
+      <price>912</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/st30083_hk10445_42n-62-15470_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st30083_hk10445_42n-62-15470_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st30083_hk10445_42n-62-15470_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st30083_hk10445_42n-62-15470_5.jpg</picture>
+      <description>Фильтр гидравлический, арт. ST30083/HK10445/42N-62-15470. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические узлы и агрегаты. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST30083/HK10445/42N-62-15470</vendorCode>
+      <param name="Артикул">ST30083/HK10445/42N-62-15470</param>
+    </offer>
+    <offer id="2865215509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-bak-16y-60-13000-hf6213-h5601</url>
+      <name>Фильтр гидравлический (бак) ST30834</name>
+      <price>791</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_bak_16y-60-13000_hf6213_h5601_st30834_sp834_stal_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_bak_16y-60-13000_hf6213_h5601_st30834_sp834_stal_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_bak_16y-60-13000_hf6213_h5601_st30834_sp834_stal_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_bak_16y-60-13000_hf6213_h5601_st30834_sp834_stal_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_bak_16y-60-13000_hf6213_h5601_st30834_sp834_stal_6.jpg</picture>
+      <description>Фильтр гидравлический (бак), арт. ST30834/SP834/16Y-60-13000/HF6213/H5601 Stal. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические узлы и агрегаты. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>ST30834/SP834/16Y-60-13000/HF6213/H5601 Stal</vendorCode>
+      <param name="Артикул">ST30834/SP834/16Y-60-13000/HF6213/H5601 Stal</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

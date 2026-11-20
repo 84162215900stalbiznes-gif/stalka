@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865056509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/servoklapan-pod-ema-otvala</url>
+      <name>Сервоклапан подъема отвала 702-12-13001</name>
+      <price>17550</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/servoklapan_podema_otvala_702-12-13001_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/servoklapan_podema_otvala_702-12-13001_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/servoklapan_podema_otvala_702-12-13001_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/servoklapan_podema_otvala_702-12-13001_3.jpg</picture>
+      <description>Сервоклапан подъема отвала, арт. 702-12-13001. Сервоклапан управляет подачей масла к цилиндру по команде оператора. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD32. Замена изношенного клапана возвращает оборудованию отзывчивость. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>702-12-13001</vendorCode>
+      <param name="Артикул">702-12-13001</param>
+    </offer>
+    <offer id="2865056709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/servoklapan-ryhlitelya-sd22-32</url>
+      <name>Сервоклапан рыхлителя SD22/32 702-12-14000</name>
+      <price>17550</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/servoklapan_ryhlitelya_sd22_32_702-12-14000_11.jpg</picture>
+      <picture>https://stalbiznes.ru/d/servoklapan_ryhlitelya_sd22_32_702-12-14000_13.jpg</picture>
+      <picture>https://stalbiznes.ru/d/servoklapan_ryhlitelya_sd22_32_702-12-14000_12.jpg</picture>
+      <picture>https://stalbiznes.ru/d/servoklapan_ryhlitelya_sd22_32_702-12-14000_14.jpg</picture>
+      <picture>https://stalbiznes.ru/d/servoklapan_ryhlitelya_sd22_32_702-12-14000_10.jpg</picture>
+      <description>Сервоклапан рыхлителя SD22/32, арт. 702-12-14000. Сервоклапан управляет подачей масла к цилиндру по команде оператора. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD22 / SD32. Замена изношенного клапана возвращает оборудованию отзывчивость. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>702-12-14000</vendorCode>
+      <param name="Артикул">702-12-14000</param>
+    </offer>
+    <offer id="2865056909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/flanec</url>
+      <name>Фланец 07371-31049</name>
+      <price>1700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/flanec_07371-31049_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_07371-31049_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_07371-31049_3.jpg</picture>
+      <description>Фланец, арт. 07371-31049. Деталь в двигательной установке соединяет вращающиеся узлы и передаёт на них момент. Применяется в двигательной установке бульдозера Shantui SD32. Замена изношенной детали убирает биение и вибрацию. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>07371-31049</vendorCode>
+      <param name="Артикул">07371-31049</param>
+    </offer>
+    <offer id="2865057309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shlang-g-nasos-g-bak</url>
+      <name>Шланг Гидронасос-гидробак 07125-00605 Фланец(Диаметр 38мм)-Фланец(Диаметр 38мм)</name>
+      <price>1517</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shlang_gidronasos-gidrobak_07125-00605_flanecdiametr_38mm-flanecdiametr_38mm_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shlang_gidronasos-gidrobak_07125-00605_flanecdiametr_38mm-flanecdiametr_38mm_4.jpg</picture>
+      <description>Шланг Гидронасос-гидробак 07125-00605 Фланец(Диаметр 38мм)-Фланец(Диаметр 38мм), арт. 07125-00605. Шланг передаёт рабочую среду в системе и устойчив к вибрациям. Фланцы диаметром 38 мм на обоих концах. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD32. Заменяйте при трещинах и подтёках. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>07125-00605</vendorCode>
+      <param name="Артикул">07125-00605</param>
+    </offer>
+    <offer id="2865057709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shtift-palec</url>
+      <name>Штифт/палец 04020-00616</name>
+      <price>40</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/04020-00616_shtift_palec_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/04020-00616_shtift_palec_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/04020-00616_shtift_palec_4.jpg</picture>
+      <description>Штифт/палец, арт. 04020-00616. Штифт фиксирует взаимное положение деталей и не даёт им смещаться. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD32. Замена износившегося штифта сохраняет точную сборку узла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>04020-00616</vendorCode>
+      <param name="Артикул">04020-00616</param>
+    </offer>
+    <offer id="2865057909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bashmak</url>
+      <name>Башмак 216MA-00156</name>
+      <price>3050</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/bashmak_sd22_216ma-00156_154-32-11113_154-32-11110_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bashmak_sd22_216ma-00156_154-32-11113_154-32-11110_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bashmak_sd22_216ma-00156_154-32-11113_154-32-11110_1.jpg</picture>
+      <description>Башмак, арт. 216MA-00156/154-32-11113/154-32-11110. Башмак — опорная пластина гусеничной цепи: даёт сцепление с грунтом и несёт вес машины. Применяется в ходовой части бульдозера Shantui SD32. Изношенные башмаки снижают тягу и ускоряют износ звеньев, поэтому меняйте их комплектом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>216MA-00156/154-32-11113/154-32-11110</vendorCode>
+      <param name="Артикул">216MA-00156/154-32-11113/154-32-11110</param>
+    </offer>
+    <offer id="2865058109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bashmak-gusenichnyj-d85-sd22-23-610-mm</url>
+      <name>Башмак гусеничный D85/SD22/23 610 mm 216MG-00161</name>
+      <price>1900</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/bashmak_gusenichnyj_d85_sd22-23_610_mm_216mg-00161_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bashmak_gusenichnyj_d85_sd22-23_610_mm_216mg-00161_1.jpg</picture>
+      <description>Башмак гусеничный D85/SD22/23 610 mm, арт. 216MG-00161. Башмак — опорная пластина гусеничной цепи: даёт сцепление с грунтом и несёт вес машины. Применяется в ходовой части бульдозера Shantui SD22 / SD23. Изношенные башмаки снижают тягу и ускоряют износ звеньев, поэтому меняйте их комплектом. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>216MG-00161</vendorCode>
+      <param name="Артикул">216MG-00161</param>
+    </offer>
+    <offer id="2865058309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bashmak-na-sd32</url>
+      <name>Башмак на SD32 228MA-00156</name>
+      <price>6954</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/bashmak_na_sd32_228ma-00156_170-32-11114_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bashmak_na_sd32_228ma-00156_170-32-11114_1.jpg</picture>
+      <description>Башмак на SD32, арт. 228MA-00156/170-32-11114. Башмак — опорная пластина гусеничной цепи: даёт сцепление с грунтом и несёт вес машины. Применяется в ходовой части бульдозера Shantui SD32. Изношенные башмаки снижают тягу и ускоряют износ звеньев, поэтому меняйте их комплектом. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>228MA-00156/170-32-11114</vendorCode>
+      <param name="Артикул">228MA-00156/170-32-11114</param>
+    </offer>
+    <offer id="2865058509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-m24-100-3-0</url>
+      <name>Болт (М24*100*3.0) 01011-32400</name>
+      <price>244</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/01011-32400_01011-52400_01011-62400_bolt_m24h100h3_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01011-32400_01011-52400_01011-62400_bolt_m24h100h3_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01011-32400_01011-52400_01011-62400_bolt_m24h100h3_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01011-32400_01011-52400_01011-62400_bolt_m24h100h3_1.jpg</picture>
+      <description>Болт (М24*100*3.0), арт. 01011-32400/01011-52400/01011-62400. Крепёж в ходовой части надёжно фиксирует детали и не ослабевает при вибрациях. Размер М24х100. Применяется в ходовой части бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>01011-32400/01011-52400/01011-62400</vendorCode>
+      <param name="Артикул">01011-32400/01011-52400/01011-62400</param>
+    </offer>
+    <offer id="2865058709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-01010-62065-01010-52065-m20-65-2-5</url>
+      <name>Болт 01010-62065/01010-52065 (M20*65*2.5) 01010-32065</name>
+      <price>108</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/01010-32065_01010-82065_01010-62065_01010-52065_bolt_m20x65x25_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-32065_01010-82065_01010-62065_01010-52065_bolt_m20x65x25_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-32065_01010-82065_01010-62065_01010-52065_bolt_m20x65x25_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-32065_01010-82065_01010-62065_01010-52065_bolt_m20x65x25_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-32065_01010-82065_01010-62065_01010-52065_bolt_m20x65x25_6.jpg</picture>
+      <description>Болт 01010-62065/01010-52065 (M20*65*2.5), арт. 01010-32065/01010-82065. Крепёж в ходовой части надёжно фиксирует детали и не ослабевает при вибрациях. Размер М20х65. Применяется в ходовой части бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>01010-32065/01010-82065</vendorCode>
+      <param name="Артикул">01010-32065/01010-82065</param>
+    </offer>
+    <offer id="2865058909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-bugelya</url>
+      <name>Болт бугеля 01051-53040</name>
+      <price>683</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/01051-53040_01011-53040_bolt_bugelya_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01051-53040_01011-53040_bolt_bugelya_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01051-53040_01011-53040_bolt_bugelya_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01051-53040_01011-53040_bolt_bugelya_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01051-53040_01011-53040_bolt_bugelya_6.jpg</picture>
+      <description>Болт бугеля, арт. 01051-53040/01011-53040. Болт крепит бугель и воспринимает нагрузку отвала. Применяется в ходовой части бульдозера Shantui SD32. Ослабший болт лучше заменить сразу, чтобы не разбить посадку. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>01051-53040/01011-53040</vendorCode>
+      <param name="Артикул">01051-53040/01011-53040</param>
+    </offer>
+    <offer id="2865059109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-katka-sd32</url>
+      <name>Болт катка SD32 01011-62415</name>
+      <price>165</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/bolt_katka_sd32_01011-62415_01011-52415_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_katka_sd32_01011-62415_01011-52415_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_katka_sd32_01011-62415_01011-52415_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_katka_sd32_01011-62415_01011-52415_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_katka_sd32_01011-62415_01011-52415_6.jpg</picture>
+      <description>Болт катка SD32, арт. 01011-62415/01011-52415. Болт надёжно крепит каток к раме ходовой части. Применяется в ходовой части бульдозера Shantui SD32. Слабый или изношенный болт лучше заменить сразу, чтобы не повредить посадочное место. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>01011-62415/01011-52415</vendorCode>
+      <param name="Артикул">01011-62415/01011-52415</param>
+    </offer>
+    <offer id="2865059309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-master-m24-1-5-127</url>
+      <name>Болт мастер (M24*1,5*127) 175-32-41260</name>
+      <price>290</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/175-32-41260_bolt_master_m24h15h127_kitaj_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-32-41260_bolt_master_m24h15h127_kitaj_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-32-41260_bolt_master_m24h15h127_kitaj_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-32-41260_bolt_master_m24h15h127_kitaj_4.jpg</picture>
+      <description>Болт мастер (M24*1,5*127), арт. 175-32-41260. Мастер-болт соединяет звенья гусеничной цепи и принимает нагрузку при движении. Применяется в ходовой части бульдозера Shantui SD32. Заменяйте изношенный или деформированный болт, чтобы цепь не разошлась в работе. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-32-41260</vendorCode>
+      <param name="Артикул">175-32-41260</param>
+    </offer>
+    <offer id="2865059509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-master-m24-2-127-koreya</url>
+      <name>Болт мастер (M24*2*127) Корея 175-32-41260</name>
+      <price>330</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/175-32-41260_kl0250051_bolt_master_m24h2h127_koreya_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-32-41260_kl0250051_bolt_master_m24h2h127_koreya_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-32-41260_kl0250051_bolt_master_m24h2h127_koreya_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-32-41260_kl0250051_bolt_master_m24h2h127_koreya_5.jpg</picture>
+      <description>Болт мастер (M24*2*127) Корея, арт. 175-32-41260/KL025.00.51. Мастер-болт соединяет звенья гусеничной цепи и принимает нагрузку при движении. Применяется в ходовой части бульдозера Shantui SD32. Заменяйте изношенный или деформированный болт, чтобы цепь не разошлась в работе. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-32-41260/KL025.00.51</vendorCode>
+      <param name="Артикул">175-32-41260/KL025.00.51</param>
+    </offer>
+    <offer id="2865059709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-vtulka-gajka</url>
+      <name>Болт+втулка+гайка 175-30-32162</name>
+      <price>1360</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/boltvtulkagajka_175-30-32162_175-30-32151_01580-12419_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltvtulkagajka_175-30-32162_175-30-32151_01580-12419_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltvtulkagajka_175-30-32162_175-30-32151_01580-12419_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltvtulkagajka_175-30-32162_175-30-32151_01580-12419_1.jpg</picture>
+      <description>Болт+втулка+гайка, арт. 175-30-32162/175-30-32151/01580-12419. Крепёж в ходовой части надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в ходовой части бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-30-32162/175-30-32151/01580-12419</vendorCode>
+      <param name="Артикул">175-30-32162/175-30-32151/01580-12419</param>
+    </offer>
+    <offer id="2865059909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-gajka-krepleniya-bashmaka-sd32-228ma-00062-228ma-00061-m-24-75</url>
+      <name>Болт+гайка крепления башмака SD32 228MA-00062+228MA-00061 М (24*75) 176-32-11210+178-32-11220</name>
+      <price>174</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/boltgajka_krepleniya_bashmaka_sd32_228ma-00062228ma-00061_m_24x75_176-32-11210178-32-11220_175_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_krepleniya_bashmaka_sd32_228ma-00062228ma-00061_m_24x75_176-32-11210178-32-11220_175_11.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_krepleniya_bashmaka_sd32_228ma-00062228ma-00061_m24x75_176-32-11210178-32-11220_175_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_krepleniya_bashmaka_sd32_228ma-00062228ma-00061_m_24x75_176-32-11210178-32-11220_175_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_krepleniya_bashmaka_sd32_228ma-00062228ma-00061_m_24x75_176-32-11210178-32-11220_175_9.jpg</picture>
+      <description>Болт+гайка крепления башмака SD32 228MA-00062+228MA-00061 М (24*75), арт. 176-32-11210+178-32-11220/175. Крепёж в ходовой части надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в ходовой части бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>176-32-11210+178-32-11220/175</vendorCode>
+      <param name="Артикул">176-32-11210+178-32-11220/175</param>
+    </offer>
+    <offer id="2865060109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-gajka-segmenta-sd32-01803-02430-178-71-11150</url>
+      <name>Болт+гайка сегмента SD32 01803-02430/178-71-11150 178-27-11150</name>
+      <price>237</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/boltgajka_segmenta_sd32_01803-02430_178-71-11150_178-27-11150_178-28-11530_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_segmenta_sd32_01803-02430_178-71-11150_178-27-11150_178-28-11530_13.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_segmenta_sd32_01803-02430_178-71-11150_178-27-11150_178-28-11530_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_segmenta_sd32_01803-02430_178-71-11150_178-27-11150_178-28-11530_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_segmenta_sd32_01803-02430_178-71-11150_178-27-11150_178-28-11530_7.jpg</picture>
+      <description>Болт+гайка сегмента SD32 01803-02430/178-71-11150, арт. 178-27-11150/178-28-11530. Болт с гайкой крепят сегменты ведущего колеса и выдерживают высокие нагрузки. Применяется в ходовой части бульдозера Shantui SD32. Меняйте крепёж комплектом при замене сегментов. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>178-27-11150/178-28-11530</vendorCode>
+      <param name="Артикул">178-27-11150/178-28-11530</param>
+    </offer>
+    <offer id="2865060309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-mehanizma-natyazheniya</url>
+      <name>Вал механизма натяжения 175-30-34210</name>
+      <price>14056</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_mehanizma_natyazheniya_175-30-34210.jpg</picture>
+      <description>Вал механизма натяжения, арт. 175-30-34210. Вал натяжителя передаёт усилие на направляющее колесо и поддерживает натяжение гусеницы. Применяется в ходовой части бульдозера Shantui SD32. Износ вала даёт провисание гусеницы, замена возвращает правильное натяжение. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-30-34210</vendorCode>
+      <param name="Артикул">175-30-34210</param>
+    </offer>
+    <offer id="2865060509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vkladysh</url>
+      <name>Вкладыш 154-30-11810</name>
+      <price>1650</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vkladysh_154-30-11810_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vkladysh_154-30-11810_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vkladysh_154-30-11810_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vkladysh_154-30-11810_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vkladysh_154-30-11810_1.jpg</picture>
+      <description>Вкладыш, арт. 154-30-11810. Втулка в ходовой части принимает на себя трение и снижает износ соединения. Применяется в ходовой части бульдозера Shantui SD32. Замена изношенной втулки убирает люфт и продлевает ресурс соседних деталей. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>154-30-11810</vendorCode>
+      <param name="Артикул">154-30-11810</param>
+    </offer>
+    <offer id="2865060909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/zveno-gusenic</url>
+      <name>Звено гусениц 228MC-00011+228MC-00021</name>
+      <price>9600</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/228mc-00011228mc-00021_zveno_gusenic_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/228mc-00011228mc-00021_zveno_gusenic_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/228mc-00011228mc-00021_zveno_gusenic_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/228mc-00011228mc-00021_zveno_gusenic_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/228mc-00011228mc-00021_zveno_gusenic_8.jpg</picture>
+      <description>Звено гусениц, арт. 228MC-00011+228MC-00021. Звено гусеничной цепи соединяет башмаки в единую ленту и несёт нагрузку машины. Применяется в ходовой части бульдозера Shantui SD32. Своевременная замена звеньев предотвращает разрыв цепи. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>228MC-00011+228MC-00021</vendorCode>
+      <param name="Артикул">228MC-00011+228MC-00021</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

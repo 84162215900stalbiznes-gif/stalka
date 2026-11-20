@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346586309" parentId="346582909">Cummins NTA855C280, NTA855C360</category>
+    </categories>
+    <offers>
+    <offer id="2865190709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vkladyshi-shatunnye-dvigatelya-cummins-nta855-s280-nta855-s360-kompl-12-sht</url>
+      <name>Вкладыши шатунные двигателя Cummins NTA855-С280/NTA855-С360, компл (12 шт.) STD 214950</name>
+      <price>3713</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/vkladyshi_shatunnye_dvigatelya_cummins_nta855-s280_nta855-s360_kompl_12_sht_214950_1.jpg</picture>
+      <description>Вкладыши шатунные двигателя Cummins NTA855-С280/NTA855-С360, компл (12 шт.) STD, арт. 214950. Втулка принимает на себя трение и нагрузку в шарнирном узле, оберегая более дорогие детали. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Замена изношенной втулки вовремя возвращает узлу точность и спасает соседние детали. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>214950</vendorCode>
+      <param name="Артикул">214950</param>
+    </offer>
+    <offer id="2865191109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulki-raspredvala-nta855</url>
+      <name>Втулки распредвала NTA855 3801106</name>
+      <price>4462</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/3801106_3011951_3028269_3028075_vtulki_raspredvala_nta855_1.jpg</picture>
+      <description>Втулки распредвала NTA855, арт. 3801106/3011951/3028269/3028075. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хороший выбор для ремонта и ТО. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3801106/3011951/3028269/3028075</vendorCode>
+      <param name="Артикул">3801106/3011951/3028269/3028075</param>
+    </offer>
+    <offer id="2865191309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/generator-s10-24v50a</url>
+      <name>Генератор 4061007 24V50A</name>
+      <price>12587</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/generator_s10_24v50a_4061007_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_s10_24v50a_4061007_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_s10_24v50a_4061007_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_s10_24v50a_4061007_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_s10_24v50a_4061007_6.jpg</picture>
+      <description>Генератор, арт. 4061007 S10 24V50A. Надёжный узел для замены или ремонта. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Своевременная замена возвращает технике мощность и надёжность. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>4061007 S10 24V50A</vendorCode>
+      <param name="Артикул">4061007 S10 24V50A</param>
+    </offer>
+    <offer id="2865191509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/generator-s10-24v70a</url>
+      <name>Генератор 4061007 24V70A</name>
+      <price>12500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/generator_s10_24v70a_4061007_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_s10_24v70a_4061007_1.jpg</picture>
+      <description>Генератор, арт. 4061007 S10 24V70A. Надёжный узел для замены или ремонта. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хороший выбор для ремонта с расчётом на долгий ресурс. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>4061007 S10 24V70A</vendorCode>
+      <param name="Артикул">4061007 S10 24V70A</param>
+    </offer>
+    <offer id="2865191709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gilza-bloka-cilindrov-nta855</url>
+      <name>Гильза блока цилиндров NTA855 3055099</name>
+      <price>3300</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/gilza_bloka_cilindrov_nta855_3055099_3801826_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gilza_bloka_cilindrov_nta855_3055099_3801826_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gilza_bloka_cilindrov_nta855_3055099_3801826_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gilza_bloka_cilindrov_nta855_3055099_3801826_1.jpg</picture>
+      <description>Гильза блока цилиндров NTA855, арт. 3055099/3801826. Надёжный узел для замены или ремонта. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хороший выбор для ремонта с расчётом на долгий ресурс. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>3055099/3801826</vendorCode>
+      <param name="Артикул">3055099/3801826</param>
+    </offer>
+    <offer id="2865191909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gilza-bloka-cilindrov-nta855-original</url>
+      <name>Гильза блока цилиндров NTA855 3055099 оригинал</name>
+      <price>6200</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/gilza_bloka_cilindrov_nta855_original_3055099_3801826_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gilza_bloka_cilindrov_nta855_original_3055099_3801826_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gilza_bloka_cilindrov_nta855_original_3055099_3801826_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gilza_bloka_cilindrov_nta855_original_3055099_3801826_1.jpg</picture>
+      <description>Гильза блока цилиндров NTA855, арт. 3055099/3801826 ORIGINAL. Точная сборка и качественные материалы рассчитаны на тяжёлые условия эксплуатации. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Своевременная замена возвращает технике мощность и надёжность. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3055099/3801826 ORIGINAL</vendorCode>
+      <param name="Артикул">3055099/3801826 ORIGINAL</param>
+    </offer>
+    <offer id="2865192509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-otsechki-topliva</url>
+      <name>Клапан отсечки топлива 196066</name>
+      <price>3515</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/klapan_otsechki_topliva_196066_1.jpg</picture>
+      <description>Клапан отсечки топлива, арт. 196066. Клапан точно регулирует давление и поток рабочей среды. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Замена изношенного клапана возвращает системе стабильность и отзывчивость. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>196066</vendorCode>
+      <param name="Артикул">196066</param>
+    </offer>
+    <offer id="2865192709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klyuch-dlya-snyatiya-filtra-s-yemnik-filtra</url>
+      <name>Ключ для снятия фильтра (Съёмник фильтра) 4914504</name>
+      <price>2350</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/klyuch_dlya_snyatiya_filtra_syemnik_filtra_4914504_1.jpg</picture>
+      <description>Ключ для снятия фильтра (Съёмник фильтра), арт. 4914504. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>4914504</vendorCode>
+      <param name="Артикул">4914504</param>
+    </offer>
+    <offer id="2865193309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolca-porshnevye-nta855-s10-komplekt-3-sht</url>
+      <name>Кольца поршневые NTA855 S10 (комплект 3 шт.) 4089489</name>
+      <price>1724</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/4089489_405896740589684058969_kolca_porshnevye_nta855_s10_komplekt_3_sht_1.jpg</picture>
+      <description>Кольца поршневые NTA855 S10 (комплект 3 шт.), арт. 4089489 (4058967+4058968+4058969). Эластичное уплотнение защищает от течи масла и попадания грязи. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>4089489 (4058967+4058968+4058969)</vendorCode>
+      <param name="Артикул">4089489 (4058967+4058968+4058969)</param>
+    </offer>
+    <offer id="2865193509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolca-porshnevye-sd32-komplekt-4-sht</url>
+      <name>Кольца поршневые SD32 (комплект 4 шт.) P3801056</name>
+      <price>1622</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/p3801056_3103157_3103158_3103159_4058969_kolca_porshnevye_sd32_komplekt_4_sht_1.jpg</picture>
+      <description>Кольца поршневые SD32 (комплект 4 шт.), арт. P3801056/3103157/3103158/3103159/4058969. Кольцо герметизирует соединение и удерживает рабочее давление в узле. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Недорогая позиция, которую лучше всегда иметь на складе. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>P3801056/3103157/3103158/3103159/4058969</vendorCode>
+      <param name="Артикул">P3801056/3103157/3103158/3103159/4058969</param>
+    </offer>
+    <offer id="2865193709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-mednoe-pod-gilzu</url>
+      <name>Кольцо медное под гильзу 3054948</name>
+      <price>406</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/3054948_3019958_143947_kolco_mednoe_pod_gilzu_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3054948_3019958_143947_kolco_mednoe_pod_gilzu_1.jpg</picture>
+      <description>Кольцо медное под гильзу, арт. 3054948/3019958/143947. Небольшая деталь, от которой зависит герметичность всей системы. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>3054948/3019958/143947</vendorCode>
+      <param name="Артикул">3054948/3019958/143947</param>
+    </offer>
+    <offer id="2865193909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-na-gilzu-nta-855</url>
+      <name>Кольцо на гильзу NTA 855 215090</name>
+      <price>80</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/215090_kolco_na_gilzu_nta_855_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/215090_kolco_na_gilzu_nta_855_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/215090_kolco_na_gilzu_nta_855_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/215090_kolco_na_gilzu_nta_855_5.jpg</picture>
+      <description>Кольцо на гильзу NTA 855, арт. 215090. Эластичное уплотнение защищает от течи масла и попадания грязи. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>215090</vendorCode>
+      <param name="Артикул">215090</param>
+    </offer>
+    <offer id="2865194109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-porshnevoe-komplekt</url>
+      <name>Кольцо поршневое (комплект) 4955651</name>
+      <price>2535</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/4955651_kolco_porshnevoe_komplekt_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/4955651_kolco_porshnevoe_komplekt_1.jpg</picture>
+      <description>Кольцо поршневое (комплект), арт. 4955651. Небольшая деталь, от которой зависит герметичность всей системы. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Правильное уплотнение предотвращает дорогостоящие простои. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>4955651</vendorCode>
+      <param name="Артикул">4955651</param>
+    </offer>
+    <offer id="2865194309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-raspredvala-upornoe-nta855</url>
+      <name>Кольцо распредвала упорное NTA855 215233</name>
+      <price>735</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_raspredvala_upornoe_nta855_215233_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_raspredvala_upornoe_nta855_215233_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_raspredvala_upornoe_nta855_215233_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_raspredvala_upornoe_nta855_215233_1.jpg</picture>
+      <description>Кольцо распредвала упорное NTA855, арт. 215233. Небольшая деталь, от которой зависит герметичность всей системы. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Правильное уплотнение предотвращает дорогостоящие простои. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>215233</vendorCode>
+      <param name="Артикул">215233</param>
+    </offer>
+    <offer id="2865194509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-stopornoe-na-palec-porshnya</url>
+      <name>Кольцо стопорное на палец поршня 175755</name>
+      <price>70</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/175755_kolco_stopornoe_na_palec_porshnya_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175755_kolco_stopornoe_na_palec_porshnya_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175755_kolco_stopornoe_na_palec_porshnya_1.jpg</picture>
+      <description>Кольцо стопорное на палец поршня, арт. 175755. Небольшая деталь, от которой зависит герметичность всей системы. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Недорогая позиция, которую лучше всегда иметь на складе. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175755</vendorCode>
+      <param name="Артикул">175755</param>
+    </offer>
+    <offer id="2865194709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-uplotnitelnoe-teploobmennika-sd32</url>
+      <name>Кольцо уплотнительное теплообменника SD32 3016362</name>
+      <price>300</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_teploobmennika_sd32_3016362_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_teploobmennika_sd32_3016362_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_teploobmennika_sd32_3016362_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_teploobmennika_sd32_3016362_1.jpg</picture>
+      <description>Кольцо уплотнительное теплообменника SD32, арт. 3016362. Эластичное уплотнение защищает от течи масла и попадания грязи. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Недорогая позиция, которую лучше всегда иметь на складе. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3016362</vendorCode>
+      <param name="Артикул">3016362</param>
+    </offer>
+    <offer id="2865194909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-uplotnitelnoe-forsunki-nt855</url>
+      <name>Кольцо уплотнительное форсунки NT855 193736</name>
+      <price>60</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_forsunki_nt855_193736_1.jpg</picture>
+      <description>Кольцо уплотнительное форсунки NT855, арт. 193736. Небольшая деталь, от которой зависит герметичность всей системы. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>193736</vendorCode>
+      <param name="Артикул">193736</param>
+    </offer>
+    <offer id="2865195109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-upornoe-kolenvala</url>
+      <name>Кольцо упорное коленвала 3067568</name>
+      <price>270</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_upornoe_kolenvala_3067568_1.jpg</picture>
+      <description>Кольцо упорное коленвала, арт. 3067568. Кольцо герметизирует соединение и удерживает рабочее давление в узле. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Правильное уплотнение предотвращает дорогостоящие простои. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>3067568</vendorCode>
+      <param name="Артикул">3067568</param>
+    </offer>
+    <offer id="2865195309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/komplekt-porshnevyh-kolec-komplekt-3-sht</url>
+      <name>Комплект поршневых колец (комплект 3 шт.) 3802429</name>
+      <price>741</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/3802429_komplekt_porshnevyh_kolec_komplekt_3_sht_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3802429_komplekt_porshnevyh_kolec_komplekt_3_sht_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3802429_komplekt_porshnevyh_kolec_komplekt_3_sht_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3802429_komplekt_porshnevyh_kolec_komplekt_3_sht_5.jpg</picture>
+      <description>Комплект поршневых колец (комплект 3 шт.), арт. 3802429. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хороший выбор для ремонта и ТО. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>3802429</vendorCode>
+      <param name="Артикул">3802429</param>
+    </offer>
+    <offer id="2865195709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/krestovina-klapanov-golovki-bloka</url>
+      <name>Крестовина клапанов головки блока 3028293</name>
+      <price>12369</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/3028293_3030038_krestovina_klapanov_golovki_bloka_traversa_klapanov_3.jpg</picture>
+      <description>Крестовина клапанов головки блока, арт. 3028293/3030038. Прочная конструкция рассчитана на тяжёлые условия эксплуатации. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хороший выбор для ремонта трансмиссии с расчётом на долгий ресурс. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3028293/3030038</vendorCode>
+      <param name="Артикул">3028293/3030038</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

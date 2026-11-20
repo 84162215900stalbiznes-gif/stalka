@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346586309" parentId="346582909">Cummins NTA855C280, NTA855C360</category>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865089509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-koronnaya</url>
+      <name>Шестерня коронная 175-15-42632</name>
+      <price>15000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_koronnaya_175-15-42632_2.jpg</picture>
+      <description>Шестерня коронная, арт. 175-15-42632. Коронная шестерня вращается вместе с сателлитами и передаёт нагрузку в планетарном механизме. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Выкрошенные зубья — повод для замены, чтобы не повредить сателлиты. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-15-42632</vendorCode>
+      <param name="Артикул">175-15-42632</param>
+    </offer>
+    <offer id="2865089709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shlang</url>
+      <name>Шланг турбины (подача масла) NT855 209958 Фитинг(М16)-Фитинг(М16)</name>
+      <price>1724</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/shlang_turbiny_podacha_masla_nt855_metalicheskaya_209958_fitingm16-fitingm16_3.jpg</picture>
+      <description>Шланг турбины (подача масла) NT855 209958 Фитинг(М16)-Фитинг(М16). РВД рассчитан на рабочее давление гидросистемы и устойчив к вибрациям. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Замените при потливости или трещинах, чтобы не допустить прорыва и потери масла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>209958</vendorCode>
+      <param name="Артикул">209958</param>
+    </offer>
+    <offer id="2865089909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-01010-81255</url>
+      <name>Болт 01010-81255 01010-31255</name>
+      <price>46</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/01010-31255_01010-51255_01010-81255_bolt_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-31255_01010-51255_01010-81255_bolt_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-31255_01010-51255_01010-81255_bolt_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-31255_01010-51255_01010-81255_bolt_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-31255_01010-51255_01010-81255_bolt_6.jpg</picture>
+      <description>Болт 01010-81255, арт. 01010-31255/01010-51255/01010-81255. Крепёж в двигательной установке надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в двигательной установке бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>01010-31255/01010-51255/01010-81255</vendorCode>
+      <param name="Артикул">01010-31255/01010-51255/01010-81255</param>
+    </offer>
+    <offer id="2865090509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/zamok-dveri</url>
+      <name>Замок двери 16Y-56A-02000</name>
+      <price>3808</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/zamok_dveri_16y-56a-02000_23y-56b-12000_2.jpg</picture>
+      <description>Замок двери, арт. 16Y-56A-02000/23Y-56B-12000. Замок двери надёжно запирает кабину. Применяется в бульдозерах Shantui. Замена изношенного замка возвращает двери надёжное закрытие. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-56A-02000/23Y-56B-12000</vendorCode>
+      <param name="Артикул">16Y-56A-02000/23Y-56B-12000</param>
+    </offer>
+    <offer id="2865090709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-vpusknoj</url>
+      <name>Клапан впускной 135957</name>
+      <price>509</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/135957_3803512_4955698_3000926_klapan_vpusknoj_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/135957_3803512_4955698_3000926_klapan_vpusknoj_1.jpg</picture>
+      <description>Клапан впускной, арт. 135957/3803512/4955698/3000926. Впускной клапан открывает и закрывает канал подачи воздуха в цилиндр. Применяется в двигательной установке бульдозера Shantui SD32. Износ клапана снижает компрессию и мощность, замена возвращает двигателю тягу. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>135957/3803512/4955698/3000926</vendorCode>
+      <param name="Артикул">135957/3803512/4955698/3000926</param>
+    </offer>
+    <offer id="2865090909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-sbrosa-davleniya-radiatora-sd16-22-32</url>
+      <name>Клапан сброса давления радиатора SD16 22 32 154-03-11682X</name>
+      <price>1818</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/klapan_sbrosa_davleniya_radiatora_sd16_22_32_154-03-11682x_2.jpg</picture>
+      <description>Клапан сброса давления радиатора SD16 22 32, арт. 154-03-11682X. Клапан ограничивает давление в системе охлаждения и защищает радиатор от разрыва. Применяется в двигательной установке бульдозера Shantui SD16 / SD22 / SD32. Заедающий клапан лучше заменить, чтобы система охлаждения работала в норме. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-03-11682X</vendorCode>
+      <param name="Артикул">154-03-11682X</param>
+    </offer>
+    <offer id="2865091109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-uplotnenie-metal-rpn-sd22-23</url>
+      <name>Кольцо (уплотнение метал) РПН SD22/23 154-01-12320</name>
+      <price>676</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/154-01-12320_kolco_uplotnenie_metal_rpn_sd22_23_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/154-01-12320_kolco_uplotnenie_metal_rpn_sd22_23_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/154-01-12320_kolco_uplotnenie_metal_rpn_sd22_23_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/154-01-12320_kolco_uplotnenie_metal_rpn_sd22_23_1.jpg</picture>
+      <description>Кольцо (уплотнение метал) РПН SD22/23, арт. 154-01-12320. Металлическое кольцо герметизирует стык деталей под давлением. Применяется в двигательной установке бульдозера Shantui SD22 / SD23. Меняйте при каждой разборке узла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-01-12320</vendorCode>
+      <param name="Артикул">154-01-12320</param>
+    </offer>
+    <offer id="2865091709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kran-toplivnogo-baka</url>
+      <name>Кран топливного бака 07700-40460</name>
+      <price>550</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kran_toplivnogo_baka_07700-40460_1.jpg</picture>
+      <description>Кран топливного бака, арт. 07700-40460. Кран перекрывает и открывает подачу топлива из бака. Применяется в двигательной установке бульдозера Shantui SD32. Замена неисправного крана исключает течи топлива. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>07700-40460</vendorCode>
+      <param name="Артикул">07700-40460</param>
+    </offer>
+    <offer id="2865092109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kryshka-radiatora</url>
+      <name>Крышка радиатора 07053-10000</name>
+      <price>730</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kryshka_radiatora_07053-10000_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_radiatora_07053-10000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_radiatora_07053-10000_1.jpg</picture>
+      <description>Крышка радиатора, арт. 07053-10000. Крышка радиатора удерживает давление в системе охлаждения и герметично закрывает горловину. Применяется в двигательной установке бульдозера Shantui SD32. Изношенная крышка даёт потерю охлаждающей жидкости, замена исправляет это. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>07053-10000</vendorCode>
+      <param name="Артикул">07053-10000</param>
+    </offer>
+    <offer id="2865092309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kryshka-toplivnogo-baka</url>
+      <name>Крышка топливного бака 16Y-04C-02000</name>
+      <price>610</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kryshka_toplivnogo_baka_16y-04c-02000_23y-04b-02000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_toplivnogo_baka_16y-04c-02000_23y-04b-02000_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_toplivnogo_baka_16y-04c-02000_23y-04b-02000_1.jpg</picture>
+      <description>Крышка топливного бака, арт. 16Y-04C-02000/23Y-04B-02000. Крышка герметично закрывает горловину бака и защищает топливо от грязи. Применяется в двигательной установке бульдозера Shantui SD32. Потерянную или повреждённую крышку лучше заменить сразу. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-04C-02000/23Y-04B-02000</vendorCode>
+      <param name="Артикул">16Y-04C-02000/23Y-04B-02000</param>
+    </offer>
+    <offer id="2865092509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kryshka-toplivnogo-baka-zd320</url>
+      <name>Крышка топливного бака ZD320 1999901357</name>
+      <price>5077</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kryshka_toplivnogo_baka_zd320_1999901357_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_toplivnogo_baka_zd320_1999901357_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_toplivnogo_baka_zd320_1999901357_4.jpg</picture>
+      <description>Крышка топливного бака ZD320, арт. 1999901357. Крышка герметично закрывает горловину бака и защищает топливо от грязи. Применяется в двигательной установке бульдозера Shantui SD32. Потерянную или повреждённую крышку лучше заменить сразу. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>1999901357</vendorCode>
+      <param name="Артикул">1999901357</param>
+    </offer>
+    <offer id="2865092709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/mufta</url>
+      <name>Муфта 07332-02400</name>
+      <price>1900</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/mufta_07332-0240_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/mufta_07332-0240_1.jpg</picture>
+      <description>Муфта, арт. 07332-02400. Муфта в двигательной установке соединяет детали узла и передаёт усилие. Применяется в двигательной установке бульдозера Shantui SD32. Замена изношенной муфты убирает люфт и течи. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>07332-02400</vendorCode>
+      <param name="Артикул">07332-02400</param>
+    </offer>
+    <offer id="2865093109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/patrubok-vodyanoj</url>
+      <name>Патрубок водяной 175-03-C1330</name>
+      <price>729</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/patrubok_vodyanoj_175-03-c1330_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_vodyanoj_175-03-c1330_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_vodyanoj_175-03-c1330_1.jpg</picture>
+      <description>Патрубок водяной, арт. 175-03-C1330. Водяной патрубок подводит охлаждающую жидкость и герметично соединяет детали системы охлаждения. Применяется в двигательной установке бульдозера Shantui SD32. Заменяйте при трещинах и подтёках, чтобы не потерять охлаждающую жидкость. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-03-C1330</vendorCode>
+      <param name="Артикул">175-03-C1330</param>
+    </offer>
+    <offer id="2865093309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/plastina-prokladochnaya</url>
+      <name>Пластина прокладочная 195-30-17960</name>
+      <price>113</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/plastina_prokladochnaya_195-30-17960_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_prokladochnaya_195-30-17960_1.jpg</picture>
+      <description>Пластина прокладочная, арт. 195-30-17960. Прокладочная пластина задаёт нужный зазор и положение деталей в узле. Применяется в двигательной установке бульдозера Shantui SD32. Правильная пластина нужна для точной сборки и долгого ресурса узла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>195-30-17960</vendorCode>
+      <param name="Артикул">195-30-17960</param>
+    </offer>
+    <offer id="2865093509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/press-maslenka</url>
+      <name>Пресс-масленка 07020-01018</name>
+      <price>68</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/07020-01018_press-maslenka_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/07020-01018_press-maslenka_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/07020-01018_press-maslenka_4.jpg</picture>
+      <description>Пресс-масленка, арт. 07020-01018. Пресс-масленка позволяет подать смазку в узел без разборки. Применяется в двигательной установке бульдозера Shantui SD32. Целая масленка — это своевременная смазка и меньший износ. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>07020-01018</vendorCode>
+      <param name="Артикул">07020-01018</param>
+    </offer>
+    <offer id="2865093709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/radiator-sd32-soty</url>
+      <name>Радиатор SD32 175-03-C1002 (соты)</name>
+      <price>112017</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/radiator_sd32_soty_175-03-c1002_2.png</picture>
+      <picture>https://stalbiznes.ru/d/radiator_sd32_soty_175-03-c1002_1.png</picture>
+      <description>Радиатор SD32, арт. 175-03-C1002. Радиатор отводит тепло от охлаждающей жидкости и поддерживает рабочую температуру двигателя. Исполнение: соты. Применяется в двигательной установке бульдозера Shantui SD32. Исправный радиатор защищает двигатель от перегрева; замена нужна при засорах и течи. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-03-C1002 (соты)</vendorCode>
+      <param name="Артикул">175-03-C1002 (соты)</param>
+    </offer>
+    <offer id="2865093909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/radiator-sd32-trubchatyj</url>
+      <name>Радиатор SD32 175-03-C1002 (трубчатый)</name>
+      <price>127205</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/radiator_sd32_trubchatyj_175-03-c1002_2.png</picture>
+      <picture>https://stalbiznes.ru/d/radiator_sd32_trubchatyj_175-03-c1002.png</picture>
+      <description>Радиатор SD32, арт. 175-03-C1002. Радиатор отводит тепло от охлаждающей жидкости и поддерживает рабочую температуру двигателя. Исполнение: трубчатый. Применяется в двигательной установке бульдозера Shantui SD32. Исправный радиатор защищает двигатель от перегрева; замена нужна при засорах и течи. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-03-C1002 (трубчатый)</vendorCode>
+      <param name="Артикул">175-03-C1002 (трубчатый)</param>
+    </offer>
+    <offer id="2865094309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen-klinovoj-ventilyatora-22-1950</url>
+      <name>Ремень вентилятора 04122-22279 AV22x1950</name>
+      <price>835</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_klinovoj_ventilyatora_av22x1950_04122-22279_1.jpg</picture>
+      <description>Ремень вентилятора, арт. 04122-22279 AV22x1950. Ремень передаёт вращение на навесные агрегаты без пробуксовки и устойчив к перепадам температур. Применяется в двигательной установке бульдозера Shantui SD32. Заменяйте по регламенту, чтобы избежать внезапной остановки техники. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>04122-22279 AV22x1950</vendorCode>
+      <param name="Артикул">04122-22279 AV22x1950</param>
+    </offer>
+    <offer id="2865094909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/trubka-radiatora-sd32-korotkaya</url>
+      <name>Трубка радиатора SD32 (короткая) SXTG-SD32D</name>
+      <price>770</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/trubka_radiatora_sd32_korotkaya_59_sm_sxtg-sd32d_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trubka_radiatora_sd32_korotkaya_59_sm_sxtg-sd32d_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trubka_radiatora_sd32_korotkaya_59_sm_sxtg-sd32d_1.jpg</picture>
+      <description>Трубка радиатора SD32 (короткая), арт. SXTG-SD32D. Трубка радиатора подводит охлаждающую жидкость и рассчитана на температуру и давление. Применяется в двигательной установке бульдозера Shantui SD32. Замена трубки с трещиной или течью исключает потерю жидкости. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>SXTG-SD32D</vendorCode>
+      <param name="Артикул">SXTG-SD32D</param>
+    </offer>
+    <offer id="2865095109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/uplotnenie-radiatora-18mm-15mm</url>
+      <name>Уплотнение радиатора 18mm*15mm 175-03-C1333</name>
+      <price>85</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/uplotnenie_radiatora_sd16_sd23_sd32_komplekt_175-03-c1333_175-03-c1334_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/uplotnenie_radiatora_sd16_sd23_sd32_komplekt_175-03-c1333_175-03-c1334_3.jpg</picture>
+      <description>Уплотнение радиатора 18mm*15mm, арт. 175-03-C1333. Уплотнение радиатора закрывает зазоры и направляет воздух через соты радиатора. Применяется в двигательной установке бульдозера Shantui SD32. Замена обветшавшего уплотнения возвращает радиатору эффективность охлаждения. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-03-C1333</vendorCode>
+      <param name="Артикул">175-03-C1333</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

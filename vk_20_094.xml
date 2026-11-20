@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346582509">Адаптеры, коронки, зубья</category>
+      <category id="346582709">Фильтры для спецтехники</category>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346584909" parentId="346582109">SEM 655D</category>
+      <category id="346585109" parentId="346582709">Фильтры воздушные</category>
+      <category id="346585309" parentId="346582709">Фильтры масляные</category>
+      <category id="346585509" parentId="346582709">Фильтры топливные</category>
+      <category id="346585709" parentId="346582709">Фильтры гидравлические</category>
+      <category id="346586709" parentId="346582909">Weichai WD10, WD615, TD226, WP6G</category>
+      <category id="346586909" parentId="346582909">Shanghai C6121ZG57, SC11CB184G2B1</category>
+      <category id="346587109" parentId="346582909">Shanghai SC9D220G2B1, C6114, D9-220</category>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2891755109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/mufta-2</url>
+      <name>Муфта 6710-23-4510</name>
+      <price>1782</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/mufta_6710-23-4510_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/mufta_6710-23-4510_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/mufta_6710-23-4510_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/mufta_6710-23-4510_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/mufta_6710-23-4510_6.jpg</picture>
+      <description>Муфта, арт. 6710-23-4510. Муфта в двигательной установке соединяет детали узла и передаёт усилие. Применяется в двигательной установке бульдозера Shantui SD32. Замена изношенной муфты убирает люфт и течи. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>6710-23-4510</vendorCode>
+      <param name="Артикул">6710-23-4510</param>
+    </offer>
+    <offer id="2891755309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/generator-2</url>
+      <name>Генератор 6N9294</name>
+      <price>11240</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/generator_6n9294_5s9088m_c11bb-11bb003a_24v_35a_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_6n9294_5s9088m_c11bb-11bb003a_24v_35a_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_6n9294_5s9088m_c11bb-11bb003a_24v_35a_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_6n9294_5s9088m_c11bb-11bb003a_24v_35a_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_6n9294_5s9088m_c11bb-11bb003a_24v_35a_4.jpg</picture>
+      <description>Генератор, арт. 6N9294/5S9088M/C11BB-11BB003+A. Точная сборка и качественные материалы рассчитаны на тяжёлые условия эксплуатации. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Хороший выбор для ремонта с расчётом на долгий ресурс. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>6N9294/5S9088M/C11BB-11BB003+A</vendorCode>
+      <param name="Артикул">6N9294/5S9088M/C11BB-11BB003+A</param>
+    </offer>
+    <offer id="2891755509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-vypusknoj-3</url>
+      <name>Клапан выпускной 6N9916</name>
+      <price>471</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/klapan_vypusknoj_6n9916_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_vypusknoj_6n9916_1.jpg</picture>
+      <description>Клапан выпускной, арт. 6N9916. Клапан точно регулирует давление и поток рабочей среды. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Замена изношенного клапана возвращает системе стабильность и отзывчивость. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>6N9916</vendorCode>
+      <param name="Артикул">6N9916</param>
+    </offer>
+    <offer id="2891755709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-porshnya-2</url>
+      <name>Палец поршня 7N9805</name>
+      <price>581</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_porshnya_7n9805_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_porshnya_7n9805_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_porshnya_7n9805_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_porshnya_7n9805_4.jpg</picture>
+      <description>Палец поршня, арт. 7N9805. Палец соединяет подвижные элементы и воспринимает ударные и знакопеременные нагрузки. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Свежий палец возвращает узлу чёткий ход и надёжность. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>7N9805</vendorCode>
+      <param name="Артикул">7N9805</param>
+    </offer>
+    <offer id="2891755909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen-generatora-2</url>
+      <name>Ремень генератора WD615 WD10 WP10 8PK790</name>
+      <price>350</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_generatora_8pk790_wd615_wd10_wp10_1.jpg</picture>
+      <description>Ремень генератора WD615 WD10 WP10, арт. 8PK790. Деталь передаёт усилие и обеспечивает стабильную работу навесных агрегатов. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Заменяйте по регламенту, чтобы избежать внезапной остановки техники. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>8PK790</vendorCode>
+      <param name="Артикул">8PK790</param>
+    </offer>
+    <offer id="2891756109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/patrubok-5</url>
+      <name>Патрубок AS0604200SS Фитинг(М16)-Фитинг(М16)</name>
+      <price>862</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/patrubok_as0604200ss_fitingm16-fitingm16_4.jpg</picture>
+      <description>Патрубок AS0604200SS Фитинг(М16)-Фитинг(М16), арт. AS0604200SS. Патрубок в двигательной установке подводит рабочую среду и герметично соединяет детали системы. Фитинги М16 на обоих концах. Применяется в двигательной установке бульдозера Shantui SD32. Заменяйте при трещинах и подтёках. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>AS0604200SS</vendorCode>
+      <param name="Артикул">AS0604200SS</param>
+    </offer>
+    <offer id="2891756509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/voltmetr-2</url>
+      <name>Вольтметр murphy D2140-03220</name>
+      <price>2276</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/voltmetr_d2140-03220_murphy_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/voltmetr_d2140-03220_murphy_1.jpg</picture>
+      <description>Вольтметр murphy, арт. D2140-03220. Вольтметр показывает напряжение бортовой сети и помогает следить за зарядом. Применяется в кабине бульдозера Shantui SD32. Замена вышедшего из строя прибора возвращает контроль над электросистемой. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>D2140-03220</vendorCode>
+      <param name="Артикул">D2140-03220</param>
+    </offer>
+    <offer id="2891756709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/zamok-zazhiganiya-2</url>
+      <name>Замок зажигания D2500-00000</name>
+      <price>1313</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/zamok_zazhiganiya_d2500-00000_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zamok_zazhiganiya_d2500-00000_2.jpg</picture>
+      <description>Замок зажигания, арт. D2500-00000. Замок зажигания включает питание и запускает двигатель. Применяется в кабине бульдозера Shantui SD32. Замена изношенного замка возвращает уверенный запуск. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>D2500-00000</vendorCode>
+      <param name="Артикул">D2500-00000</param>
+    </offer>
+    <offer id="2891756909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/forsunka-3</url>
+      <name>Форсунка D6114</name>
+      <price>2000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587109</categoryId>
+      <picture>https://stalbiznes.ru/d/forsunka_d6114_d9-220_kbal-p021c_d28-001-41_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/forsunka_d6114_d9-220_kbal-p021c_d28-001-41_1.jpg</picture>
+      <description>Форсунка, арт. D6114/D9-220/KBAL-P021C/D28-001-41. Агрегат или деталь двигателя и силовой установки обеспечивает стабильную работу машины. Устанавливается в двигательные установки SHANGCHAI SC9D220G2B1 С6114 D9-220. Хороший выбор для ремонта с расчётом на долгий ресурс. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>D6114/D9-220/KBAL-P021C/D28-001-41</vendorCode>
+      <param name="Артикул">D6114/D9-220/KBAL-P021C/D28-001-41</param>
+    </offer>
+    <offer id="2891757309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-sharikovyj-9</url>
+      <name>Подшипник шариковый GB276-6310</name>
+      <price>729</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_gb276-6310_06030-06310_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_gb276-6310_06030-06310_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_gb276-6310_06030-06310_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_gb276-6310_06030-06310_1.jpg</picture>
+      <description>Подшипник шариковый, арт. GB276-6310/06030-06310. Шариковый подшипник в двигательной установке обеспечивает плавное вращение и снижает трение. Применяется в двигательной установке бульдозера Shantui SD32. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>GB276-6310/06030-06310</vendorCode>
+      <param name="Артикул">GB276-6310/06030-06310</param>
+    </offer>
+    <offer id="2891757509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/koronka-skalnaya-cat330-345-365-case-cx460-2</url>
+      <name>Коронка скальная Cat330/345/365 (CASE CX460) J550 1U3552RC / LC550RC</name>
+      <price>6635</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/koronka_skalnaya_cat330_345_365_case_cx460_j550_9w8552rc_9n4552_1u3552rc_lc550rc_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_skalnaya_cat330_345_365_case_cx460_j550_9w8552rc_9n4552_1u3552rc_lc550rc_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_skalnaya_cat330_345_365_case_cx460_j550_9w8552rc_9n4552_1u3552rc_lc550rc_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_skalnaya_cat330_345_365_case_cx460_j550_9w8552rc_9n4552_1u3552rc_lc550rc_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_skalnaya_cat330_345_365_case_cx460_j550_9w8552rc_9n4552_1u3552rc_lc550rc_1.jpg</picture>
+      <description>Коронка скальная Cat330/345/365 (CASE CX460), арт. J550/9W8552RC/9N4552/1U3552RC/LC550RC. Рабочий элемент принимает на себя износ при резании и копании грунта. Устанавливается в узлы и агрегаты рабочего оборудования. Свежие режущие элементы повышают производительность и снижают расход топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>J550/9W8552RC/9N4552/1U3552RC/LC550RC</vendorCode>
+      <param name="Артикул">J550/9W8552RC/9N4552/1U3552RC/LC550RC</param>
+    </offer>
+    <offer id="2891757709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/koronka-10</url>
+      <name>Коронка DX340 K1005018</name>
+      <price>3090</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/koronka_k1005018_230111-00023_713-00032_dx340_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_k1005018_230111-00023_713-00032_dx340_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_k1005018_230111-00023_713-00032_dx340_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_k1005018_230111-00023_713-00032_dx340_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_k1005018_230111-00023_713-00032_dx340_11.jpg</picture>
+      <description>Коронка DX340, арт. K1005018/230111-00023/713-00032. Деталь, которая определяет эффективность навесного оборудования. Устанавливается в узлы и агрегаты рабочего оборудования. Рекомендуем менять комплектом для равномерного износа. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>K1005018/230111-00023/713-00032</vendorCode>
+      <param name="Артикул">K1005018/230111-00023/713-00032</param>
+    </offer>
+    <offer id="2891757909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-17</url>
+      <name>Фильтр воздушный K3250</name>
+      <price>2231</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/k3250_13349-910306_a0406774_dz9118190230-x_filtr_vozdushnyj_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/k3250_13349-910306_a0406774_dz9118190230-x_filtr_vozdushnyj_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/k3250_13349-910306_a0406774_dz9118190230-x_filtr_vozdushnyj_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/k3250_13349-910306_a0406774_dz9118190230-x_filtr_vozdushnyj_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/k3250_13349-910306_a0406774_dz9118190230-x_filtr_vozdushnyj_4.jpg</picture>
+      <description>Фильтр воздушный, арт. K3250. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в двигательные установки. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>K3250</vendorCode>
+      <param name="Артикул">K3250</param>
+    </offer>
+    <offer id="2891758109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-ruchnoj-podkachki-topliva-wd10-tnnd-1</url>
+      <name>Насос ручной подкачки топлива WD10 ТННД 2206-502B</name>
+      <price>1700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/wd10_tnnd_spa-h_2206-502b_1702_f1168_612600082504_vyhody_m14h15_posadochnoe_35h55mm_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/wd10_tnnd_spa-h_2206-502b_1702_f1168_612600082504_vyhody_m14h15_posadochnoe_35h55mm_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/wd10_tnnd_spa-h_2206-502b_1702_f1168_612600082504_vyhody_m14h15_posadochnoe_35h55mm_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/wd10_tnnd_spa-h_2206-502b_1702_f1168_612600082504_vyhody_m14h15_posadochnoe_35h55mm_3.jpg</picture>
+      <description>Насос ручной подкачки топлива WD10 ТННД, арт. SPA/H 2206-502B 1702 F1168/612600082504. Надёжный агрегат рассчитан на длительную работу под нагрузкой. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Хороший способ вернуть технике производительность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>SPA/H 2206-502B 1702 F1168/612600082504</vendorCode>
+      <param name="Артикул">SPA/H 2206-502B 1702 F1168/612600082504</param>
+    </offer>
+    <offer id="2891758309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-maslyanyj-15</url>
+      <name>Фильтр масляный ST10768</name>
+      <price>919</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585309</categoryId>
+      <picture>https://stalbiznes.ru/d/st10768_lf16110_c1316_p502364_15607-2190_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st10768_lf16110_c1316_p502364_15607-2190_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st10768_lf16110_c1316_p502364_15607-2190_4.jpg</picture>
+      <description>Фильтр масляный, арт. ST10768/LF16110/C1316/P502364/15607-2190. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические агрегаты и двигательные установки. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST10768/LF16110/C1316/P502364/15607-2190</vendorCode>
+      <param name="Артикул">ST10768/LF16110/C1316/P502364/15607-2190</param>
+    </offer>
+    <offer id="2891758509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-26</url>
+      <name>Фильтр топливный ST20474</name>
+      <price>1008</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/st20474_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st20474_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st20474_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st20474_4.jpg</picture>
+      <description>Фильтр топливный, арт. ST20474. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в топливные системы двигательных установок. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST20474</vendorCode>
+      <param name="Артикул">ST20474</param>
+    </offer>
+    <offer id="2891758709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-9</url>
+      <name>Фильтр гидравлический ST30849</name>
+      <price>4315</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/st30849_h2725_sfh2124_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st30849_h2725_sfh2124_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st30849_h2725_sfh2124_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st30849_h2725_sfh2124_5.jpg</picture>
+      <description>Фильтр гидравлический, арт. ST30849/H2725/SFH2124. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические узлы и агрегаты. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST30849/H2725/SFH2124</vendorCode>
+      <param name="Артикул">ST30849/H2725/SFH2124</param>
+    </offer>
+    <offer id="2891758909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-80-100-12-2</url>
+      <name>Сальник 80*100*12 W041401461</name>
+      <price>250</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_80x100x12_w041401461_53500007_zl50g2-11000-2_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_80x100x12_w041401461_53500007_zl50g2-11000-2_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_80x100x12_w041401461_53500007_zl50g2-11000-2_3.jpg</picture>
+      <description>Сальник 80*100*12, арт. W041401461/53500007/ZL50G2-11000-2. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W041401461/53500007/ZL50G2-11000-2</vendorCode>
+      <param name="Артикул">W041401461/53500007/ZL50G2-11000-2</param>
+    </offer>
+    <offer id="2891759109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-regulirovochnaya-6</url>
+      <name>Шайба регулировочная Z420020080</name>
+      <price>304</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_regulirovochnaya_z420020080_4314607_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_regulirovochnaya_z420020080_4314607_1.jpg</picture>
+      <description>Шайба регулировочная, арт. Z420020080/4314607. Прочный крепёж рассчитан на высокие нагрузки спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Правильный крепёж помогает избежать самораскручивания и поломок. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>Z420020080/4314607</vendorCode>
+      <param name="Артикул">Z420020080/4314607</param>
+    </offer>
+    <offer id="2891759509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/steklo-perednee-2</url>
+      <name>Стекло переднее Z5B71011100</name>
+      <price>7720</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/steklo_perednee_z5b71011100_5216707_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_perednee_z5b71011100_5216707_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_perednee_z5b71011100_5216707_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_perednee_z5b71011100_5216707_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_perednee_z5b71011100_5216707_1.jpg</picture>
+      <description>Стекло переднее, арт. Z5B71011100/5216707. Комфортная кабина помогает оператору работать внимательно всю смену. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Меньше усталости оператора и выше безопасность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>Z5B71011100/5216707</vendorCode>
+      <param name="Артикул">Z5B71011100/5216707</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865044509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nakladka-protektor-ryhlitelya</url>
+      <name>Накладка (Протектор рыхлителя) 195-78-21320</name>
+      <price>4867</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/nakladka_protektor_ryhlitelya_195-78-21320_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nakladka_protektor_ryhlitelya_195-78-21320_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nakladka_protektor_ryhlitelya_195-78-21320_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nakladka_protektor_ryhlitelya_195-78-21320_1.jpg</picture>
+      <description>Накладка (Протектор рыхлителя), арт. 195-78-21320. Накладка защищает деталь рыхлителя от износа. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Замена изношенной накладки сохраняет основную деталь. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>195-78-21320</vendorCode>
+      <param name="Артикул">195-78-21320</param>
+    </offer>
+    <offer id="2865044709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nozh-bokovoj-levyj</url>
+      <name>Нож боковой левый 144-70-11251</name>
+      <price>2730</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/nozh_bokovoj_levyj_sd16_144-70-11251_16y-81-00002_144-70-11250_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nozh_bokovoj_levyj_sd16_144-70-11251_16y-81-00002_144-70-11250_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nozh_bokovoj_levyj_sd16_144-70-11251_16y-81-00002_144-70-11250_1.jpg</picture>
+      <description>Нож боковой левый, арт. 144-70-11251/16Y-81-00002/144-70-11250. Боковой нож отвала принимает основную нагрузку при работе с грунтом и защищает отвал от износа. Применяется в узлах отвала бульдозера Shantui SD16. Вовремя замените изношенный нож, чтобы не повредить сам отвал. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>144-70-11251/16Y-81-00002/144-70-11250</vendorCode>
+      <param name="Артикул">144-70-11251/16Y-81-00002/144-70-11250</param>
+    </offer>
+    <offer id="2865044909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nozh-bokovoj-levyj-premium-stal-27-mnb</url>
+      <name>Нож боковой левый 144-70-11251 (премиум сталь)</name>
+      <price>2990</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/nozh_bokovoj_levyj_premium_stal_27_mnb_144-70-11251_16y-81-00002_144-70-11250_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nozh_bokovoj_levyj_premium_stal_27_mnb_144-70-11251_16y-81-00002_144-70-11250_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nozh_bokovoj_levyj_premium_stal_27_mnb_144-70-11251_16y-81-00002_144-70-11250_1.jpg</picture>
+      <description>Нож боковой левый, арт. 144-70-11251/16Y-81-00002/144-70-11250. Боковой нож отвала принимает основную нагрузку при работе с грунтом и защищает отвал от износа. Исполнение: премиум сталь, премиум сталь. Применяется в узлах отвала бульдозера Shantui SD16. Вовремя замените изношенный нож, чтобы не повредить сам отвал. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>144-70-11251/16Y-81-00002/144-70-11250 (премиум сталь)</vendorCode>
+      <param name="Артикул">144-70-11251/16Y-81-00002/144-70-11250 (премиум сталь)</param>
+    </offer>
+    <offer id="2865045109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nozh-bokovoj-levyj-usilennyj</url>
+      <name>Нож боковой левый 175-71-22272</name>
+      <price>5720</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/nozh_bokovoj_levyj_sd32_175-71-22272_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nozh_bokovoj_levyj_sd32_175-71-22272_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nozh_bokovoj_levyj_sd32_175-71-22272_1.jpg</picture>
+      <description>Нож боковой левый, арт. 175-71-22272. Боковой нож отвала принимает основную нагрузку при работе с грунтом и защищает отвал от износа. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Вовремя замените изношенный нож, чтобы не повредить сам отвал. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-71-22272</vendorCode>
+      <param name="Артикул">175-71-22272</param>
+    </offer>
+    <offer id="2865045309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nozh-bokovoj-pravyj</url>
+      <name>Нож боковой правый 144-70-11261</name>
+      <price>2730</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/nozh_bokovoj_pravyj_sd16_144-70-11261_16y-81-00003_144-70-11260_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nozh_bokovoj_pravyj_sd16_144-70-11261_16y-81-00003_144-70-11260_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nozh_bokovoj_pravyj_sd16_144-70-11261_16y-81-00003_144-70-11260_3.jpg</picture>
+      <description>Нож боковой правый, арт. 144-70-11261/16Y-81-00003/144-70-11260. Боковой нож отвала принимает основную нагрузку при работе с грунтом и защищает отвал от износа. Применяется в узлах отвала бульдозера Shantui SD16. Вовремя замените изношенный нож, чтобы не повредить сам отвал. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>144-70-11261/16Y-81-00003/144-70-11260</vendorCode>
+      <param name="Артикул">144-70-11261/16Y-81-00003/144-70-11260</param>
+    </offer>
+    <offer id="2865046909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec</url>
+      <name>Палец 04020-01024</name>
+      <price>73</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/04020-01024_palec_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/04020-01024_palec_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/04020-01024_palec_1.jpg</picture>
+      <description>Палец, арт. 04020-01024. Палец в ходовой части образует шарнирное соединение и воспринимает ударные нагрузки. Применяется в ходовой части бульдозера Shantui SD32. Замена изношенного пальца убирает люфт. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>04020-01024</vendorCode>
+      <param name="Артикул">04020-01024</param>
+    </offer>
+    <offer id="2865047109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-shtift</url>
+      <name>Палец (штифт) 195-71-11520</name>
+      <price>541</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_shtift_195-71-11520_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_shtift_195-71-11520_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_shtift_195-71-11520_5.jpg</picture>
+      <description>Палец (штифт), арт. 195-71-11520. Палец в узлах отвала и рыхлителя образует шарнирное соединение и воспринимает ударные нагрузки. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Замена изношенного пальца убирает люфт. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>195-71-11520</vendorCode>
+      <param name="Артикул">195-71-11520</param>
+    </offer>
+    <offer id="2865047309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-16l-80-00008</url>
+      <name>Палец 16L-80-00008 14Y-82-00003</name>
+      <price>1400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_16l-80-00008_14y-82-00003_16y-80-00004_3_203140.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_16l-80-00008_14y-82-00003_16y-80-00004_1_021171.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_16l-80-00008_14y-82-00003_16y-80-00004_4_758624.jpg</picture>
+      <description>Палец 16L-80-00008, арт. 14Y-82-00003/16Y-80-00004/16L-80-00008. Палец в узлах отвала и рыхлителя образует шарнирное соединение и воспринимает ударные нагрузки. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Замена изношенного пальца убирает люфт. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>14Y-82-00003/16Y-80-00004/16L-80-00008</vendorCode>
+      <param name="Артикул">14Y-82-00003/16Y-80-00004/16L-80-00008</param>
+    </offer>
+    <offer id="2865047509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-gidrocilindra</url>
+      <name>Палец гидроцилиндра 175-71-11351</name>
+      <price>2453</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_gidrocilindra_175-71-11351_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_gidrocilindra_175-71-11351_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_gidrocilindra_175-71-11351_1.jpg</picture>
+      <description>Палец гидроцилиндра, арт. 175-71-11351. Палец в узлах отвала и рыхлителя образует шарнирное соединение и воспринимает ударные нагрузки. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Замена изношенного пальца убирает люфт. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-71-11351</vendorCode>
+      <param name="Артикул">175-71-11351</param>
+    </offer>
+    <offer id="2865047709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/plastina</url>
+      <name>Пластина 04081-05512</name>
+      <price>60</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/plastina_04081-05512_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_04081-05512_1.jpg</picture>
+      <description>Пластина, арт. 04081-05512. Пластина в гидротрансформаторе и коробке передач фиксирует детали узла и не даёт им смещаться. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Деформированную пластину лучше заменить при разборке. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>04081-05512</vendorCode>
+      <param name="Артикул">04081-05512</param>
+    </offer>
+    <offer id="2865047909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/soedinenie-sharnirnoe-krestovina</url>
+      <name>Соединение шарнирное/крестовина 154-71-22261</name>
+      <price>10478</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/soedinenie_sharnirnoe_krestovina_154-71-22261_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/soedinenie_sharnirnoe_krestovina_154-71-22261_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/soedinenie_sharnirnoe_krestovina_154-71-22261_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/soedinenie_sharnirnoe_krestovina_154-71-22261_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/soedinenie_sharnirnoe_krestovina_154-71-22261_5.jpg</picture>
+      <description>Соединение шарнирное/крестовина, арт. 154-71-22261. Шарнирное соединение допускает качание отвала и воспринимает нагрузку. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Замена износившегося шарнира убирает люфт. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-71-22261</vendorCode>
+      <param name="Артикул">154-71-22261</param>
+    </offer>
+    <offer id="2865048309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/capfa-opora</url>
+      <name>Цапфа/опора 175-70-23133</name>
+      <price>17180</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/175-70-23133_capfa_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-70-23133_capfa_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-70-23133_capfa_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-70-23133_capfa_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-70-23133_capfa_6.jpg</picture>
+      <description>Цапфа/опора, арт. 175-70-23133. Цапфа — шарнирная ось, на которой качается отвал. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Износ цапфы даёт люфт отвала, замена возвращает точность работы. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-70-23133</vendorCode>
+      <param name="Артикул">175-70-23133</param>
+    </offer>
+    <offer id="2865048709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-3s1349-m27</url>
+      <name>Шайба (3S1349) M27 01643-32780</name>
+      <price>40</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_3s1349_m27_01643-32780_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_3s1349_m27_01643-32780_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_3s1349_m27_01643-32780_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_3s1349_m27_01643-32780_1.jpg</picture>
+      <description>Шайба (3S1349) M27, арт. 01643-32780. Крепёж в узлах отвала и рыхлителя надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>01643-32780</vendorCode>
+      <param name="Артикул">01643-32780</param>
+    </offer>
+    <offer id="2865048909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/sharnir-sharovyj-g-c</url>
+      <name>Шарнир шаровый Г/Ц 07137-04006</name>
+      <price>2447</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/sharnir_sharovyj_gc_07137-04006_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/sharnir_sharovyj_gc_07137-04006_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/sharnir_sharovyj_gc_07137-04006_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/sharnir_sharovyj_gc_07137-04006_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/sharnir_sharovyj_gc_07137-04006_6.jpg</picture>
+      <description>Шарнир шаровый Г/Ц, арт. 07137-04006. Шаровой шарнир соединяет гидроцилиндр с отвалом и допускает качание. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Замена изношенного шарнира убирает люфт цилиндра. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>07137-04006</vendorCode>
+      <param name="Артикул">07137-04006</param>
+    </offer>
+    <offer id="2865049109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shlang-perekosa-otvala</url>
+      <name>РВД перекоса отвала 07113-00317 Фитинг(М18х1,5)-Фитинг(М18х1,5)</name>
+      <price>1055</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/rvd_perekosa_otvala_07113-00317_fitingm18h15-fitingm18h15_3.jpg</picture>
+      <description>РВД перекоса отвала 07113-00317 Фитинг(М18х1,5)-Фитинг(М18х1,5), арт. 07113-00317. РВД передаёт рабочую жидкость под высоким давлением и устойчив к вибрациям. Фитинги М18х1,5 на обоих концах. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Заменяйте при потливости и трещинах, чтобы не допустить прорыва и потери масла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>07113-00317</vendorCode>
+      <param name="Артикул">07113-00317</param>
+    </offer>
+    <offer id="2865049509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-m20-45-2-5</url>
+      <name>Болт M20*45*2.5 01010-52045</name>
+      <price>70</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/01010-52045_01010-32045_bolt_m20x45x2_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-52045_01010-32045_bolt_m20x45x2_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-52045_01010-32045_bolt_m20x45x2_5.jpg</picture>
+      <description>Болт M20*45*2.5, арт. 01010-52045/01010-32045/7X2562. Крепёж в системе управления рабочим оборудованием надёжно фиксирует детали и не ослабевает при вибрациях. Размер М20х45. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>01010-52045/01010-32045/7X2562</vendorCode>
+      <param name="Артикул">01010-52045/01010-32045/7X2562</param>
+    </offer>
+    <offer id="2865049709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-m20x50x2-5</url>
+      <name>Болт M20x50x2.5 01010-32050</name>
+      <price>100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/01010-32050_01010-52050_bolt_m20x50x2_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-32050_01010-52050_bolt_m20x50x2_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-32050_01010-52050_bolt_m20x50x2_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-32050_01010-52050_bolt_m20x50x2_1.jpg</picture>
+      <description>Болт M20x50x2.5, арт. 01010-32050/01010-52050. Крепёж в системе управления рабочим оборудованием надёжно фиксирует детали и не ослабевает при вибрациях. Размер М20х50. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>01010-32050/01010-52050</vendorCode>
+      <param name="Артикул">01010-32050/01010-52050</param>
+    </offer>
+    <offer id="2865049909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-m39-3-90</url>
+      <name>Болт M39*3*90 01018-33990</name>
+      <price>610</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/bolt_m39x3x90_01018-33990_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_m39x3x90_01018-33990_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_m39x3x90_01018-33990_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_m39x3x90_01018-33990_4.jpg</picture>
+      <description>Болт M39*3*90, арт. 01018-33990. Крепёж в системе управления рабочим оборудованием надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>01018-33990</vendorCode>
+      <param name="Артикул">01018-33990</param>
+    </offer>
+    <offer id="2865050509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-gajka-nozha</url>
+      <name>Болт+гайка бокового ножа 175-71-11463</name>
+      <price>134</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/boltgajka_bokovogo_nozha_175-71-22282_175-71-22272_175-71-11463_175-71-11530_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_bokovogo_nozha_175-71-22282_175-71-22272_175-71-11463_175-71-11530_13.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_bokovogo_nozha_175-71-22282_175-71-22272_175-71-11463_175-71-11530_12.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_bokovogo_nozha_175-71-22282_175-71-22272_175-71-11463_175-71-11530_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_bokovogo_nozha_175-71-22282_175-71-22272_175-71-11463_175-71-11530_7.jpg</picture>
+      <description>Болт+гайка бокового ножа, арт. 175-71-11463/175-71-11530. Болт с гайкой крепят нож к отвалу и выдерживают ударные нагрузки. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Меняйте крепёж комплектом при замене ножей: ослабшие болты разбивают отверстия. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-71-11463/175-71-11530</vendorCode>
+      <param name="Артикул">175-71-11463/175-71-11530</param>
+    </offer>
+    <offer id="2865050709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-gajka-nozha-sd32</url>
+      <name>Болт+гайка центрального ножа SD32 175-71-11454+175-71-11530</name>
+      <price>121</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/boltgajka_centralnogo_nozha_sd32_175-70-26310_175-71-11454175-71-11530_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_centralnogo_nozha_sd32_175-70-26310_175-71-11454175-71-11530_21.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_centralnogo_nozha_sd32_175-70-26310_175-71-11454175-71-11530_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_centralnogo_nozha_sd32_175-70-26310_175-71-11454175-71-11530_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_centralnogo_nozha_sd32_175-70-26310_175-71-11454175-71-11530_7.jpg</picture>
+      <description>Болт+гайка центрального ножа SD32, арт. 175-71-11454+175-71-11530. Болт с гайкой крепят нож к отвалу и выдерживают ударные нагрузки. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Меняйте крепёж комплектом при замене ножей: ослабшие болты разбивают отверстия. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-71-11454+175-71-11530</vendorCode>
+      <param name="Артикул">175-71-11454+175-71-11530</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

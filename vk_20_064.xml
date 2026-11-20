@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346582309">Запчасти для автогрейдеров</category>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865412109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-shsl-35</url>
+      <name>Подшипник ШСЛ 35 GE35ES</name>
+      <price>570</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582309</categoryId>
+      <picture>https://stalbiznes.ru/d/ge35es_podshipnik_shsl_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ge35es_podshipnik_shsl_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ge35es_podshipnik_shsl_1.jpg</picture>
+      <description>Подшипник ШСЛ 35, арт. GE35ES. Надёжный подшипник выдерживает радиальные и осевые нагрузки. Устанавливается в узлы и агрегаты Автогрейдеров XCMG. Качественный подшипник продлевает ресурс редукторов, мостов и ступиц. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>GE35ES</vendorCode>
+      <param name="Артикул">GE35ES</param>
+    </offer>
+    <offer id="2865412509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-vedushchij-gtr-lg-953f</url>
+      <name>Вал ведущий ГТР LG-953F 4110002525005</name>
+      <price>6767</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582109</categoryId>
+      <picture>https://stalbiznes.ru/d/val_vedushchij_gtr_lg-953f_4110002525005_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_vedushchij_gtr_lg-953f_4110002525005_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_vedushchij_gtr_lg-953f_4110002525005_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_vedushchij_gtr_lg-953f_4110002525005_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_vedushchij_gtr_lg-953f_4110002525005_4.jpg</picture>
+      <description>Вал ведущий ГТР LG-953F, арт. 4110002525005. Прочная конструкция рассчитана на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты Автогрейдеров XCMG. Замена изношенных деталей предотвращает дорогой ремонт агрегата. Доставка до терминала любой удобной транспортной компании в Благовещенске. Поможем подобрать деталь по артикулу.</description>
+      <vendorCode>4110002525005/</vendorCode>
+      <param name="Артикул">4110002525005/</param>
+    </offer>
+    <offer id="2865412709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-kpp-shesternya-solnechnaya-17-22-shl</url>
+      <name>Вал КПП (шестерня солнечная 17*22 шл) 4110000184080</name>
+      <price>4109</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582109</categoryId>
+      <picture>https://stalbiznes.ru/d/val_kpp_shesternya_solnechnaya_17h22_shl_4110000184080_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_kpp_shesternya_solnechnaya_17h22_shl_4110000184080_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_kpp_shesternya_solnechnaya_17h22_shl_4110000184080_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_kpp_shesternya_solnechnaya_17h22_shl_4110000184080_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_kpp_shesternya_solnechnaya_17h22_shl_4110000184080_5.jpg</picture>
+      <description>Вал КПП (шестерня солнечная 17*22 шл), арт. 4110000184080. Прочная конструкция рассчитана на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты Автогрейдеров XCMG. Хороший выбор для ремонта трансмиссии с расчётом на долгий ресурс. Доставим до терминала любой удобной вам транспортной компании в Благовещенске. Подскажем по совместимости.</description>
+      <vendorCode>4110000184080/</vendorCode>
+      <param name="Артикул">4110000184080/</param>
+    </offer>
+    <offer id="2865413509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vodilo-kpp-blok-satellitov</url>
+      <name>Водило КПП (блок сателлитов) 4110000184190</name>
+      <price>23634</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vodilo_kpp_blok_satellitov_4110000184190_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vodilo_kpp_blok_satellitov_4110000184190_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vodilo_kpp_blok_satellitov_4110000184190_13.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vodilo_kpp_blok_satellitov_4110000184190_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vodilo_kpp_blok_satellitov_4110000184190_1.jpg</picture>
+      <description>Водило КПП (блок сателлитов), арт. 4110000184190. Точная обработка обеспечивает правильное зацепление и плавный ход. Устанавливается в узлы и агрегаты Автогрейдеров XCMG. Хороший выбор для ремонта трансмиссии с расчётом на долгий ресурс. Доставляем в Благовещенске до терминала любой удобной вам транспортной компании. Подбор по артикулу.</description>
+      <vendorCode>4110000184190/</vendorCode>
+      <param name="Артикул">4110000184190/</param>
+    </offer>
+    <offer id="2865414109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/krestovina-kardana-sdlg-953l-42-118</url>
+      <name>Крестовина кардана SDLG 953L (39*118) W42118P</name>
+      <price>1280</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582109</categoryId>
+      <picture>https://stalbiznes.ru/d/krestovina_kardana_sdlg_953l_39x118_w42118p_2050900027001_eq140-2_2908000102007_860113861_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/krestovina_kardana_sdlg_953l_39x118_w42118p_2050900027001_eq140-2_2908000102007_860113861_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/krestovina_kardana_sdlg_953l_39x118_w42118p_2050900027001_eq140-2_2908000102007_860113861_1.jpg</picture>
+      <description>Крестовина кардана SDLG 953L (39*118), арт. W42118P/2050900027001/EQ140-2/2908000102007/860113861. Деталь трансмиссии передаёт крутящий момент и выдерживает высокие нагрузки. Устанавливается в узлы и агрегаты Автогрейдеров XCMG. Хороший выбор для ремонта трансмиссии с расчётом на долгий ресурс. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>W42118P/2050900027001/EQ140-2/2908000102007/860113861</vendorCode>
+      <param name="Артикул">W42118P/2050900027001/EQ140-2/2908000102007/860113861</param>
+    </offer>
+    <offer id="2865414509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-kpp</url>
+      <name>Ремкомплект КПП Полный 2905001131001</name>
+      <price>4926</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582109</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_kpp_2905001131001_2_987809.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_kpp_2905001131001_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_kpp_2905001131001_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_kpp_2905001131001_3.jpg</picture>
+      <description>Ремкомплект КПП Полный, арт. 2905001131001. Уплотнение удерживает смазку внутри узла и защищает от грязи и влаги. Устанавливается в узлы и агрегаты Автогрейдеров XCMG. Недорогая позиция, которая спасает дорогостоящие агрегаты. Организуем доставку до терминала любой удобной ТК в Благовещенске. Оформите заказ или позвоните менеджеру.</description>
+      <vendorCode>2905001131001/</vendorCode>
+      <param name="Артикул">2905001131001/</param>
+    </offer>
+    <offer id="2865414709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-70-95-12</url>
+      <name>Сальник (70*95*12) 4030000768</name>
+      <price>190</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582109</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_70h95h12_4030000768_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_70h95h12_4030000768_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_70h95h12_4030000768_1.jpg</picture>
+      <description>Сальник (70*95*12), арт. 4030000768. Уплотнение удерживает смазку внутри узла и защищает от грязи и влаги. Устанавливается в узлы и агрегаты Автогрейдеров XCMG. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>4030000768</vendorCode>
+      <param name="Артикул">4030000768</param>
+    </offer>
+    <offer id="2865414909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-75-100-12</url>
+      <name>Сальник 75*100*12</name>
+      <price>156</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582109</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_75x100x12_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_75x100x12_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_75x100x12_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_75x100x12_2.jpg</picture>
+      <description>Сальник, арт. 75*100*12. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в узлы и агрегаты Автогрейдеров XCMG. Недорогая позиция, которая спасает дорогостоящие агрегаты. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>75*100*12</vendorCode>
+      <param name="Артикул">75*100*12</param>
+    </offer>
+    <offer id="2865415109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-80-120-12</url>
+      <name>Сальник 80*120*12</name>
+      <price>400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582109</categoryId>
+      <picture>https://stalbiznes.ru/d/80x120x12_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/80x120x12_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/80x120x12_2.jpg</picture>
+      <description>Сальник, арт. 80*120*12. Уплотнение удерживает смазку внутри узла и защищает от грязи и влаги. Устанавливается в узлы и агрегаты Автогрейдеров XCMG. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>80*120*12</vendorCode>
+      <param name="Артикул">80*120*12</param>
+    </offer>
+    <offer id="2865415309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-pd70-95-10</url>
+      <name>Сальник PD70*95*10 GB13871-92</name>
+      <price>230</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582109</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_pd70x95x10_gb13871-92_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_pd70x95x10_gb13871-92_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_pd70x95x10_gb13871-92_3.jpg</picture>
+      <description>Сальник PD70*95*10, арт. GB13871-92. Уплотнение удерживает смазку внутри узла и защищает от грязи и влаги. Устанавливается в узлы и агрегаты Автогрейдеров XCMG. Хорошо иметь в запасе для плановых ремонтов. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>GB13871-92</vendorCode>
+      <param name="Артикул">GB13871-92</param>
+    </offer>
+    <offer id="2865415909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/turbina-gtr-lg-953f</url>
+      <name>Турбина ГТР LG-953F 4110003131001</name>
+      <price>19828</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582109</categoryId>
+      <picture>https://stalbiznes.ru/d/turbina_gtr_lg-953f_4110003131001_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbina_gtr_lg-953f_4110003131001_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbina_gtr_lg-953f_4110003131001_4.jpg</picture>
+      <description>Турбина ГТР LG-953F, арт. 4110003131001. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в узлы и агрегаты Автогрейдеров XCMG. Хороший выбор для ремонта и ТО. Организуем доставку до терминала любой удобной ТК в Благовещенске. Оформите заказ или позвоните менеджеру.</description>
+      <vendorCode>4110003131001/</vendorCode>
+      <param name="Артикул">4110003131001/</param>
+    </offer>
+    <offer id="2865416309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-vencovaya-kpp-60-zub</url>
+      <name>Шестерня венцовая КПП (60 зуб) 4110000184084</name>
+      <price>8881</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582109</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_vencovaya_kpp_60_zub_4110000184084_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_vencovaya_kpp_60_zub_4110000184084_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_vencovaya_kpp_60_zub_4110000184084_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_vencovaya_kpp_60_zub_4110000184084_1.jpg</picture>
+      <description>Шестерня венцовая КПП (60 зуб), арт. 4110000184084. Рабочий элемент принимает на себя износ при резании и копании грунта. Устанавливается в узлы и агрегаты Автогрейдеров XCMG. Рекомендуем менять комплектом для равномерного износа. Организуем доставку до терминала любой удобной ТК в Благовещенске. Оформите заказ или позвоните менеджеру.</description>
+      <vendorCode>4110000184084/</vendorCode>
+      <param name="Артикул">4110000184084/</param>
+    </offer>
+    <offer id="2865417109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rvd-ds2096029</url>
+      <name>РВД DS2096029</name>
+      <price>14196</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/rvd_ds2096029.jpg</picture>
+      <description>РВД DS2096029. Гибкий и прочный рукав выдерживает пиковые нагрузки гидравлики. Устанавливается в узлы и агрегаты спецтехники. Замените при потливости или трещинах, чтобы не допустить прорыва и потери масла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>DS2096029</vendorCode>
+      <param name="Артикул">DS2096029</param>
+    </offer>
+    <offer id="2865417309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/glavnaya-peredacha-17-28</url>
+      <name>Главная передача (17/28) DZ9114320689</name>
+      <price>39390</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/glavnaya_peredacha_17h28_dz9114320689_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/glavnaya_peredacha_17h28_dz9114320689_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/glavnaya_peredacha_17h28_dz9114320689_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/glavnaya_peredacha_17h28_dz9114320689_13.jpg</picture>
+      <picture>https://stalbiznes.ru/d/glavnaya_peredacha_17h28_dz9114320689_11.jpg</picture>
+      <description>Главная передача (17/28), арт. DZ9114320689. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в узлы и агрегаты спецтехники. Своевременная замена снижает риск простоя и дорогого ремонта. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>DZ9114320689</vendorCode>
+      <param name="Артикул">DZ9114320689</param>
+    </offer>
+    <offer id="2865420109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/fara-1</url>
+      <name>Фара D2401-07001</name>
+      <price>818</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/fara_d2401-07001_d2401-07000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_d2401-07001_d2401-07000_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_d2401-07001_d2401-07000_1.jpg</picture>
+      <description>Фара, арт. D2401-07001/D2401-07000. Фара освещает рабочую зону и повышает безопасность работы в темноте. Применяется в кабине бульдозера Shantui SD32. Замена повреждённой фары возвращает освещение рабочей зоны. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>D2401-07001/D2401-07000</vendorCode>
+      <param name="Артикул">D2401-07001/D2401-07000</param>
+    </offer>
+    <offer id="2865420509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-1</url>
+      <name>Болт 175-61-15130</name>
+      <price>890</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/bolt_175-61-15130_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_175-61-15130_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_175-61-15130_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_175-61-15130_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_175-61-15130_6.jpg</picture>
+      <description>Болт, арт. 175-61-15130. Крепёж в узлах отвала и рыхлителя надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-61-15130</vendorCode>
+      <param name="Артикул">175-61-15130</param>
+    </offer>
+    <offer id="2865420709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bugel-1</url>
+      <name>Бугель 175-30-31540</name>
+      <price>8009</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/bugel_175-30-31540_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bugel_175-30-31540_3.jpg</picture>
+      <description>Бугель, арт. 175-30-31540. Бугель удерживает толкающий брус и воспринимает усилие отвала при работе. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Замена изношенного бугеля убирает люфт отвала. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-30-31540</vendorCode>
+      <param name="Артикул">175-30-31540</param>
+    </offer>
+    <offer id="2865421109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-1</url>
+      <name>Палец 154-78-14182</name>
+      <price>6279</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_154-78-14182_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_154-78-14182_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_154-78-14182_4.jpg</picture>
+      <description>Палец, арт. 154-78-14182. Палец в узлах отвала и рыхлителя образует шарнирное соединение и воспринимает ударные нагрузки. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Замена изношенного пальца убирает люфт. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-78-14182</vendorCode>
+      <param name="Артикул">154-78-14182</param>
+    </offer>
+    <offer id="2865421309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-2</url>
+      <name>Палец 175-71-21221</name>
+      <price>2839</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_175-71-21221_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_175-71-21221_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_175-71-21221_4.jpg</picture>
+      <description>Палец, арт. 175-71-21221. Палец в узлах отвала и рыхлителя образует шарнирное соединение и воспринимает ударные нагрузки. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Замена изношенного пальца убирает люфт. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-71-21221</vendorCode>
+      <param name="Артикул">175-71-21221</param>
+    </offer>
+    <offer id="2865421509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-1</url>
+      <name>Шайба 01643-32460</name>
+      <price>40</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_01643-32460_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_01643-32460_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_01643-32460_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_01643-32460_1.jpg</picture>
+      <description>Шайба, арт. 01643-32460. Крепёж в узлах отвала и рыхлителя надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>01643-32460</vendorCode>
+      <param name="Артикул">01643-32460</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

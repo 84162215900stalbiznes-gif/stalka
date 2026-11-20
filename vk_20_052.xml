@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346584909" parentId="346582109">SEM 655D</category>
+    </categories>
+    <offers>
+    <offer id="2865260109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/flanec-kardana-reduktora-mosta-perednego</url>
+      <name>Фланец кардана редуктора моста переднего 5431626</name>
+      <price>2784</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/flanec_kardana_reduktora_mosta_perednego_5431626_30shl_8otv_164d_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_kardana_reduktora_mosta_perednego_5431626_30shl_8otv_164d_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_kardana_reduktora_mosta_perednego_5431626_30shl_8otv_164d_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_kardana_reduktora_mosta_perednego_5431626_30shl_8otv_164d_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_kardana_reduktora_mosta_perednego_5431626_30shl_8otv_164d_7.jpg</picture>
+      <description>Фланец кардана редуктора моста переднего, арт. 5431626. Прочная конструкция рассчитана на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замена изношенных деталей предотвращает дорогой ремонт агрегата. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>5431626</vendorCode>
+      <param name="Артикул">5431626</param>
+    </offer>
+    <offer id="2865261509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/plastina-verhnego-palca-sochleneniya</url>
+      <name>Пластина верхнего пальца сочленения Z520031230</name>
+      <price>1866</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/plastina_verhnego_palca_sochleneniya_z520031230_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_verhnego_palca_sochleneniya_z520031230_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_verhnego_palca_sochleneniya_z520031230_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_verhnego_palca_sochleneniya_z520031230_1.jpg</picture>
+      <description>Пластина верхнего пальца сочленения, арт. Z520031230. Точная геометрия обеспечивает правильную сборку и посадку. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замена деформированной детали сохраняет надёжность всего узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>Z520031230</vendorCode>
+      <param name="Артикул">Z520031230</param>
+    </offer>
+    <offer id="2865261709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-hvostovika-m</url>
+      <name>Подшипник (хвостовика) М 142807Y</name>
+      <price>2135</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_hvostovika_m_142807y_w110010110_54500006_35x30x90_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_hvostovika_m_142807y_w110010110_54500006_35x30x90_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_hvostovika_m_142807y_w110010110_54500006_35x30x90_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_hvostovika_m_142807y_w110010110_54500006_35x30x90_1.jpg</picture>
+      <description>Подшипник (хвостовика) М, арт. 142807Y W110010110 54500006. Точная геометрия обеспечивает тихий и ровный ход. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Качественный подшипник продлевает ресурс редукторов, мостов и ступиц. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>142807Y W110010110 54500006</vendorCode>
+      <param name="Артикул">142807Y W110010110 54500006</param>
+    </offer>
+    <offer id="2865261909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-bortovogo-reduktora-m</url>
+      <name>Подшипник бортового редуктора М 54100006</name>
+      <price>5047</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_bortovogo_reduktora_m_54100006_2007124e_b120400014_32026x_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_bortovogo_reduktora_m_54100006_2007124e_b120400014_32026x_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_bortovogo_reduktora_m_54100006_2007124e_b120400014_32026x_1.jpg</picture>
+      <description>Подшипник бортового редуктора М, арт. 54100006/2007124E/B120400014. Точная геометрия обеспечивает тихий и ровный ход. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замена по первым признакам шума и люфта защищает валы и корпуса от разрушения. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>54100006/2007124E/B120400014</vendorCode>
+      <param name="Артикул">54100006/2007124E/B120400014</param>
+    </offer>
+    <offer id="2865262309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-sharnirnyj-cilindra-oprokidyvaniya</url>
+      <name>Подшипник шарнирный цилиндра опрокидывания GB304.5-81</name>
+      <price>1590</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharnirnyj_cilindra_oprokidyvaniya_gb3045-81_ge80es_b120520001_5367834_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharnirnyj_cilindra_oprokidyvaniya_gb3045-81_ge80es_b120520001_5367834_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharnirnyj_cilindra_oprokidyvaniya_gb3045-81_ge80es_b120520001_5367834_1.jpg</picture>
+      <description>Подшипник шарнирный цилиндра опрокидывания, арт. GB304.5-81/GE80ES/B120520001/5367834. Точная геометрия обеспечивает тихий и ровный ход. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замена по первым признакам шума и люфта защищает валы и корпуса от разрушения. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>GB304.5-81/GE80ES/B120520001/5367834</vendorCode>
+      <param name="Артикул">GB304.5-81/GE80ES/B120520001/5367834</param>
+    </offer>
+    <offer id="2865262509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-verhnego-palca-kovsha-tyaga-koromyslo-kovsh-80-100-120</url>
+      <name>Втулка верхнего пальца ковша (тяга коромысло-ковш) 80*100*120 Z5B05700300</name>
+      <price>1200</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_verhnego_palca_kovsha_tyaga_koromyslo-kovsh_80x100x120_z5b05700300_5219877_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_verhnego_palca_kovsha_tyaga_koromyslo-kovsh_80x100x120_z5b05700300_5219877_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_verhnego_palca_kovsha_tyaga_koromyslo-kovsh_80x100x120_z5b05700300_5219877_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_verhnego_palca_kovsha_tyaga_koromyslo-kovsh_80x100x120_z5b05700300_5219877_1.jpg</picture>
+      <description>Втулка верхнего пальца ковша (тяга коромысло-ковш) 80*100*120, арт. Z5B05700300/5219877. Износостойкая деталь обеспечивает плавный ход и точную посадку в узле. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замена изношенной втулки вовремя возвращает узлу точность и спасает соседние детали. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>Z5B05700300/5219877</vendorCode>
+      <param name="Артикул">Z5B05700300/5219877</param>
+    </offer>
+    <offer id="2865262909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-strela-rama-80-100-120</url>
+      <name>Втулка стрела рама 80*100*120 Z5B05700100</name>
+      <price>1200</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_strela_rama_80x100x120_z5b05700100_5228373_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_strela_rama_80x100x120_z5b05700100_5228373_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_strela_rama_80x100x120_z5b05700100_5228373_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_strela_rama_80x100x120_z5b05700100_5228373_1.jpg</picture>
+      <description>Втулка стрела рама 80*100*120, арт. Z5B05700100 5228373. Снижает люфты и биения в сопряжении. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта и планового обслуживания. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>Z5B05700100 5228373</vendorCode>
+      <param name="Артикул">Z5B05700100 5228373</param>
+    </offer>
+    <offer id="2865263109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-kovsha-verhnij-80-239-tyaga-kovsh</url>
+      <name>Палец ковша верхний 80*239 (тяга-ковш) Z5A104009</name>
+      <price>3750</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_kovsha_verhnij_80x239_tyaga-kovsh_z5a104009_5228333_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_kovsha_verhnij_80x239_tyaga-kovsh_z5a104009_5228333_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_kovsha_verhnij_80x239_tyaga-kovsh_z5a104009_5228333_1.jpg</picture>
+      <description>Палец ковша верхний 80*239 (тяга-ковш), арт. Z5A104009 5228333. Палец соединяет подвижные элементы и воспринимает ударные и знакопеременные нагрузки. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Заменяйте при люфтах, чтобы не изнашивались проушины и втулки. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>Z5A104009 5228333</vendorCode>
+      <param name="Артикул">Z5A104009 5228333</param>
+    </offer>
+    <offer id="2865263309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-uplotnenie-vtulki-strely-70-90-10</url>
+      <name>Сальник (уплотнение втулки стрелы) 70*90*10 B160420007</name>
+      <price>180</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_uplotnenie_vtulki_strely_70x90x10_b160420007_4314603_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_uplotnenie_vtulki_strely_70x90x10_b160420007_4314603_3.jpg</picture>
+      <description>Сальник (уплотнение втулки стрелы) 70*90*10, арт. B160420007 4314603. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хорошо иметь в запасе для плановых ремонтов. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>B160420007 4314603</vendorCode>
+      <param name="Артикул">B160420007 4314603</param>
+    </offer>
+    <offer id="2865263509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-sem50f-2-653d-655d-656d-80-100-10</url>
+      <name>Сальник SEM50F-2/653D/655D/656D 80*100*10 5201134</name>
+      <price>240</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_sem50f-2_653d_655d_656d_80x100x10_5201134_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_sem50f-2_653d_655d_656d_80x100x10_5201134_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_sem50f-2_653d_655d_656d_80x100x10_5201134_3.jpg</picture>
+      <description>Сальник SEM50F-2/653D/655D/656D 80*100*10, арт. 5201134. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Недорогая позиция, которая спасает дорогостоящие агрегаты. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>5201134</vendorCode>
+      <param name="Артикул">5201134</param>
+    </offer>
+    <offer id="2865263709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/pylnik</url>
+      <name>Пыльник Z6205905300</name>
+      <price>150</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/pylnik_z6205905300_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/pylnik_z6205905300_1.jpg</picture>
+      <description>Пыльник, арт. Z6205905300. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>Z6205905300</vendorCode>
+      <param name="Артикул">Z6205905300</param>
+    </offer>
+    <offer id="2865263909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/verhnyaya-kryshka-podshipnika-verhnego-palca-sochleneniya</url>
+      <name>Верхняя крышка подшипника верхнего пальца сочленения Z520021130</name>
+      <price>3137</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/verhnyaya_kryshka_podshipnika_verhnego_palca_sochleneniya_z520021130_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/verhnyaya_kryshka_podshipnika_verhnego_palca_sochleneniya_z520021130_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/verhnyaya_kryshka_podshipnika_verhnego_palca_sochleneniya_z520021130_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/verhnyaya_kryshka_podshipnika_verhnego_palca_sochleneniya_z520021130_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/verhnyaya_kryshka_podshipnika_verhnego_palca_sochleneniya_z520021130_5.jpg</picture>
+      <description>Верхняя крышка подшипника верхнего пальца сочленения, арт. Z520021130. Крышка закрывает и защищает узел от грязи, пыли и влаги. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Новая крышка вернёт узлу защиту и аккуратный вид. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>Z520021130</vendorCode>
+      <param name="Артикул">Z520021130</param>
+    </offer>
+    <offer id="2865264109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-izoliruyushchaya-verhnyaya</url>
+      <name>Втулка изолирующая верхняя 5230047</name>
+      <price>4467</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_izoliruyushchaya_verhnyaya_5230047_80x80x90_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_izoliruyushchaya_verhnyaya_5230047_80x80x90_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_izoliruyushchaya_verhnyaya_5230047_80x80x90_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_izoliruyushchaya_verhnyaya_5230047_80x80x90_1.jpg</picture>
+      <description>Втулка изолирующая верхняя, арт. 5230047. Втулка принимает на себя трение и нагрузку в шарнирном узле, оберегая более дорогие детали. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замена изношенной втулки вовремя возвращает узлу точность и спасает соседние детали. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>5230047</vendorCode>
+      <param name="Артикул">5230047</param>
+    </offer>
+    <offer id="2865264309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-raspornaya-nizhnyaya-80-95-30</url>
+      <name>Втулка распорная нижняя 80*95*30 5230046</name>
+      <price>1000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_raspornaya_nizhnyaya_80x95x30_5230046_z520031200_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_raspornaya_nizhnyaya_80x95x30_5230046_z520031200_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_raspornaya_nizhnyaya_80x95x30_5230046_z520031200_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_raspornaya_nizhnyaya_80x95x30_5230046_z520031200_1.jpg</picture>
+      <description>Втулка распорная нижняя 80*95*30, арт. 5230046/Z520031200. Износостойкая деталь обеспечивает плавный ход и точную посадку в узле. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замена изношенной втулки вовремя возвращает узлу точность и спасает соседние детали. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>5230046/Z520031200</vendorCode>
+      <param name="Артикул">5230046/Z520031200</param>
+    </offer>
+    <offer id="2865264509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-zadnij-gidrocilindra-povorota-50-165</url>
+      <name>Палец задний гидроцилиндра поворота 50*165 5230028</name>
+      <price>1650</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_zadnij_gidrocilindra_povorota_50x165_5230028_z520030621_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_zadnij_gidrocilindra_povorota_50x165_5230028_z520030621_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_zadnij_gidrocilindra_povorota_50x165_5230028_z520030621_2.jpg</picture>
+      <description>Палец задний гидроцилиндра поворота 50*165, арт. 5230028/Z520030621. Термообработанная поверхность рассчитана на тяжёлую работу в грязи и пыли. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Свежий палец возвращает узлу чёткий ход и надёжность. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>5230028/Z520030621</vendorCode>
+      <param name="Артикул">5230028/Z520030621</param>
+    </offer>
+    <offer id="2865264909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-zadnij-gidrocilindra-pod-ema-strely-70-320</url>
+      <name>Палец задний гидроцилиндра подъема стрелы 70*320 5228230</name>
+      <price>3553</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_zadnij_gidrocilindra_podema_strely_70x320_5228230_z510020732_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_zadnij_gidrocilindra_podema_strely_70x320_5228230_z510020732_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_zadnij_gidrocilindra_podema_strely_70x320_5228230_z510020732_5.jpg</picture>
+      <description>Палец задний гидроцилиндра подъема стрелы 70*320, арт. 5228230/Z510020732. Прочный палец обеспечивает надёжное шарнирное соединение рабочего оборудования и ходовой. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Вовремя установленный палец дешевле восстановления отверстий. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>5228230/Z510020732</vendorCode>
+      <param name="Артикул">5228230/Z510020732</param>
+    </offer>
+    <offer id="2865265509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-verhnego-palca-sochleneniya</url>
+      <name>Подшипник верхнего пальца сочленения 5219962</name>
+      <price>3347</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_verhnego_palca_sochleneniya_5219962_b120432216_32216_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_verhnego_palca_sochleneniya_5219962_b120432216_32216_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_verhnego_palca_sochleneniya_5219962_b120432216_32216_5.jpg</picture>
+      <description>Подшипник верхнего пальца сочленения, арт. 5219962/B120432216/32216. Подшипник обеспечивает плавное вращение и снижает трение в узле. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замена по первым признакам шума и люфта защищает валы и корпуса от разрушения. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>5219962/B120432216/32216</vendorCode>
+      <param name="Артикул">5219962/B120432216/32216</param>
+    </offer>
+    <offer id="2865265709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-sochleneniya-sharnirnyj-lw500f-sem655d-4021000043-800511238-b120527049</url>
+      <name>Подшипник сочленения шарнирный LW500F/SEM655D GE70ES</name>
+      <price>1615</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/ge70es_podshipnik_sochleneniya_sharnirnyj_lw500f_sem655d_4021000043_800511238_b120527049_5219963_b120527001_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ge70es_podshipnik_sochleneniya_sharnirnyj_lw500f_sem655d_4021000043_800511238_b120527049_5219963_b120527001_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ge70es_podshipnik_sochleneniya_sharnirnyj_lw500f_sem655d_4021000043_800511238_b120527049_5219963_b120527001_1.jpg</picture>
+      <description>Подшипник сочленения шарнирный LW500F/SEM655D, арт. GE70ES/5219963/B120527001/B120527049/4021000043/800511238/B120527049. Точная геометрия обеспечивает тихий и ровный ход. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Качественный подшипник продлевает ресурс редукторов, мостов и ступиц. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>GE70ES/5219963/B120527001/B120527049/4021000043/800511238/B120527049</vendorCode>
+      <param name="Артикул">GE70ES/5219963/B120527001/B120527049/4021000043/800511238/B120527049</param>
+    </offer>
+    <offer id="2865266109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/regulirovochnaya-vtulka</url>
+      <name>Регулировочная втулка W041400501</name>
+      <price>668</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/regulirovochnaya_vtulka_w041400501_79605010_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/regulirovochnaya_vtulka_w041400501_79605010_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/regulirovochnaya_vtulka_w041400501_79605010_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/regulirovochnaya_vtulka_w041400501_79605010_1.jpg</picture>
+      <description>Регулировочная втулка, арт. W041400501/79605010. Втулка принимает на себя трение и нагрузку в шарнирном узле, оберегая более дорогие детали. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замена изношенной втулки вовремя возвращает узлу точность и спасает соседние детали. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W041400501/79605010</vendorCode>
+      <param name="Артикул">W041400501/79605010</param>
+    </offer>
+    <offer id="2865266309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/regulirovochnaya-shajba-0-5</url>
+      <name>Регулировочная шайба 0,5 Z520010010</name>
+      <price>260</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/regulirovochnaya_shajba_05_z520010010_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/regulirovochnaya_shajba_05_z520010010_1.jpg</picture>
+      <description>Регулировочная шайба 0,5, арт. Z520010010. Крепёж надёжно фиксирует узлы и не ослабевает под вибрацией. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Мелочь, которую удобно заказать вместе с основной деталью. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>Z520010010</vendorCode>
+      <param name="Артикул">Z520010010</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

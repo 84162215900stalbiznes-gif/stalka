@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346586309" parentId="346582909">Cummins NTA855C280, NTA855C360</category>
+    </categories>
+    <offers>
+    <offer id="2865195909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kryshka-zalivnoj-gorloviny</url>
+      <name>Крышка заливной горловины 3418519</name>
+      <price>910</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/kryshka_zalivnoj_gorloviny_3418519_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_zalivnoj_gorloviny_3418519_1.jpg</picture>
+      <description>Крышка заливной горловины, арт. 3418519. Деталь корпуса, которая сохраняет внутренние компоненты в чистоте. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Замените при трещинах и деформации, чтобы сохранить герметичность узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>3418519</vendorCode>
+      <param name="Артикул">3418519</param>
+    </offer>
+    <offer id="2865196309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/mufta-tnvd-nta855</url>
+      <name>Муфта ТНВД NTA855 3046200</name>
+      <price>550</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/mufta_tnvd_nta855_3046200_1.jpg</picture>
+      <description>Муфта ТНВД NTA855, арт. 3046200. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хороший выбор для ремонта и ТО. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>3046200</vendorCode>
+      <param name="Артикул">3046200</param>
+    </offer>
+    <offer id="2865196709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-vodyanoj-qsb-5-9</url>
+      <name>Насос водяной QSB 5.9 3285415</name>
+      <price>3000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_qsb_59_3285415_3286279_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_qsb_59_3285415_3286279_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_qsb_59_3285415_3286279_1.jpg</picture>
+      <description>Насос водяной QSB 5.9, арт. 3285415/3286279. Насос обеспечивает стабильную подачу рабочей среды в системе. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Своевременная замена защищает двигатель и гидравлику от сбоев. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>3285415/3286279</vendorCode>
+      <param name="Артикул">3285415/3286279</param>
+    </offer>
+    <offer id="2865196909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-maslyanyj</url>
+      <name>Насос масляный 3042378</name>
+      <price>17679</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_3042378_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_3042378_3.jpg</picture>
+      <description>Насос масляный, арт. 3042378. Надёжный агрегат рассчитан на длительную работу под нагрузкой. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Своевременная замена защищает двигатель и гидравлику от сбоев. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>3042378</vendorCode>
+      <param name="Артикул">3042378</param>
+    </offer>
+    <offer id="2865197109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-maslyanyj-dvigatelya-sd22-23</url>
+      <name>Насос масляный двигателя SD22/23 3821579</name>
+      <price>18451</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_dvigatelya_sd22-23_3821579_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_dvigatelya_sd22-23_3821579_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_dvigatelya_sd22-23_3821579_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_dvigatelya_sd22-23_3821579_3.jpg</picture>
+      <description>Насос масляный двигателя SD22/23, арт. 3821579. Точная сборка гарантирует нужную производительность. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хороший способ вернуть технике производительность. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>3821579</vendorCode>
+      <param name="Артикул">3821579</param>
+    </offer>
+    <offer id="2865197309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-toplivnyj-tnvd-sd32</url>
+      <name>Насос топливный ТНВД SD32 4061206</name>
+      <price>110000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_toplivnyj_tnvd_sd32_4061206_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_toplivnyj_tnvd_sd32_4061206_1.jpg</picture>
+      <description>Насос топливный ТНВД SD32, арт. 4061206. Насос обеспечивает стабильную подачу рабочей среды в системе. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хороший способ вернуть технике производительность. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>4061206</vendorCode>
+      <param name="Артикул">4061206</param>
+    </offer>
+    <offer id="2865197509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-porshnevoj-s280-360</url>
+      <name>Палец поршневой С280/360 191970</name>
+      <price>928</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_porshnevoj_s280_360_191970_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_porshnevoj_s280_360_191970_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_porshnevoj_s280_360_191970_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_porshnevoj_s280_360_191970_5.jpg</picture>
+      <description>Палец поршневой С280/360, арт. 191970. Прочный палец обеспечивает надёжное шарнирное соединение рабочего оборудования и ходовой. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Вовремя установленный палец дешевле восстановления отверстий. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>191970</vendorCode>
+      <param name="Артикул">191970</param>
+    </offer>
+    <offer id="2865197709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-rolika</url>
+      <name>Палец ролика 3013330</name>
+      <price>860</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/3013330_palec_rolika_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3013330_palec_rolika_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3013330_palec_rolika_1.jpg</picture>
+      <description>Палец ролика, арт. 3013330. Термообработанная поверхность рассчитана на тяжёлую работу в грязи и пыли. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Вовремя установленный палец дешевле восстановления отверстий. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>3013330</vendorCode>
+      <param name="Артикул">3013330</param>
+    </offer>
+    <offer id="2865197909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/patrubok-vozdushnyj</url>
+      <name>Патрубок воздушный 6693-12-4360-SS</name>
+      <price>1300</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/patrubok_vozdushnyj_6693-12-4360-ss_3.jpg</picture>
+      <description>Патрубок воздушный, арт. 6693-12-4360-SS. Прочная конструкция выдерживает давление и вибрации. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Замените при трещинах и течи, чтобы избежать потери масла или охлаждающей жидкости. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>6693-12-4360-SS</vendorCode>
+      <param name="Артикул">6693-12-4360-SS</param>
+    </offer>
+    <offer id="2865198309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/patrubok-toplivnyj</url>
+      <name>Патрубок топливный AS10020 SS-20 Фитинг(М22х1,5)-Фитинг(М22х1,5)</name>
+      <price>1231</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/patrubok_toplivnyj_as10020_ss-20_fitingm22h15-fitingm22h15_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_toplivnyj_as10020_ss-20_fitingm22h15-fitingm22h15_4.jpg</picture>
+      <description>Патрубок топливный AS10020 SS-20 Фитинг(М22х1,5)-Фитинг(М22х1,5). Точная геометрия упрощает монтаж и гарантирует герметичность соединений. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Подходит для ремонта и плановой замены. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>AS10020 SS-20</vendorCode>
+      <param name="Артикул">AS10020 SS-20</param>
+    </offer>
+    <offer id="2865198509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/peremychka-klapana-nta855</url>
+      <name>Перемычка клапана NTA855 4061141</name>
+      <price>1380</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/peremychka_klapana_nta855_4061141_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/peremychka_klapana_nta855_4061141_3.jpg</picture>
+      <description>Перемычка клапана NTA855, арт. 4061141. Клапан точно регулирует давление и поток рабочей среды. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Замена изношенного клапана возвращает системе стабильность и отзывчивость. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>4061141</vendorCode>
+      <param name="Артикул">4061141</param>
+    </offer>
+    <offer id="2865198709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/perehodnik</url>
+      <name>Переходник 3165835-20</name>
+      <price>961</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/3165835-20_perehodnik_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3165835-20_perehodnik_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3165835-20_perehodnik_1.jpg</picture>
+      <description>Переходник, арт. 3165835-20. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хороший выбор для ремонта и ТО. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>3165835-20</vendorCode>
+      <param name="Артикул">3165835-20</param>
+    </offer>
+    <offer id="2865198909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-s-cilindricheskimi-rolikami</url>
+      <name>Подшипник с цилиндрическими роликами 3325107-20</name>
+      <price>980</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_s_cilindricheskimi_rolikami_3325107-20_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_s_cilindricheskimi_rolikami_3325107-20_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_s_cilindricheskimi_rolikami_3325107-20_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_s_cilindricheskimi_rolikami_3325107-20_1.jpg</picture>
+      <description>Подшипник с цилиндрическими роликами, арт. 3325107-20. Точная геометрия обеспечивает тихий и ровный ход. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Своевременная замена обходится дешевле ремонта узла целиком. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3325107-20</vendorCode>
+      <param name="Артикул">3325107-20</param>
+    </offer>
+    <offer id="2865199309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/porshnevaya-gruppa-nta855-assy-4-kolca</url>
+      <name>Поршневая группа NTA855-C360WPT</name>
+      <price>69000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/porshnevaya_gruppa_nta855_assy_4_kolca_nta855-c360wpt.jpg</picture>
+      <description>Поршневая группа, арт. NTA855-C360WPT NTA855 ASSY (4 кольца). Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хороший выбор для ремонта и ТО. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>NTA855-C360WPT NTA855 ASSY (4 кольца)</vendorCode>
+      <param name="Артикул">NTA855-C360WPT NTA855 ASSY (4 кольца)</param>
+    </offer>
+    <offer id="2865199509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/pribor-regulirovki-forsunok</url>
+      <name>Прибор регулировки форсунок 4914484-1010054</name>
+      <price>14500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/pribor_regulirovki_forsunok_4914484-1010054_1.jpg</picture>
+      <description>Прибор регулировки форсунок, арт. 4914484-1010054. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хороший выбор для ремонта и ТО. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>4914484-1010054</vendorCode>
+      <param name="Артикул">4914484-1010054</param>
+    </offer>
+    <offer id="2865199909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/privod-ventilyatora-sd32</url>
+      <name>Привод вентилятора SD32 3250950</name>
+      <price>8837</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/privod_ventilyatora_sd32_3250950_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/privod_ventilyatora_sd32_3250950_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/privod_ventilyatora_sd32_3250950_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/privod_ventilyatora_sd32_3250950_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/privod_ventilyatora_sd32_3250950_1.jpg</picture>
+      <description>Привод вентилятора SD32, арт. 3250950. Надёжный узел для замены или ремонта. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хороший выбор для ремонта с расчётом на долгий ресурс. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3250950</vendorCode>
+      <param name="Артикул">3250950</param>
+    </offer>
+    <offer id="2865200309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/prokladka-vypusknogo-kollektora-nt855</url>
+      <name>Прокладка выпускного коллектора NT855 3020943-20</name>
+      <price>157</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/prokladka_vypusknogo_kollektora_nt855_3020943-20_n14_1.jpg</picture>
+      <description>Прокладка выпускного коллектора NT855, арт. 3020943-20 N14. Прокладка обеспечивает плотное прилегание поверхностей и герметичность соединения. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Меняйте при каждой разборке узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3020943-20 N14</vendorCode>
+      <param name="Артикул">3020943-20 N14</param>
+    </offer>
+    <offer id="2865201109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/prokladka-kryshki-klapanov-verhnyaya</url>
+      <name>Прокладка крышки клапанов верхняя 3054841</name>
+      <price>410</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/3054841_3067459_prokladka_kryshki_klapanov_verhnyaya_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3054841_3067459_prokladka_kryshki_klapanov_verhnyaya_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3054841_3067459_prokladka_kryshki_klapanov_verhnyaya_1.jpg</picture>
+      <description>Прокладка крышки клапанов верхняя, арт. 3054841/3067459. Прокладка обеспечивает плотное прилегание поверхностей и герметичность соединения. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хороший вариант для ремонта и ТО. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>3054841/3067459</vendorCode>
+      <param name="Артикул">3054841/3067459</param>
+    </offer>
+    <offer id="2865201709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/pruzhina-nta855</url>
+      <name>Пружина NTA855 3250956-20</name>
+      <price>729</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/3250956_pruzhina_nta855_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3250956_pruzhina_nta855_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3250956_pruzhina_nta855_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3250956_pruzhina_nta855_2.jpg</picture>
+      <description>Пружина NTA855, арт. 3250956-20. Деталь гасит вибрации и удары и поддерживает узлы в нужном положении. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Новая деталь возвращает технике плавность хода. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3250956-20</vendorCode>
+      <param name="Артикул">3250956-20</param>
+    </offer>
+    <offer id="2865201909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/raspredval-nta-855</url>
+      <name>Распредвал NTA855 4913963</name>
+      <price>23350</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/raspredval_nta855_4913963_4914522_3042568_302551.jpg</picture>
+      <description>Распредвал NTA855, арт. 4913963/4914522/3042568/302551. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хороший выбор для ремонта и ТО. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>4913963/4914522/3042568/302551</vendorCode>
+      <param name="Артикул">4913963/4914522/3042568/302551</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

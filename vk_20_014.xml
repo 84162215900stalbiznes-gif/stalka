@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865071709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/trosik-gaza</url>
+      <name>Тросик газа 175-43-24670</name>
+      <price>450</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/trosik_gaza_175-43-24670_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trosik_gaza_175-43-24670_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trosik_gaza_175-43-24670_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trosik_gaza_175-43-24670_1.jpg</picture>
+      <description>Тросик газа, арт. 175-43-24670. Тросик газа передаёт усилие от органа управления на двигатель и регулирует подачу топлива. Применяется в двигательной установке бульдозера Shantui SD32. Заменяйте при заедании и растяжении: двигатель будет отзывчиво менять обороты. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-43-24670</vendorCode>
+      <param name="Артикул">175-43-24670</param>
+    </offer>
+    <offer id="2865071909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/trosik-pereklyucheniya-peredach</url>
+      <name>Тросик переключения передач 195-43-25180</name>
+      <price>450</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/trosik_pereklyucheniya_peredach_195-43-25180_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trosik_pereklyucheniya_peredach_195-43-25180_1.jpg</picture>
+      <description>Тросик переключения передач, арт. 195-43-25180. Тросик передаёт усилие от рычага в кабине на механизм переключения передач. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Люфт и заедание — повод для замены, чтобы переключение оставалось чётким. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>195-43-25180</vendorCode>
+      <param name="Артикул">195-43-25180</param>
+    </offer>
+    <offer id="2865072109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/trubka-balansirnoj-balki</url>
+      <name>Трубка балансирной балки 175-50-21190</name>
+      <price>1085</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/trubka_balansirnoj_balki_175-50-21190_1.jpg</picture>
+      <description>Трубка балансирной балки, арт. 175-50-21190. Трубка входит в узел балансирной балки и обеспечивает подачу смазки. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Замена повреждённой трубки исключает потерю смазки. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-50-21190</vendorCode>
+      <param name="Артикул">175-50-21190</param>
+    </offer>
+    <offer id="2865072309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/trubka-levaya</url>
+      <name>Трубка левая 175-40-22570</name>
+      <price>2009</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/trubka_levaya_175-40-22570_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trubka_levaya_175-40-22570_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trubka_levaya_175-40-22570_4.jpg</picture>
+      <description>Трубка левая, арт. 175-40-22570. Трубка в системе управления поворотом и бортовом редукторе обеспечивает герметичную подачу рабочей жидкости. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Замена трубки с трещинами или течью исключает потерю масла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-40-22570</vendorCode>
+      <param name="Артикул">175-40-22570</param>
+    </offer>
+    <offer id="2865072509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/trubka-pravaya</url>
+      <name>Трубка правая 175-40-22580</name>
+      <price>2142</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/trubka_pravaya_175-40-22580_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trubka_pravaya_175-40-22580_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trubka_pravaya_175-40-22580_1.jpg</picture>
+      <description>Трубка правая, арт. 175-40-22580. Трубка в системе управления поворотом и бортовом редукторе обеспечивает герметичную подачу рабочей жидкости. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Замена трубки с трещинами или течью исключает потерю масла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-40-22580</vendorCode>
+      <param name="Артикул">175-40-22580</param>
+    </offer>
+    <offer id="2865072709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/tyaga-reversa-v-sbore</url>
+      <name>Тяга реверса в сборе 175-43-C1191</name>
+      <price>6328</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/tyaga_reversa_v_sbore_175-43-c1191_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tyaga_reversa_v_sbore_175-43-c1191_1.jpg</picture>
+      <description>Тяга реверса в сборе, арт. 175-43-C1191. Тяга реверса передаёт усилие от рычага на механизм переключения направления движения. Применяется в двигательной установке бульдозера Shantui SD32. Люфт и заедание — повод для замены, чтобы переключение оставалось чётким. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-43-C1191</vendorCode>
+      <param name="Артикул">175-43-C1191</param>
+    </offer>
+    <offer id="2865072909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/uplotnenie</url>
+      <name>Уплотнение 07013-10120</name>
+      <price>464</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/07013-10120_07013-70120_uplotnenie_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/07013-10120_07013-70120_uplotnenie_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/07013-10120_07013-70120_uplotnenie_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/07013-10120_07013-70120_uplotnenie_1.jpg</picture>
+      <description>Уплотнение, арт. 07013-10120/07013-70120. Масляное уплотнение в системе управления поворотом и бортовом редукторе удерживает смазку и защищает от грязи. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Заменяйте при подтёках масла, чтобы не потерять смазку. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>07013-10120/07013-70120</vendorCode>
+      <param name="Артикул">07013-10120/07013-70120</param>
+    </offer>
+    <offer id="2865073109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/uplotnenie-plavayushchee</url>
+      <name>Доукон малый SD32 комплект 175-27-00120 (175-27-32711+110-27-11330)</name>
+      <price>2525</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/doukon_malyj_sd32_komplekt_175-27-00120_175-27-32711110-27-11330_1.jpg</picture>
+      <description>Доукон малый SD32 комплект 175-27-00120 (175-27-32711+110-27-11330), арт. 175-27-00120. Комплект плавающего уплотнения (доукон) герметизирует вращающийся узел и удерживает масло внутри. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Сальник доукон работает в абразивной среде, поэтому изношенное уплотнение нужно менять, пока не пострадали подшипники. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-27-00120 (175-27-32711+110-27-11330)</vendorCode>
+      <param name="Артикул">175-27-00120 (175-27-32711+110-27-11330)</param>
+    </offer>
+    <offer id="2865073509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/frikcion-bortovoj-v-sbore-sd32</url>
+      <name>Фрикцион бортовой в сборе SD32 175-22-00032</name>
+      <price>74827</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/frikcion_bortovoj_v_sbore_sd32_175-22-00032_1.png</picture>
+      <picture>https://stalbiznes.ru/d/frikcion_bortovoj_v_sbore_sd32_175-22-00032_2.png</picture>
+      <description>Фрикцион бортовой в сборе SD32, арт. 175-22-00032. Муфта поворота (фрикцион) включает и выключает передачу момента на гусеницу и позволяет бульдозеру поворачивать. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Износ фрикциона даёт пробуксовку и увод машины, замена возвращает чёткий поворот. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-22-00032</vendorCode>
+      <param name="Артикул">175-22-00032</param>
+    </offer>
+    <offer id="2865073709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-120-165</url>
+      <name>Шайба 120*165 175-27-22131</name>
+      <price>1787</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_120x165_175-27-22131_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_120x165_175-27-22131_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_120x165_175-27-22131_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_120x165_175-27-22131_4.jpg</picture>
+      <description>Шайба 120*165, арт. 175-27-22131. Крепёж в системе управления поворотом и бортовом редукторе надёжно фиксирует детали и не ослабевает при вибрациях. Типоразмер 120х165 мм. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-27-22131</vendorCode>
+      <param name="Артикул">175-27-22131</param>
+    </offer>
+    <offer id="2865073909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-3-14-m22</url>
+      <name>Шайба 3*14 M22 01643-22245</name>
+      <price>30</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_3x14_m22_4089822_805338298_01643-22245_573570979_01643-32260_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_3x14_m22_4089822_805338298_01643-22245_573570979_01643-32260_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_3x14_m22_4089822_805338298_01643-22245_573570979_01643-32260_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_3x14_m22_4089822_805338298_01643-22245_573570979_01643-32260_1.jpg</picture>
+      <description>Шайба 3*14 M22, арт. 01643-22245/573570979/01643-32260. Крепёж в системе управления поворотом и бортовом редукторе надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>01643-22245/573570979/01643-32260</vendorCode>
+      <param name="Артикул">01643-22245/573570979/01643-32260</param>
+    </offer>
+    <offer id="2865074109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-grover</url>
+      <name>Шайба гровер 01602-01236</name>
+      <price>32</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_grover_01602-01236_01602-21236_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_grover_01602-01236_01602-21236_1.jpg</picture>
+      <description>Шайба гровер, арт. 01602-01236/01602-21236. Шайба предотвращает самоотвинчивание резьбового соединения под вибрацией. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Недорогая деталь, которая защищает узел от серьёзной поломки. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>01602-01236/01602-21236</vendorCode>
+      <param name="Артикул">01602-01236/01602-21236</param>
+    </offer>
+    <offer id="2865074309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-regulirovochnaya-bortovogo-reduktora</url>
+      <name>Шайба регулировочная бортового редуктора 175-27-00051</name>
+      <price>1127</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_regulirovochnaya_bortovogo_reduktora_175-27-00051_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_regulirovochnaya_bortovogo_reduktora_175-27-00051_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_regulirovochnaya_bortovogo_reduktora_175-27-00051_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_regulirovochnaya_bortovogo_reduktora_175-27-00051_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_regulirovochnaya_bortovogo_reduktora_175-27-00051_7.jpg</picture>
+      <description>Шайба регулировочная бортового редуктора, арт. 175-27-00051. Регулировочная шайба задаёт зазор и положение деталей бортового редуктора. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Точная регулировка продлевает ресурс редуктора. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-27-00051</vendorCode>
+      <param name="Артикул">175-27-00051</param>
+    </offer>
+    <offer id="2865074509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-shplintovochnaya</url>
+      <name>Шайба шплинтовочная 170-27-12210</name>
+      <price>80</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_shplintovochnaya_170-27-12210_154-27-12210_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_shplintovochnaya_170-27-12210_154-27-12210_1.jpg</picture>
+      <description>Шайба шплинтовочная, арт. 170-27-12210/154-27-12210. Шайба предотвращает самоотвинчивание резьбового соединения под вибрацией. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Недорогая деталь, которая защищает узел от серьёзной поломки. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>170-27-12210/154-27-12210</vendorCode>
+      <param name="Артикул">170-27-12210/154-27-12210</param>
+    </offer>
+    <offer id="2865074709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-prokladka-tekstolit</url>
+      <name>Шайба/ прокладка текстолит 170-27-11232</name>
+      <price>120</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/170-27-11232_shajba_prokladka_tekstolit_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/170-27-11232_shajba_prokladka_tekstolit_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/170-27-11232_shajba_prokladka_tekstolit_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/170-27-11232_shajba_prokladka_tekstolit_1.jpg</picture>
+      <description>Шайба/ прокладка текстолит, арт. 170-27-11232. Текстолитовая шайба-прокладка выравнивает нагрузку между деталями узла. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Замена изношенной шайбы сохраняет посадку деталей. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>170-27-11232</vendorCode>
+      <param name="Артикул">170-27-11232</param>
+    </offer>
+    <offer id="2865074909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya</url>
+      <name>Шестерня 154-01-12310</name>
+      <price>5222</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_154-01-12310_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-01-12310_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-01-12310.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-01-12310_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-01-12310_6.jpg</picture>
+      <description>Шестерня, арт. 154-01-12310. Шестерня в двигательной установке передаёт крутящий момент и рассчитана на высокие нагрузки. Применяется в двигательной установке бульдозера Shantui SD22. Износ зубьев даёт шум и потерю момента, замена вовремя защищает смежные детали. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-01-12310</vendorCode>
+      <param name="Артикул">154-01-12310</param>
+    </offer>
+    <offer id="2865075109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shponka</url>
+      <name>Шпонка 04000-01580</name>
+      <price>200</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shponka_04000-01580_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shponka_04000-01580_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shponka_04000-01580_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shponka_04000-01580_1.jpg</picture>
+      <description>Шпонка, арт. 04000-01580. Шпонка в системе управления поворотом и бортовом редукторе соединяет вал с насаживаемой деталью и исключает проворот. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Смятую шпонку лучше заменить при разборке, чтобы не разбить посадку. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>04000-01580</vendorCode>
+      <param name="Артикул">04000-01580</param>
+    </offer>
+    <offer id="2865075309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shtift-p-os</url>
+      <name>Штифт (п/ось) 175-27-32510</name>
+      <price>250</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shtift_p_os_175-27-32510_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shtift_p_os_175-27-32510_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shtift_p_os_175-27-32510_4.jpg</picture>
+      <description>Штифт (п/ось), арт. 175-27-32510. Штифт фиксирует взаимное положение деталей и не даёт им смещаться. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Замена износившегося штифта сохраняет точную сборку узла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-27-32510</vendorCode>
+      <param name="Артикул">175-27-32510</param>
+    </offer>
+    <offer id="2865075509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shchup-zamera-urovnya-masla-kpp-sd32</url>
+      <name>Щуп замера уровня масла кпп SD32 175-21-32153</name>
+      <price>1500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shchup_zamera_urovnya_masla_kpp_sd32_175-21-32153_13m_1.jpg</picture>
+      <description>Щуп замера уровня масла кпп SD32, арт. 175-21-32153. Щуп позволяет быстро проверить уровень масла в коробке передач. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Правильный уровень масла продлевает ресурс шестерён и подшипников коробки. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-21-32153</vendorCode>
+      <param name="Артикул">175-21-32153</param>
+    </offer>
+    <offer id="2865076109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-v-gtr-sd32</url>
+      <name>Вал в ГТР SD32 175-13-22524</name>
+      <price>14863</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_v_gtr_sd32_175-13-22524_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_v_gtr_sd32_175-13-22524_1.jpg</picture>
+      <description>Вал в ГТР SD32, арт. 175-13-22524. Вал в гидротрансформаторе и коробке передач передаёт вращение и рассчитан на высокие нагрузки. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Износ шлицев и посадочных мест даёт люфт, замена вовремя защищает смежные узлы. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-13-22524</vendorCode>
+      <param name="Артикул">175-13-22524</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

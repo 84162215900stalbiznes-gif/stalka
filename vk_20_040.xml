@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346586309" parentId="346582909">Cummins NTA855C280, NTA855C360</category>
+    </categories>
+    <offers>
+    <offer id="2865202109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rele-vtyagivayushchee-dlya-startera-nta</url>
+      <name>Реле втягивающее для стартера NTA 3060285</name>
+      <price>6497</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/rele_vtyagivayushchee_dlya_startera_nta_3060285_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rele_vtyagivayushchee_dlya_startera_nta_3060285_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rele_vtyagivayushchee_dlya_startera_nta_3060285_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rele_vtyagivayushchee_dlya_startera_nta_3060285_1.jpg</picture>
+      <description>Реле втягивающее для стартера NTA, арт. 3060285. Элемент контроля и управления передаёт точные сигналы системе. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Замена вышедшего из строя компонента возвращает полный контроль над машиной. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>3060285</vendorCode>
+      <param name="Артикул">3060285</param>
+    </offer>
+    <offer id="2865202309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen-ventilyatora-sd22-22-2150</url>
+      <name>Ремень вентилятора SD22 AV22x2150</name>
+      <price>820</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_ventilyatora_sd22_av22x2150_3325963_04121-22285_1.jpg</picture>
+      <description>Ремень вентилятора SD22, арт. AV22x2150/3325963/04121-22285. Надёжный привод и управление без пробуксовки и люфтов. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Заменяйте по регламенту, чтобы избежать внезапной остановки техники. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>AV22x2150/3325963/04121-22285</vendorCode>
+      <param name="Артикул">AV22x2150/3325963/04121-22285</param>
+    </offer>
+    <offer id="2865202509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen-obvodnoj</url>
+      <name>Ремень обводной 10PK1350</name>
+      <price>1100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_obvodnoj_10pk1350_1.jpg</picture>
+      <description>Ремень обводной, арт. 10PK1350. Надёжный привод и управление без пробуксовки и люфтов. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Недорогая деталь, от которой зависит работа важных узлов. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>10PK1350</vendorCode>
+      <param name="Артикул">10PK1350</param>
+    </offer>
+    <offer id="2865202709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen-ruchejkovyj-vodyanogo-nasosa-sd22-23-32</url>
+      <name>Ремень ручейковый водяного насоса SD22/23/32 6PK1105</name>
+      <price>330</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_ruchejkovyj_vodyanogo_nasosa_sd22_23_32_6pk1105_217638_1.jpg</picture>
+      <description>Ремень ручейковый водяного насоса SD22/23/32, арт. 6PK1105/217638. Прочная конструкция выдерживает нагрузки и перепады температур. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Недорогая деталь, от которой зависит работа важных узлов. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>6PK1105/217638</vendorCode>
+      <param name="Артикул">6PK1105/217638</param>
+    </offer>
+    <offer id="2865202909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-dvigatelya-verhnij-s280-360</url>
+      <name>Ремкомплект двигателя верхний NTAС280/360 3801330</name>
+      <price>5350</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_verhnij_s280_360_3801330_3804276_3_353561.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_verhnij_s280_360_3801330_3804276_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_verhnij_s280_360_3801330_3804276_4_489937.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_verhnij_s280_360_3801330_3804276_4.jpg</picture>
+      <description>Ремкомплект двигателя верхний NTAС280/360, арт. 3801330/3804276. Ремонтный комплект содержит детали для восстановления узла двигателя без замены агрегата целиком. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Экономит время при ремонте и ТО двигателя. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>3801330/3804276</vendorCode>
+      <param name="Артикул">3801330/3804276</param>
+    </offer>
+    <offer id="2865203109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-dvigatelya-nt855-niz</url>
+      <name>Ремкомплект двигателя NT855 нижний 3801468</name>
+      <price>5300</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_nt855_niz_3801468_1_250824.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_nt855_niz_3801468_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_nt855_niz_3801468_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_nt855_niz_3801468_3.jpg</picture>
+      <description>Ремкомплект двигателя NT855 нижний, арт. 3801468. Набор деталей для ремонта двигателя, подобранных под единую сборку. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Правильно собранный ремкомплект продлевает ресурс двигателя и снижает расход масла и топлива. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>3801468</vendorCode>
+      <param name="Артикул">3801468</param>
+    </offer>
+    <offer id="2865203309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-teploobmennika-sd22</url>
+      <name>Ремкомплект теплообменника SD22 3801199</name>
+      <price>1473</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_teploobmennika_sd22_3801199_1.jpg</picture>
+      <description>Ремкомплект теплообменника SD22, арт. 3801199. Уплотнение удерживает смазку внутри узла и защищает от грязи и влаги. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хорошо иметь в запасе для плановых ремонтов. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>3801199</vendorCode>
+      <param name="Артикул">3801199</param>
+    </offer>
+    <offer id="2865203509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-teploobmennika-na-yavlyaetsya-chastyu-sistemy-dvigatelnoj-ustanovki-buldozera-shantui-sd32-full</url>
+      <name>Ремкомплект теплообменника 45159</name>
+      <price>3000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_teploobmennika_na_dvigatel_sd32_full_45159_sd32ylqxlb_3801198_1.jpg</picture>
+      <description>Ремкомплект теплообменника, арт. 45159/SD32YLQXLB/3801198. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Является частью системы двигательной установки бульдозера Shantui SD32 FULL 45159/SD32YLQXLB/3801198 устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>45159/SD32YLQXLB/3801198</vendorCode>
+      <param name="Артикул">45159/SD32YLQXLB/3801198</param>
+    </offer>
+    <offer id="2865203709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-tnvd-nta855-c280-c360</url>
+      <name>Ремкомплект ТНВД NTA855 C280/C360 3010242</name>
+      <price>2450</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_tnvd_nta855_c280_c360_3010242_1.jpg</picture>
+      <description>Ремкомплект ТНВД NTA855 C280/C360, арт. 3010242. Комплект для капитального или частичного ремонта возвращает двигателю рабочие характеристики. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Всё необходимое для ремонта в одном заказе, меньше времени на поиск и сборку деталей. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>3010242</vendorCode>
+      <param name="Артикул">3010242</param>
+    </offer>
+    <offer id="2865203909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-tnvd-nta855-c360</url>
+      <name>Ремкомплект ТНВД NTA855 C360 4951495</name>
+      <price>2460</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_tnvd_nta855_c360_4951495_1.jpg</picture>
+      <description>Ремкомплект ТНВД NTA855 C360, арт. 4951495. Комплект для капитального или частичного ремонта возвращает двигателю рабочие характеристики. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Экономит время при ремонте и ТО двигателя. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>4951495</vendorCode>
+      <param name="Артикул">4951495</param>
+    </offer>
+    <offer id="2865204109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rolik-shkiv-generatora</url>
+      <name>Ролик (шкив) генератора 213326-20</name>
+      <price>2009</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/rolik_shkiv_generatora_213326-20_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rolik_shkiv_generatora_213326-20_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rolik_shkiv_generatora_213326-20_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rolik_shkiv_generatora_213326-20_5.jpg</picture>
+      <description>Ролик (шкив) генератора, арт. 213326-20. Надёжный узел для замены или ремонта. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хороший выбор для ремонта с расчётом на долгий ресурс. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>213326-20</vendorCode>
+      <param name="Артикул">213326-20</param>
+    </offer>
+    <offer id="2865204309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rolik-natyazhnoj-pompy-nta855-v-sbore</url>
+      <name>Ролик натяжной помпы NTA855 (в сборе) AR45189</name>
+      <price>2544</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/rolik_natyazhnoj_pompy_nta855_v_sbore_ar45189_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rolik_natyazhnoj_pompy_nta855_v_sbore_ar45189_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rolik_natyazhnoj_pompy_nta855_v_sbore_ar45189_1.jpg</picture>
+      <description>Ролик натяжной помпы NTA855 (в сборе), арт. AR45189. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Своевременная замена снижает риск простоя и дорогого ремонта. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>AR45189</vendorCode>
+      <param name="Артикул">AR45189</param>
+    </offer>
+    <offer id="2865204509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rukav</url>
+      <name>Рукав 3082622 Фитинг(М12)-Штуцер(М10)</name>
+      <price>1050</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/rukav_3082622_fitingm12-shtucerm10_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rukav_3082622_fitingm12-shtucerm10_4.jpg</picture>
+      <description>Рукав 3082622 Фитинг(М12)-Штуцер(М10). Гибкий и прочный рукав выдерживает пиковые нагрузки гидравлики. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Свежий рукав исключает утечки и внеплановые простои техники. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3082622</vendorCode>
+      <param name="Артикул">3082622</param>
+    </offer>
+    <offer id="2865204709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-zadnij-kolenvala</url>
+      <name>Сальник задний коленвала 3001772</name>
+      <price>1193</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_zadnij_kolenvala_3001772_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_zadnij_kolenvala_3001772_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_zadnij_kolenvala_3001772_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_zadnij_kolenvala_3001772_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_zadnij_kolenvala_3001772_6.jpg</picture>
+      <description>Сальник задний коленвала, арт. 3001772. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3001772</vendorCode>
+      <param name="Артикул">3001772</param>
+    </offer>
+    <offer id="2865204909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-kolenvala-zadnij-c8-3c-isbe-isde-isf3-8-130-150-14</url>
+      <name>Сальник коленвала задний C8.3C ISBe, ISDe,ISF3.8 130*150*14 3934486</name>
+      <price>1100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_kolenvala_zadnij_c83c_isbe_isdeisf38_130x150x14_3934486_3968563_5259499_3933262_335397_5405392_392_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_kolenvala_zadnij_c83c_isbe_isdeisf38_130x150x14_3934486_3968563_5259499_3933262_335397_5405392_392_1.jpg</picture>
+      <description>Сальник коленвала задний C8.3C ISBe, ISDe,ISF3.8 130*150*14, арт. 3934486/3968563/5259499/3933262/335397/5405392/3925529. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хорошо иметь в запасе для плановых ремонтов. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3934486/3968563/5259499/3933262/335397/5405392/3925529</vendorCode>
+      <param name="Артикул">3934486/3968563/5259499/3933262/335397/5405392/3925529</param>
+    </offer>
+    <offer id="2865205309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-perednij-kolenvala</url>
+      <name>Сальник передний коленвала 3006736</name>
+      <price>676</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_perednij_kolenvala_3006736_3020186_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_perednij_kolenvala_3006736_3020186_1.jpg</picture>
+      <description>Сальник передний коленвала, арт. 3006736/3020186. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хорошо иметь в запасе для плановых ремонтов. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>3006736/3020186</vendorCode>
+      <param name="Артикул">3006736/3020186</param>
+    </offer>
+    <offer id="2865205709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/sedlo-vpusknogo-klapana-nta855</url>
+      <name>Седло впускного клапана NTA855 200354</name>
+      <price>231</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/sedlo_vpusknogo_klapana_nta855_200354_1.jpg</picture>
+      <description>Седло впускного клапана NTA855, арт. 200354. Выдерживает частые циклы срабатывания и высокое давление. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Замена изношенного клапана возвращает системе стабильность и отзывчивость. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>200354</vendorCode>
+      <param name="Артикул">200354</param>
+    </offer>
+    <offer id="2865205909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/sedlo-vypusknogo-klapana-nta855</url>
+      <name>Седло выпускного клапана NTA855 127930</name>
+      <price>256</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/sedlo_vypusknogo_klapana_nta855_127930_1.jpg</picture>
+      <description>Седло выпускного клапана NTA855, арт. 127930. Выдерживает частые циклы срабатывания и высокое давление. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Замена изношенного клапана возвращает системе стабильность и отзывчивость. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>127930</vendorCode>
+      <param name="Артикул">127930</param>
+    </offer>
+    <offer id="2865206109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/solenoid-tnvd-klapan-glusheniya-dvigatelya-nta-glushilka</url>
+      <name>Соленоид ТНВД (клапан глушения двигателя NTA/глушилка) 3018453</name>
+      <price>3448</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/solenoid_tnvd_klapan_glusheniya_dvigatelya_nta_glushilka_3018453_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/solenoid_tnvd_klapan_glusheniya_dvigatelya_nta_glushilka_3018453_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/solenoid_tnvd_klapan_glusheniya_dvigatelya_nta_glushilka_3018453_1.jpg</picture>
+      <description>Соленоид ТНВД (клапан глушения двигателя NTA/глушилка), арт. 3018453. Клапан точно регулирует давление и поток рабочей среды. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Правильная работа клапана защищает насосы и цилиндры. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>3018453</vendorCode>
+      <param name="Артикул">3018453</param>
+    </offer>
+    <offer id="2865206309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/stakan-forsunki</url>
+      <name>Стакан форсунки 3406702</name>
+      <price>629</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/stakan_forsunki_3406702_3011934_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/stakan_forsunki_3406702_3011934_3.jpg</picture>
+      <description>Стакан форсунки, арт. 3406702/3011934. Точная геометрия обеспечивает правильную сборку и посадку. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Замена деформированной детали сохраняет надёжность всего узла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>3406702/3011934</vendorCode>
+      <param name="Артикул">3406702/3011934</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

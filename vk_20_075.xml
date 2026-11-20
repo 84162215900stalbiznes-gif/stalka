@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865469909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-16</url>
+      <name>Втулка 154-61-13141</name>
+      <price>1500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_154-61-13141_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-61-13141_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-61-13141_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-61-13141_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-61-13141_4.jpg</picture>
+      <description>Втулка, арт. 154-61-13141. Втулка в системе управления рабочим оборудованием принимает на себя трение и снижает износ соединения. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD22. Замена изношенной втулки убирает люфт и продлевает ресурс соседних деталей. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-61-13141</vendorCode>
+      <param name="Артикул">154-61-13141</param>
+    </offer>
+    <offer id="2865470109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-17</url>
+      <name>Втулка 154-30-12170</name>
+      <price>1365</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_154-30-12170_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-30-12170_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-30-12170_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-30-12170_1.jpg</picture>
+      <description>Втулка, арт. 154-30-12170. Втулка в ходовой части принимает на себя трение и снижает износ соединения. Применяется в ходовой части бульдозера Shantui SD22. Замена изношенной втулки убирает люфт и продлевает ресурс соседних деталей. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-30-12170</vendorCode>
+      <param name="Артикул">154-30-12170</param>
+    </offer>
+    <offer id="2865470309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-18</url>
+      <name>Втулка 154-78-14224</name>
+      <price>1365</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_154-78-14224_154-78-14223_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-78-14224_154-78-14223_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-78-14224_154-78-14223_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-78-14224_154-78-14223_1.jpg</picture>
+      <description>Втулка, арт. 154-78-14224/154-78-14223. Втулка в узлах отвала и рыхлителя принимает на себя трение и снижает износ соединения. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD22. Замена изношенной втулки убирает люфт и продлевает ресурс соседних деталей. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-78-14224/154-78-14223</vendorCode>
+      <param name="Артикул">154-78-14224/154-78-14223</param>
+    </offer>
+    <offer id="2865470509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-19</url>
+      <name>Втулка 154-63-42320</name>
+      <price>2096</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_154-63-42320_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-63-42320_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-63-42320_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-63-42320_1.jpg</picture>
+      <description>Втулка, арт. 154-63-42320. Втулка в системе управления рабочим оборудованием принимает на себя трение и снижает износ соединения. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD22. Замена изношенной втулки убирает люфт и продлевает ресурс соседних деталей. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-63-42320</vendorCode>
+      <param name="Артикул">154-63-42320</param>
+    </offer>
+    <offer id="2865470709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-20</url>
+      <name>Втулка 154-63-42420</name>
+      <price>1556</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_154-63-42420_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-63-42420_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-63-42420_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-63-42420_1.jpg</picture>
+      <description>Втулка, арт. 154-63-42420. Втулка в системе управления рабочим оборудованием принимает на себя трение и снижает износ соединения. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD22. Замена изношенной втулки убирает люфт и продлевает ресурс соседних деталей. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-63-42420</vendorCode>
+      <param name="Артикул">154-63-42420</param>
+    </offer>
+    <offer id="2865470909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-21</url>
+      <name>Втулка 154-61-13246</name>
+      <price>2145</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_154-61-13246_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-61-13246_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-61-13246_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-61-13246_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-61-13246_7.jpg</picture>
+      <description>Втулка, арт. 154-61-13246. Втулка в системе управления рабочим оборудованием принимает на себя трение и снижает износ соединения. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD22. Замена изношенной втулки убирает люфт и продлевает ресурс соседних деталей. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-61-13246</vendorCode>
+      <param name="Артикул">154-61-13246</param>
+    </offer>
+    <offer id="2865471309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-uplotnitelnoe-10</url>
+      <name>Кольцо уплотнительное 07018-12205</name>
+      <price>2216</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_07018-12205_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_07018-12205_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_07018-12205_4.jpg</picture>
+      <description>Кольцо уплотнительное, арт. 07018-12205. Уплотнительное кольцо в системе управления рабочим оборудованием герметизирует соединение и удерживает давление масла. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD22. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>07018-12205</vendorCode>
+      <param name="Артикул">07018-12205</param>
+    </offer>
+    <offer id="2865471709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/opora-2</url>
+      <name>Опора 154-30-11292</name>
+      <price>6021</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/opora_154-30-11292_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/opora_154-30-11292_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/opora_154-30-11292_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/opora_154-30-11292_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/opora_154-30-11292_6.jpg</picture>
+      <description>Опора, арт. 154-30-11292. Опора в ходовой части удерживает узел и гасит вибрации. Применяется в ходовой части бульдозера Shantui SD22. Замена изношенной опоры снижает вибрацию. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-30-11292</vendorCode>
+      <param name="Артикул">154-30-11292</param>
+    </offer>
+    <offer id="2865471909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-10</url>
+      <name>Палец 216MA-00041</name>
+      <price>1239</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_zveno_216ma-00041_216md-00042_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_zveno_216ma-00041_216md-00042_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_zveno_216ma-00041_216md-00042_4.jpg</picture>
+      <description>Палец, арт. 216MA-00041/216MD-00042. Палец соединяет звенья гусеничной цепи и воспринимает нагрузку при движении. Применяется в ходовой части бульдозера Shantui SD22. Замена изношенных пальцев предотвращает растяжение и разрыв цепи. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>216MA-00041/216MD-00042</vendorCode>
+      <param name="Артикул">216MA-00041/216MD-00042</param>
+    </offer>
+    <offer id="2865472109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-sharikovyj-3</url>
+      <name>Подшипник шариковый 06040-06212</name>
+      <price>623</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_06040-06212_gb276-6212_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_06040-06212_gb276-6212_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_06040-06212_gb276-6212_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_06040-06212_gb276-6212_6.jpg</picture>
+      <description>Подшипник шариковый, арт. 06040-06212. Шариковый подшипник в системе управления рабочим оборудованием обеспечивает плавное вращение и снижает трение. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD22. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>06040-06212 (GB276-6212)</vendorCode>
+      <param name="Артикул">06040-06212 (GB276-6212)</param>
+    </offer>
+    <offer id="2865472309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-sharikovyj-4</url>
+      <name>Подшипник шариковый GB276-6009</name>
+      <price>663</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_gb276-6009_06000-06009_6009_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_gb276-6009_06000-06009_6009_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_gb276-6009_06000-06009_6009_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_gb276-6009_06000-06009_6009_1.jpg</picture>
+      <description>Подшипник шариковый, арт. GB276-6009/06000-06009/6009. Шариковый подшипник в системе управления рабочим оборудованием обеспечивает плавное вращение и снижает трение. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD22. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>GB276-6009/06000-06009/6009</vendorCode>
+      <param name="Артикул">GB276-6009/06000-06009/6009</param>
+    </offer>
+    <offer id="2865472509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/porshen-3</url>
+      <name>Поршень 154-30-11771</name>
+      <price>1474</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/porshen_154-30-11771_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_154-30-11771_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_154-30-11771_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_154-30-11771_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_154-30-11771_12.jpg</picture>
+      <description>Поршень, арт. 154-30-11771. Поршень под давлением смазки перемещает вал натяжителя и создаёт натяг гусеницы. Применяется в ходовой части бульдозера Shantui SD22. Износ поршня и уплотнений ослабляет натяг гусеницы, замена возвращает узлу рабочее усилие. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>154-30-11771</vendorCode>
+      <param name="Артикул">154-30-11771</param>
+    </offer>
+    <offer id="2865472709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rvd-8</url>
+      <name>РВД 154-60-21422</name>
+      <price>6800</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/rvd_154-60-21422.jpg</picture>
+      <description>РВД, арт. 154-60-21422. РВД передаёт рабочую жидкость под высоким давлением и устойчив к вибрациям. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD22. Заменяйте при потливости и трещинах, чтобы не допустить прорыва и потери масла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-60-21422</vendorCode>
+      <param name="Артикул">154-60-21422</param>
+    </offer>
+    <offer id="2865472909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-3</url>
+      <name>Сальник 07438-11162</name>
+      <price>199</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/07438-11162_salnik_1.jpg</picture>
+      <description>Сальник, арт. 07438-11162. Масляное уплотнение в системе управления рабочим оборудованием удерживает смазку и защищает от грязи. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD22. Заменяйте при подтёках масла, чтобы не потерять смазку. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>07438-11162</vendorCode>
+      <param name="Артикул">07438-11162</param>
+    </offer>
+    <offer id="2865473109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-4</url>
+      <name>Сальник 702-12-12390</name>
+      <price>201</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/702-12-12390_salnik_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/702-12-12390_salnik_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/702-12-12390_salnik_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/702-12-12390_salnik_1.jpg</picture>
+      <description>Сальник, арт. 702-12-12390. Масляное уплотнение в системе управления рабочим оборудованием удерживает смазку и защищает от грязи. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD22. Заменяйте при подтёках масла, чтобы не потерять смазку. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>702-12-12390</vendorCode>
+      <param name="Артикул">702-12-12390</param>
+    </offer>
+    <offer id="2865473309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-5</url>
+      <name>Сальник 702-12-12410</name>
+      <price>180</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/702-12-12410_salnik_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/702-12-12410_salnik_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/702-12-12410_salnik_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/702-12-12410_salnik_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/702-12-12410_salnik_1.jpg</picture>
+      <description>Сальник, арт. 702-12-12410. Масляное уплотнение в системе управления рабочим оборудованием удерживает смазку и защищает от грязи. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD22. Заменяйте при подтёках масла, чтобы не потерять смазку. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>702-12-12410</vendorCode>
+      <param name="Артикул">702-12-12410</param>
+    </offer>
+    <offer id="2865473509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/uplotnenie-4</url>
+      <name>Уплотнение 154-61-13150</name>
+      <price>205</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/154-61-13150_uplotnenie_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/154-61-13150_uplotnenie_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/154-61-13150_uplotnenie_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/154-61-13150_uplotnenie_1.jpg</picture>
+      <description>Уплотнение, арт. 154-61-13150. Масляное уплотнение в системе управления рабочим оборудованием удерживает смазку и защищает от грязи. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD22. Заменяйте при подтёках масла, чтобы не потерять смазку. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-61-13150</vendorCode>
+      <param name="Артикул">154-61-13150</param>
+    </offer>
+    <offer id="2865474109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vodilo-v-sbore-2</url>
+      <name>Водило в сборе 154-15-32320T</name>
+      <price>62355</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vodilo_v_sbore_154-15-32320t_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vodilo_v_sbore_154-15-32320t_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vodilo_v_sbore_154-15-32320t_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vodilo_v_sbore_154-15-32320t_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vodilo_v_sbore_154-15-32320t_8.jpg</picture>
+      <description>Водило в сборе, арт. 154-15-32320T. Водило удерживает сателлиты планетарного механизма и передаёт крутящий момент. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Деталь работает под большой нагрузкой, поэтому изношенное водило лучше заменить, пока не повредились сателлиты. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-15-32320T</vendorCode>
+      <param name="Артикул">154-15-32320T</param>
+    </offer>
+    <offer id="2865474709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-22</url>
+      <name>Втулка 154-50-11164</name>
+      <price>2066</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_154-50-11164_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-50-11164_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-50-11164_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-50-11164_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-50-11164_6.jpg</picture>
+      <description>Втулка, арт. 154-50-11164. Втулка в системе управления поворотом и бортовом редукторе принимает на себя трение и снижает износ соединения. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD22. Замена изношенной втулки убирает люфт и продлевает ресурс соседних деталей. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-50-11164</vendorCode>
+      <param name="Артикул">154-50-11164</param>
+    </offer>
+    <offer id="2865475109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-23</url>
+      <name>Втулка 154-50-11171</name>
+      <price>2040</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_154-50-11171_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-50-11171_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-50-11171_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_154-50-11171_1.jpg</picture>
+      <description>Втулка, арт. 154-50-11171. Втулка в системе управления поворотом и бортовом редукторе принимает на себя трение и снижает износ соединения. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD22. Замена изношенной втулки убирает люфт и продлевает ресурс соседних деталей. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-50-11171</vendorCode>
+      <param name="Артикул">154-50-11171</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

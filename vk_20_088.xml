@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346582709">Фильтры для спецтехники</category>
+      <category id="346584909" parentId="346582109">SEM 655D</category>
+      <category id="346585109" parentId="346582709">Фильтры воздушные</category>
+    </categories>
+    <offers>
+    <offer id="2865540309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-15</url>
+      <name>Фильтр воздушный ZLM-30</name>
+      <price>950</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_zlm-30_a-6207-s_kw2036_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_zlm-30_a-6207-s_kw2036_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_zlm-30_a-6207-s_kw2036_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_zlm-30_a-6207-s_kw2036_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_zlm-30_a-6207-s_kw2036_5.jpg</picture>
+      <description>Фильтр воздушный, арт. ZLM-30/A-6207-S/KW2036. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>ZLM-30/A-6207-S/KW2036</vendorCode>
+      <param name="Артикул">ZLM-30/A-6207-S/KW2036</param>
+    </offer>
+    <offer id="2865540509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-16</url>
+      <name>Фильтр воздушный ST40300AB</name>
+      <price>2946</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_st40300ab_st300ab_2474-90512474-9057_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_st40300ab_st300ab_2474-90512474-9057_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_st40300ab_st300ab_2474-90512474-9057_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_st40300ab_st300ab_2474-90512474-9057_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_st40300ab_st300ab_2474-90512474-9057_4.jpg</picture>
+      <description>Фильтр воздушный, арт. ST40300AB/ST300AB/2474-9051+2474-9057. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в двигательные установки. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST40300AB/ST300AB/2474-9051+2474-9057</vendorCode>
+      <param name="Артикул">ST40300AB/ST300AB/2474-9051+2474-9057</param>
+    </offer>
+    <offer id="2865541109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-7</url>
+      <name>Клапан 5217533</name>
+      <price>2523</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/klapan_vozdushnyj_tormoznoj_pod_pedal_w110000100_800901158_slzd-3514002_xm60c_12.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_vozdushnyj_tormoznoj_pod_pedal_w110000100_800901158_slzd-3514002_xm60c_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_vozdushnyj_tormoznoj_pod_pedal_w110000100_800901158_slzd-3514002_xm60c_13.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_vozdushnyj_tormoznoj_pod_pedal_w110000100_800901158_slzd-3514002_xm60c_11.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_vozdushnyj_tormoznoj_pod_pedal_w110000100_800901158_slzd-3514002_xm60c_8.jpg</picture>
+      <description>Клапан, арт. 5217533/W110000140. Надёжный клапан обеспечивает чёткую работу гидро- или топливной системы. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Правильная работа клапана защищает насосы и цилиндры. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>5217533/W110000140</vendorCode>
+      <param name="Артикул">5217533/W110000140</param>
+    </offer>
+    <offer id="2865541309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-gidravlicheskij-2</url>
+      <name>Насос гидравлический W066900000В</name>
+      <price>39750</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_w066900000v_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_w066900000v_13.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_w066900000v_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_w066900000v_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_w066900000v_11.jpg</picture>
+      <description>Насос гидравлический, арт. W066900000В. Насос обеспечивает стабильную подачу рабочей среды в системе. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена защищает двигатель и гидравлику от сбоев. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W066900000В</vendorCode>
+      <param name="Артикул">W066900000В</param>
+    </offer>
+    <offer id="2865542309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/prokladka-15</url>
+      <name>Прокладка 5228255</name>
+      <price>230</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/prokladka_5228255_z520010060_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/prokladka_5228255_z520010060_1.jpg</picture>
+      <description>Прокладка, арт. 5228255. Точный размер и материал гарантируют надёжное уплотнение. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Меняйте при каждой разборке узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>5228255</vendorCode>
+      <param name="Артикул">5228255</param>
+    </offer>
+    <offer id="2865542509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-8</url>
+      <name>Фильтр гидравлический W110015510A</name>
+      <price>860</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_w110015510a_5185260_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_w110015510a_5185260_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_w110015510a_5185260_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_w110015510a_5185260_5.jpg</picture>
+      <description>Фильтр гидравлический, арт. W110015510A 5185260. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>W110015510A 5185260</vendorCode>
+      <param name="Артикул">W110015510A 5185260</param>
+    </offer>
+    <offer id="2865542709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ventilyator-kabiny-1</url>
+      <name>Вентилятор кабины W370000160B</name>
+      <price>2500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/ventilyator_kabiny_d2830-42500-ss_w370000160b_d2830-42500_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ventilyator_kabiny_d2830-42500-ss_w370000160b_d2830-42500_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ventilyator_kabiny_d2830-42500-ss_w370000160b_d2830-42500_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ventilyator_kabiny_d2830-42500-ss_w370000160b_d2830-42500_1.jpg</picture>
+      <description>Вентилятор кабины, арт. W370000160B/D2830-42500. Деталь кабины повышает безопасность и комфорт оператора. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Меньше усталости оператора и выше безопасность. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>W370000160B/D2830-42500</vendorCode>
+      <param name="Артикул">W370000160B/D2830-42500</param>
+    </offer>
+    <offer id="2865542909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/steklo-zadnee-1</url>
+      <name>Стекло заднее Z5B71010800</name>
+      <price>7963</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/steklo_zadnee_levoe_z5b71010800_5368966_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_zadnee_levoe_z5b71010800_5368966_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_zadnee_levoe_z5b71010800_5368966_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_zadnee_levoe_z5b71010800_5368966_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_zadnee_levoe_z5b71010800_5368966_1.jpg</picture>
+      <description>Стекло заднее, арт. Z5B71010800/5368966. Точные размеры упрощают установку, а прочность рассчитана на работу на площадке. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Меньше усталости оператора и выше безопасность. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>Z5B71010800/5368966</vendorCode>
+      <param name="Артикул">Z5B71010800/5368966</param>
+    </offer>
+    <offer id="2865543309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gajka-15</url>
+      <name>Гайка B051742020</name>
+      <price>44</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/gajka_b051742020_5243286_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_b051742020_5243286_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_b051742020_5243286_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_b051742020_5243286_5.jpg</picture>
+      <description>Гайка, арт. B051742020/5243286. Крепёжный элемент, от которого зависит надёжность соединения. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Правильный крепёж помогает избежать самораскручивания и поломок. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>B051742020/5243286</vendorCode>
+      <param name="Артикул">B051742020/5243286</param>
+    </offer>
+    <offer id="2865543909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-10</url>
+      <name>Подшипник 27314E</name>
+      <price>2800</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_27314e_b120400017_5219959_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_27314e_b120400017_5219959_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_27314e_b120400017_5219959_1.jpg</picture>
+      <description>Подшипник, арт. 27314E B120400017 5219959. Подшипник обеспечивает плавное вращение и снижает трение в узле. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена обходится дешевле ремонта узла целиком. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>27314E B120400017 5219959</vendorCode>
+      <param name="Артикул">27314E B120400017 5219959</param>
+    </offer>
+    <offer id="2865544109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-11</url>
+      <name>Подшипник B120330004</name>
+      <price>1900</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_b120330004_5219954_nup308ev_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_b120330004_5219954_nup308ev_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_b120330004_5219954_nup308ev_3.jpg</picture>
+      <description>Подшипник, арт. B120330004 5219954 NUP308EV. Подшипник обеспечивает плавное вращение и снижает трение в узле. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Качественный подшипник продлевает ресурс редукторов, мостов и ступиц. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>B120330004 5219954 NUP308EV</vendorCode>
+      <param name="Артикул">B120330004 5219954 NUP308EV</param>
+    </offer>
+    <offer id="2865545309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podushka-kabiny-1</url>
+      <name>Подушка кабины W105000000A</name>
+      <price>1068</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/podushka_kabiny_w105000000a_5228073_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podushka_kabiny_w105000000a_5228073_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podushka_kabiny_w105000000a_5228073_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podushka_kabiny_w105000000a_5228073_1.jpg</picture>
+      <description>Подушка кабины, арт. W105000000A 5228073. Рассчитана на тяжёлую работу и перепады температур. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Замена изношенных опор снижает вибрацию и шум. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>W105000000A 5228073</vendorCode>
+      <param name="Артикул">W105000000A 5228073</param>
+    </offer>
+    <offer id="2865545509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-12</url>
+      <name>Подшипник B120126022</name>
+      <price>1429</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_b120126022_06040-06212_6212_c4_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_b120126022_06040-06212_6212_c4_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_b120126022_06040-06212_6212_c4_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_b120126022_06040-06212_6212_c4_1.jpg</picture>
+      <description>Подшипник, арт. B120126022. Подшипник обеспечивает плавное вращение и снижает трение в узле. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена обходится дешевле ремонта узла целиком. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>B120126022</vendorCode>
+      <param name="Артикул">B120126022</param>
+    </offer>
+    <offer id="2865545709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-13</url>
+      <name>Подшипник B121134023</name>
+      <price>992</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_b121134023_50308_6308n_c4_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_b121134023_50308_6308n_c4_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_b121134023_50308_6308n_c4_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_b121134023_50308_6308n_c4_1.jpg</picture>
+      <description>Подшипник, арт. B121134023/50308/6308N/C4. Точная геометрия обеспечивает тихий и ровный ход. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена обходится дешевле ремонта узла целиком. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>B121134023/50308/6308N/C4</vendorCode>
+      <param name="Артикул">B121134023/50308/6308N/C4</param>
+    </offer>
+    <offer id="2865545909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-14</url>
+      <name>Подшипник В120144529</name>
+      <price>3182</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_b120144529_6409_c4_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_b120144529_6409_c4_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_b120144529_6409_c4_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_b120144529_6409_c4_1.jpg</picture>
+      <description>Подшипник, арт. В120144529/6409. Точная геометрия обеспечивает тихий и ровный ход. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Качественный подшипник продлевает ресурс редукторов, мостов и ступиц. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>В120144529/6409</vendorCode>
+      <param name="Артикул">В120144529/6409</param>
+    </offer>
+    <offer id="2865546109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-15</url>
+      <name>Подшипник В120330001</name>
+      <price>3061</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_v120330001_92312e_nu312em_c4_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_v120330001_92312e_nu312em_c4_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_v120330001_92312e_nu312em_c4_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_v120330001_92312e_nu312em_c4_1.jpg</picture>
+      <description>Подшипник, арт. В120330001/92312E. Подшипник обеспечивает плавное вращение и снижает трение в узле. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Качественный подшипник продлевает ресурс редукторов, мостов и ступиц. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>В120330001/92312E</vendorCode>
+      <param name="Артикул">В120330001/92312E</param>
+    </offer>
+    <offer id="2865546909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-gidrocilindra-oprokidyvaniya-kovsha-sem655d-1</url>
+      <name>Ремкомплект гидроцилиндра опрокидывания ковша SEM655D W050000020</name>
+      <price>2568</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/w050000020.jpg</picture>
+      <picture>https://stalbiznes.ru/d/w050000020_2.jpg</picture>
+      <description>Ремкомплект гидроцилиндра опрокидывания ковша SEM655D, арт. W050000020. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Недорогая позиция, которая спасает дорогостоящие агрегаты. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>W050000020</vendorCode>
+      <param name="Артикул">W050000020</param>
+    </offer>
+    <offer id="2865547109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ukazatel-temperatury-vody-1</url>
+      <name>Указатель температуры воды W110002810</name>
+      <price>1140</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/ukazatel_temperatury_vody_w110002810_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ukazatel_temperatury_vody_w110002810_2.jpg</picture>
+      <description>Указатель температуры воды, арт. W110002810. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта и ТО. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>W110002810</vendorCode>
+      <param name="Артикул">W110002810</param>
+    </offer>
+    <offer id="2865547309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ukazatel-temperatury-masla-1</url>
+      <name>Указатель температуры масла W110002830</name>
+      <price>1140</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/ukazatel_temperatury_masla_w110002830_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ukazatel_temperatury_masla_w110002830_3.jpg</picture>
+      <description>Указатель температуры масла, арт. W110002830. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта и ТО. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>W110002830</vendorCode>
+      <param name="Артикул">W110002830</param>
+    </offer>
+    <offer id="2865547509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-21</url>
+      <name>Шайба Z520021110</name>
+      <price>304</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_z520021110_4314599_1.jpg</picture>
+      <description>Шайба, арт. Z520021110/4314599. Прочный крепёж рассчитан на высокие нагрузки спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Мелочь, которую удобно заказать вместе с основной деталью. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>Z520021110/4314599</vendorCode>
+      <param name="Артикул">Z520021110/4314599</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

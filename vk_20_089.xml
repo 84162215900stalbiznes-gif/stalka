@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346582509">Адаптеры, коронки, зубья</category>
+      <category id="346584509" parentId="346582109">XCMG LW300 и ZL30</category>
+      <category id="346584709" parentId="346582109">XCMG LW500 и ZL50</category>
+      <category id="346584909" parentId="346582109">SEM 655D</category>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865547709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-22</url>
+      <name>Шайба Z520010090</name>
+      <price>410</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_z520010090_5185843_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_z520010090_5185843_1.jpg</picture>
+      <description>Шайба, арт. Z520010090/5185843. Крепёжный элемент, от которого зависит надёжность соединения. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Мелочь, которую удобно заказать вместе с основной деталью. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>Z520010090/5185843</vendorCode>
+      <param name="Артикул">Z520010090/5185843</param>
+    </offer>
+    <offer id="2865547909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-regulirovochnaya-1</url>
+      <name>Шайба регулировочная Z420020070</name>
+      <price>304</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_regulirovochnaya_z420020070_4314606_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_regulirovochnaya_z420020070_4314606_1.jpg</picture>
+      <description>Шайба регулировочная, арт. Z420020070/4314606. Крепёж надёжно фиксирует узлы и не ослабевает под вибрацией. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Мелочь, которую удобно заказать вместе с основной деталью. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>Z420020070/4314606</vendorCode>
+      <param name="Артикул">Z420020070/4314606</param>
+    </offer>
+    <offer id="2865548109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-regulirovochnaya-2</url>
+      <name>Шайба регулировочная Z420020020</name>
+      <price>304</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_regulirovochnaya_z420020020_4314605_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_regulirovochnaya_z420020020_4314605_1.jpg</picture>
+      <description>Шайба регулировочная, арт. Z420020020/4314605. Крепёж надёжно фиксирует узлы и не ослабевает под вибрацией. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Правильный крепёж помогает избежать самораскручивания и поломок. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>Z420020020/4314605</vendorCode>
+      <param name="Артикул">Z420020020/4314605</param>
+    </offer>
+    <offer id="2865548309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-regulirovochnaya-3</url>
+      <name>Шайба регулировочная Z520021120</name>
+      <price>303</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_regulirovochnaya_z520021120_4314600_1.jpg</picture>
+      <description>Шайба регулировочная, арт. Z520021120/4314600. Прочный крепёж рассчитан на высокие нагрузки спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Мелочь, которую удобно заказать вместе с основной деталью. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>Z520021120/4314600</vendorCode>
+      <param name="Артикул">Z520021120/4314600</param>
+    </offer>
+    <offer id="2865548509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/flanec-12</url>
+      <name>Фланец Z510210040</name>
+      <price>4407</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/flanec_z510210040_tr1-200_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_z510210040_tr1-200_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_z510210040_tr1-200_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_z510210040_tr1-200_12.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_z510210040_tr1-200_4.jpg</picture>
+      <description>Фланец, арт. Z510210040/TR1-200. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена снижает риск простоя и дорогого ремонта. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>Z510210040/TR1-200</vendorCode>
+      <param name="Артикул">Z510210040/TR1-200</param>
+    </offer>
+    <offer id="2865549109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-regulirovochnaya-4</url>
+      <name>Шайба регулировочная Z520020080</name>
+      <price>240</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_regulirovochnaya_z520020080_5228263_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_regulirovochnaya_z520020080_5228263_1.jpg</picture>
+      <description>Шайба регулировочная, арт. Z520020080/5228263. Крепёж надёжно фиксирует узлы и не ослабевает под вибрацией. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Мелочь, которую удобно заказать вместе с основной деталью. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>Z520020080/5228263</vendorCode>
+      <param name="Артикул">Z520020080/5228263</param>
+    </offer>
+    <offer id="2865549509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-17</url>
+      <name>Подшипник GB283-84</name>
+      <price>3200</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_gb283-84_3g32217_nu217m_c3_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_gb283-84_3g32217_nu217m_c3_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_gb283-84_3g32217_nu217m_c3_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_gb283-84_3g32217_nu217m_c3_5.jpg</picture>
+      <description>Подшипник, арт. GB283-84 (3G32217)/NU217M/C3. Надёжный подшипник выдерживает радиальные и осевые нагрузки. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Замена по первым признакам шума и люфта защищает валы и корпуса от разрушения. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>GB283-84 (3G32217)/NU217M/C3</vendorCode>
+      <param name="Артикул">GB283-84 (3G32217)/NU217M/C3</param>
+    </offer>
+    <offer id="2865549909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-rolikovyj-14</url>
+      <name>Подшипник роликовый 32217</name>
+      <price>3250</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_32217_gb_t297-1994_800500278_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_32217_gb_t297-1994_800500278_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_32217_gb_t297-1994_800500278_1.jpg</picture>
+      <description>Подшипник роликовый, арт. 32217/(GB/T297-1994)/800500278. Надёжный подшипник выдерживает радиальные и осевые нагрузки. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Своевременная замена обходится дешевле ремонта узла целиком. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>32217/(GB/T297-1994)/800500278</vendorCode>
+      <param name="Артикул">32217/(GB/T297-1994)/800500278</param>
+    </offer>
+    <offer id="2865550109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen-11</url>
+      <name>Ремень 8PK1714</name>
+      <price>880</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_8pk1714_d16a-106-02a_lw500f_d9-220_1.jpg</picture>
+      <description>Ремень, арт. 8PK1714/D16A-106-02+A/LW500F/D9-220. Деталь передаёт усилие и обеспечивает стабильную работу навесных агрегатов. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Заменяйте по регламенту, чтобы избежать внезапной остановки техники. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>8PK1714/D16A-106-02+A/LW500F/D9-220</vendorCode>
+      <param name="Артикул">8PK1714/D16A-106-02+A/LW500F/D9-220</param>
+    </offer>
+    <offer id="2865550909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-36</url>
+      <name>Втулка ZL20-032003</name>
+      <price>2258</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_zl20-032003_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_zl20-032003_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_zl20-032003_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_zl20-032003_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_zl20-032003_5.jpg</picture>
+      <description>Втулка, арт. ZL20-032003. Снижает люфты и биения в сопряжении. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Замена изношенной втулки вовремя возвращает узлу точность и спасает соседние детали. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ZL20-032003</vendorCode>
+      <param name="Артикул">ZL20-032003</param>
+    </offer>
+    <offer id="2865551109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-18</url>
+      <name>Подшипник 54100005</name>
+      <price>2600</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_54100005_2007122e_hr32022xj_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_54100005_2007122e_hr32022xj_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_54100005_2007122e_hr32022xj_4.jpg</picture>
+      <description>Подшипник, арт. 54100005/2007122Е. Подшипник обеспечивает плавное вращение и снижает трение в узле. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Качественный подшипник продлевает ресурс редукторов, мостов и ступиц. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>54100005/2007122Е</vendorCode>
+      <param name="Артикул">54100005/2007122Е</param>
+    </offer>
+    <offer id="2865551709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-20</url>
+      <name>Вал 1S02020</name>
+      <price>2388</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_1s02020_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_1s02020_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_1s02020_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_1s02020_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_1s02020_5.jpg</picture>
+      <description>Вал, арт. 1S02020. Прочная конструкция рассчитана на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты бульдозеров SHEHWA. Замена изношенных деталей предотвращает дорогой ремонт агрегата. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>1S02020</vendorCode>
+      <param name="Артикул">1S02020</param>
+    </offer>
+    <offer id="2865551909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-turbiny-1</url>
+      <name>Вал турбины 1S04026</name>
+      <price>10990</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_turbiny_1s04026_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_turbiny_1s04026_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_turbiny_1s04026_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_turbiny_1s04026_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_turbiny_1s04026_5.jpg</picture>
+      <description>Вал турбины, арт. 1S04026. Прочная конструкция рассчитана на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты бульдозеров SHEHWA. Хороший выбор для ремонта трансмиссии с расчётом на долгий ресурс. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>1S04026</vendorCode>
+      <param name="Артикул">1S04026</param>
+    </offer>
+    <offer id="2865552509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-19</url>
+      <name>Подшипник GB295-1983</name>
+      <price>2949</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_gb295-1983_3g346209_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_gb295-1983_3g346209_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_gb295-1983_3g346209_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_gb295-1983_3g346209_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_gb295-1983_3g346209_6.jpg</picture>
+      <description>Подшипник, арт. GB295-1983/3G346209. Точная геометрия обеспечивает тихий и ровный ход. Устанавливается в узлы и агрегаты бульдозеров SHEHWA. Своевременная замена обходится дешевле ремонта узла целиком. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>GB295-1983/3G346209</vendorCode>
+      <param name="Артикул">GB295-1983/3G346209</param>
+    </offer>
+    <offer id="2865552709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-stopornoe-12</url>
+      <name>Кольцо стопорное 2114-1849</name>
+      <price>54</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_stopornoe_2114-1849_114-00246_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_stopornoe_2114-1849_114-00246_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_stopornoe_2114-1849_114-00246_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_stopornoe_2114-1849_114-00246_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_stopornoe_2114-1849_114-00246_5.jpg</picture>
+      <description>Кольцо стопорное, арт. 2114-1849/114-00246. Эластичное уплотнение защищает от течи масла и попадания грязи. Устанавливается в узлы и агрегаты рабочего оборудования. Недорогая позиция, которую лучше всегда иметь на складе. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>2114-1849/114-00246</vendorCode>
+      <param name="Артикул">2114-1849/114-00246</param>
+    </offer>
+    <offer id="2865553509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/koronka-4</url>
+      <name>Коронка 40AMRE</name>
+      <price>3863</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/koronka_40amre_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_40amre_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_40amre_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_40amre_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_40amre_7.jpg</picture>
+      <description>Коронка, арт. 40AMRE. Износостойкий металл рассчитан на абразивную среду и ударные нагрузки. Устанавливается в узлы и агрегаты рабочего оборудования. Вовремя замените изношенные элементы, чтобы не повредить основу ковша или отвала. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>40AMRE</vendorCode>
+      <param name="Артикул">40AMRE</param>
+    </offer>
+    <offer id="2865554109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/koronka-7</url>
+      <name>Коронка 61NA-31310RC</name>
+      <price>4120</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/koronka_61na-31310rc_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_61na-31310rc_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_61na-31310rc_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_61na-31310rc_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_61na-31310rc_6.jpg</picture>
+      <description>Коронка, арт. 61NA-31310RC. Рабочий элемент принимает на себя износ при резании и копании грунта. Устанавливается в узлы и агрегаты рабочего оборудования. Вовремя замените изношенные элементы, чтобы не повредить основу ковша или отвала. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>61NA-31310RC</vendorCode>
+      <param name="Артикул">61NA-31310RC</param>
+    </offer>
+    <offer id="2865554509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/koronka-9</url>
+      <name>Коронка 35S</name>
+      <price>1255</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/koronka_35s_4427919_4241728_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_35s_4427919_4241728_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_35s_4427919_4241728_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_35s_4427919_4241728_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_35s_4427919_4241728_5.jpg</picture>
+      <description>Коронка, арт. 35S/4427919/4241728. Деталь, которая определяет эффективность навесного оборудования. Устанавливается в узлы и агрегаты рабочего оборудования. Свежие режущие элементы повышают производительность и снижают расход топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>35S/4427919/4241728</vendorCode>
+      <param name="Артикул">35S/4427919/4241728</param>
+    </offer>
+    <offer id="2865554909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/koronka-kovsha-skalnaya-pc400-1</url>
+      <name>Коронка ковша скальная PC400 208-70-14152RC</name>
+      <price>3705</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/koronka_kovsha_pc400_208-70-14152rc_forged_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_kovsha_pc400_208-70-14152rc_forged_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_kovsha_pc400_208-70-14152rc_forged_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_kovsha_pc400_208-70-14152rc_forged_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_kovsha_pc400_208-70-14152rc_forged_6.jpg</picture>
+      <description>Коронка ковша скальная PC400, арт. 208-70-14152RC forged. Износостойкий металл рассчитан на абразивную среду и ударные нагрузки. Устанавливается в узлы и агрегаты рабочего оборудования. Рекомендуем менять комплектом для равномерного износа. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>208-70-14152RC forged</vendorCode>
+      <param name="Артикул">208-70-14152RC forged</param>
+    </offer>
+    <offer id="2865555109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/koronka-ryhlitelya-buldozera-1</url>
+      <name>Коронка рыхлителя бульдозера (красная) 175-78-31230</name>
+      <price>4115</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/koronka_ryhlitelya_buldozera_175-78-31230_krasnaya_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_ryhlitelya_buldozera_175-78-31230_krasnaya_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_ryhlitelya_buldozera_175-78-31230_krasnaya_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_ryhlitelya_buldozera_175-78-31230_krasnaya_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_ryhlitelya_buldozera_175-78-31230_krasnaya_6.jpg</picture>
+      <description>Коронка рыхлителя бульдозера (красная), арт. 175-78-31230. Деталь, которая определяет эффективность навесного оборудования. Устанавливается в узлы и агрегаты рабочего оборудования. Вовремя замените изношенные элементы, чтобы не повредить основу ковша или отвала. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-78-31230</vendorCode>
+      <param name="Артикул">175-78-31230</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

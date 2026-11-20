@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346586309" parentId="346582909">Cummins NTA855C280, NTA855C360</category>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865066309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kryshka-g-baka</url>
+      <name>Крышка гидробака 07051-20000</name>
+      <price>536</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kryshka_gidrobaka_07051-20000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_gidrobaka_07051-20000_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_gidrobaka_07051-20000_1.jpg</picture>
+      <description>Крышка гидробака, арт. 07051-20000. Крышка гидробака герметично закрывает бак и защищает масло от грязи. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Замена повреждённой крышки сохраняет чистоту масла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>07051-20000</vendorCode>
+      <param name="Артикул">07051-20000</param>
+    </offer>
+    <offer id="2865066509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kryshka-pylnik</url>
+      <name>Крышка/пыльник 154-27-12152</name>
+      <price>10343</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kryshka_pylnik_154-27-12152_1.jpg</picture>
+      <description>Крышка/пыльник, арт. 154-27-12152. Крышка в системе управления поворотом и бортовом редукторе закрывает узел и защищает его от грязи и влаги. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Замена повреждённой крышки сохраняет герметичность узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>154-27-12152</vendorCode>
+      <param name="Артикул">154-27-12152</param>
+    </offer>
+    <offer id="2865067109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-upravleniya</url>
+      <name>Насос управления 07440-72202</name>
+      <price>10310</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_upravleniya_sd32_07440-72202_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_upravleniya_sd32_07440-72202_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_upravleniya_sd32_07440-72202_12.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_upravleniya_sd32_07440-72202_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_upravleniya_sd32_07440-72202_13.jpg</picture>
+      <description>Насос управления, арт. 07440-72202. Насос подаёт масло в систему управления поворотом и создаёт рабочее давление. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Падение давления масла в системе — признак износа насоса, замена возвращает управлению отзывчивость. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>07440-72202</vendorCode>
+      <param name="Артикул">07440-72202</param>
+    </offer>
+    <offer id="2865067309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/o-kolco</url>
+      <name>О-Кольцо 07000-15445</name>
+      <price>300</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/o-kolco_07000-15445_07000-05445_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/o-kolco_07000-15445_07000-05445_1.jpg</picture>
+      <description>О-Кольцо, арт. 07000-15445/07000-05445. Уплотнительное кольцо в гидротрансформаторе и коробке передач герметизирует соединение и удерживает давление масла. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>07000-15445/07000-05445</vendorCode>
+      <param name="Артикул">07000-15445/07000-05445</param>
+    </offer>
+    <offer id="2865067709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/opora-balansirnoj-balki</url>
+      <name>Опора балансирной балки 175-50-22131A</name>
+      <price>10913</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/opora_balansirnoj_balki_175-50-22131a_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/opora_balansirnoj_balki_175-50-22131a_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/opora_balansirnoj_balki_175-50-22131a_1.jpg</picture>
+      <description>Опора балансирной балки, арт. 175-50-22131A. Опора удерживает балансирную балку и воспринимает нагрузку подвески. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Замена изношенной опоры убирает люфт балки. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-50-22131A</vendorCode>
+      <param name="Артикул">175-50-22131A</param>
+    </offer>
+    <offer id="2865067909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/opora-podderzhivayushchego-katka</url>
+      <name>Опора поддерживающего катка 175-30-25184</name>
+      <price>5437</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/opora_podderzhivayushchego_katka_175-30-25184_1.jpg</picture>
+      <description>Опора поддерживающего катка, арт. 175-30-25184. Опора удерживает поддерживающий каток на раме ходовой. Применяется в ходовой части бульдозера Shantui SD32. Замена изношенной опоры убирает люфт катка. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-30-25184</vendorCode>
+      <param name="Артикул">175-30-25184</param>
+    </offer>
+    <offer id="2865068109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/opora-podshipnika</url>
+      <name>Опора подшипника 154-21-12161</name>
+      <price>9680</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/opora_podshipnika_154-21-12161_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/opora_podshipnika_154-21-12161_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/opora_podshipnika_154-21-12161_11.jpg</picture>
+      <picture>https://stalbiznes.ru/d/opora_podshipnika_154-21-12161_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/opora_podshipnika_154-21-12161_12.jpg</picture>
+      <description>Опора подшипника, арт. 154-21-12161. Опора удерживает подшипник в нужном положении. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Замена изношенной опоры убирает люфт и защищает подшипник. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-21-12161</vendorCode>
+      <param name="Артикул">154-21-12161</param>
+    </offer>
+    <offer id="2865068309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/plastina-zashchitnaya-zadnyaya-levaya</url>
+      <name>Пластина защитная задняя левая 178-30-12140</name>
+      <price>8788</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/plastina_zashchitnaya_zadnyaya_levaya_178-30-12140_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_zashchitnaya_zadnyaya_levaya_178-30-12140_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_zashchitnaya_zadnyaya_levaya_178-30-12140_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_zashchitnaya_zadnyaya_levaya_178-30-12140_1.jpg</picture>
+      <description>Пластина защитная задняя левая, арт. 178-30-12140. Защитная пластина закрывает узлы от грязи и ударов. Применяется в ходовой части бульдозера Shantui SD32. Замена изношенной пластины сохраняет узлы. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>178-30-12140</vendorCode>
+      <param name="Артикул">178-30-12140</param>
+    </offer>
+    <offer id="2865068509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/plastina-zashchitnaya-zadnyaya-pravaya</url>
+      <name>Пластина защитная задняя правая 178-30-12150</name>
+      <price>8788</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/plastina_zashchitnaya_zadnyaya_pravaya_178-30-12150_2.jpg</picture>
+      <description>Пластина защитная задняя правая, арт. 178-30-12150. Защитная пластина закрывает узлы от грязи и ударов. Применяется в ходовой части бульдозера Shantui SD32. Замена изношенной пластины сохраняет узлы. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>178-30-12150</vendorCode>
+      <param name="Артикул">178-30-12150</param>
+    </offer>
+    <offer id="2865068709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/plastina-zashchitnaya-perednyaya-levaya</url>
+      <name>Пластина защитная передняя левая 178-30-12161A</name>
+      <price>7667</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/plastina_zashchitnaya_perednyaya_levaya_178-30-12161a_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_zashchitnaya_perednyaya_levaya_178-30-12161a_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_zashchitnaya_perednyaya_levaya_178-30-12161a_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_zashchitnaya_perednyaya_levaya_178-30-12161a_1.jpg</picture>
+      <description>Пластина защитная передняя левая, арт. 178-30-12161A. Защитная пластина закрывает узлы от грязи и ударов. Применяется в ходовой части бульдозера Shantui SD32. Замена изношенной пластины сохраняет узлы. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>178-30-12161A</vendorCode>
+      <param name="Артикул">178-30-12161A</param>
+    </offer>
+    <offer id="2865068909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/plastina-zashchitnaya-perednyaya-pravaya</url>
+      <name>Пластина защитная передняя правая 178-30-12171A</name>
+      <price>7667</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/plastina_zashchitnaya_perednyaya_pravaya_178-30-12171a.jpg</picture>
+      <description>Пластина защитная передняя правая, арт. 178-30-12171A. Защитная пластина закрывает узлы от грязи и ударов. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Замена изношенной пластины сохраняет узлы. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>178-30-12171A</vendorCode>
+      <param name="Артикул">178-30-12171A</param>
+    </offer>
+    <offer id="2865069109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/plastina-levaya</url>
+      <name>Пластина левая 175-27-32611</name>
+      <price>16136</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/plastina_levaya_175-27-32611_1.jpg</picture>
+      <description>Пластина левая, арт. 175-27-32611. Пластина в системе управления поворотом и бортовом редукторе фиксирует детали узла и не даёт им смещаться. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Деформированную пластину лучше заменить при разборке. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-27-32611</vendorCode>
+      <param name="Артикул">175-27-32611</param>
+    </offer>
+    <offer id="2865069509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/plastina-stopornaya</url>
+      <name>Пластина стопорная 16Y-16-00019</name>
+      <price>400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/plastina_stopornaya_16y-16-00019_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_stopornaya_16y-16-00019_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_stopornaya_16y-16-00019_1.jpg</picture>
+      <description>Пластина стопорная, арт. 16Y-16-00019. Стопорная деталь в системе управления поворотом и бортовом редукторе не даёт крепежу самоотвинчиваться. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Недорогая деталь, которая защищает узел от серьёзной поломки. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-16-00019</vendorCode>
+      <param name="Артикул">16Y-16-00019</param>
+    </offer>
+    <offer id="2865069709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podushka</url>
+      <name>Подушка 175-50-12110</name>
+      <price>2122</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podushka_175-50-12110_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podushka_175-50-12110_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podushka_175-50-12110_4.jpg</picture>
+      <description>Подушка, арт. 175-50-12110. Деталь в системе управления поворотом и бортовом редукторе удерживает узел и гасит вибрации. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Замена изношенной детали снижает вибрации и люфт. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-50-12110</vendorCode>
+      <param name="Артикул">175-50-12110</param>
+    </offer>
+    <offer id="2865069909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-rolikovyj</url>
+      <name>Подшипник роликовый 06000-22210</name>
+      <price>869</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_06000-22210_gb288-22210c_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_06000-22210_gb288-22210c_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_06000-22210_gb288-22210c_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_06000-22210_gb288-22210c_1.jpg</picture>
+      <description>Подшипник роликовый, арт. 06000-22210/GB288-22210C. Роликовый подшипник в системе управления поворотом и бортовом редукторе выдерживает высокие радиальные нагрузки и обеспечивает плавное вращение. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>06000-22210/GB288-22210C</vendorCode>
+      <param name="Артикул">06000-22210/GB288-22210C</param>
+    </offer>
+    <offer id="2865070109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-sharikovyj-60-130-31</url>
+      <name>Подшипник шариковый (60*130*31) 06040-06312</name>
+      <price>803</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_60h130h31_06040-06312_gb276-6312c4_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_60h130h31_06040-06312_gb276-6312c4_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_60h130h31_06040-06312_gb276-6312c4_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_60h130h31_06040-06312_gb276-6312c4_1.jpg</picture>
+      <description>Подшипник шариковый (60*130*31), арт. 06040-06312/GB276-6312C4. Шариковый подшипник в системе управления поворотом и бортовом редукторе обеспечивает плавное вращение и снижает трение. Типоразмер 60х130х31 мм. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>06040-06312/GB276-6312C4</vendorCode>
+      <param name="Артикул">06040-06312/GB276-6312C4</param>
+    </offer>
+    <offer id="2865070309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/probka</url>
+      <name>Пробка 07040-13618</name>
+      <price>514</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/probka_07040-13618_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/probka_07040-13618_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/probka_07040-13618_1.jpg</picture>
+      <description>Пробка, арт. 07040-13618. Пробка герметично закрывает отверстие или сливной канал. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Замена повреждённой пробки исключает течи. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>07040-13618</vendorCode>
+      <param name="Артикул">07040-13618</param>
+    </offer>
+    <offer id="2865070509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/prokladka</url>
+      <name>Прокладка 400540</name>
+      <price>110</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/prokladka_400540_1.jpg</picture>
+      <description>Прокладка, арт. 400540. Предотвращает течи масла, охлаждающей жидкости и выхлопных газов. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Недорогая деталь, которая защищает от серьёзных последствий течи. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>400540</vendorCode>
+      <param name="Артикул">400540</param>
+    </offer>
+    <offer id="2865070709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/stopor</url>
+      <name>Стопор 04081-07012</name>
+      <price>90</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/stopor_04081-07012_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/stopor_04081-07012_1.jpg</picture>
+      <description>Стопор, арт. 04081-07012. Стопорная деталь в системе управления поворотом и бортовом редукторе не даёт крепежу самоотвинчиваться. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Недорогая деталь, которая защищает узел от серьёзной поломки. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>04081-07012</vendorCode>
+      <param name="Артикул">04081-07012</param>
+    </offer>
+    <offer id="2865071509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/support</url>
+      <name>Суппорт 175-27-31510</name>
+      <price>12730</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/support_175-27-31510_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/support_175-27-31510_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/support_175-27-31510_3.jpg</picture>
+      <description>Суппорт, арт. 175-27-31510. Суппорт удерживает и направляет детали узла. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Замена износившегося суппорта убирает люфт. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-27-31510</vendorCode>
+      <param name="Артикул">175-27-31510</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

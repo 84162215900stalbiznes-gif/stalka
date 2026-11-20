@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865480909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-23</url>
+      <name>Шестерня 154-27-12110</name>
+      <price>69330</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_154-27-12110.png</picture>
+      <description>Шестерня, арт. 154-27-12110. Шестерня в системе управления поворотом и бортовом редукторе передаёт крутящий момент и рассчитана на высокие нагрузки. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD22. Износ зубьев даёт шум и потерю момента, замена вовремя защищает смежные детали. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-27-12110</vendorCode>
+      <param name="Артикул">154-27-12110</param>
+    </offer>
+    <offer id="2865481109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-24</url>
+      <name>Шестерня 154-21-22120</name>
+      <price>30984</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_154-21-22120_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-21-22120_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-21-22120_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-21-22120_1.jpg</picture>
+      <description>Шестерня, арт. 154-21-22120. Шестерня в системе управления поворотом и бортовом редукторе передаёт крутящий момент и рассчитана на высокие нагрузки. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD22. Износ зубьев даёт шум и потерю момента, замена вовремя защищает смежные детали. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-21-22120</vendorCode>
+      <param name="Артикул">154-21-22120</param>
+    </offer>
+    <offer id="2865481309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shponka-3</url>
+      <name>Шпонка 154-27-11330</name>
+      <price>411</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shponka_154-27-11330_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shponka_154-27-11330_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shponka_154-27-11330_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shponka_154-27-11330_1.jpg</picture>
+      <description>Шпонка, арт. 154-27-11330. Шпонка в системе управления поворотом и бортовом редукторе соединяет вал с насаживаемой деталью и исключает проворот. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD22. Смятую шпонку лучше заменить при разборке, чтобы не разбить посадку. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-27-11330</vendorCode>
+      <param name="Артикул">154-27-11330</param>
+    </offer>
+    <offer id="2865481509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-11</url>
+      <name>Вал 154-13-52520</name>
+      <price>12988</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_154-13-52520_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_154-13-52520_1.jpg</picture>
+      <description>Вал, арт. 154-13-52520. Вал в гидротрансформаторе и коробке передач передаёт вращение и рассчитан на высокие нагрузки. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Износ шлицев и посадочных мест даёт люфт, замена вовремя защищает смежные узлы. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-13-52520</vendorCode>
+      <param name="Артикул">154-13-52520</param>
+    </offer>
+    <offer id="2865481709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-12</url>
+      <name>Вал 154-13-41651</name>
+      <price>5404</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_154-13-41651_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_154-13-41651_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_154-13-41651_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_154-13-41651_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_154-13-41651_4.jpg</picture>
+      <description>Вал, арт. 154-13-41651. Вал в гидротрансформаторе и коробке передач передаёт вращение и рассчитан на высокие нагрузки. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Износ шлицев и посадочных мест даёт люфт, замена вовремя защищает смежные узлы. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-13-41651</vendorCode>
+      <param name="Артикул">154-13-41651</param>
+    </offer>
+    <offer id="2865481909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-13</url>
+      <name>Вал 155-15-12551</name>
+      <price>890</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_155-15-12551_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_155-15-12551_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_155-15-12551_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_155-15-12551_1.jpg</picture>
+      <description>Вал, арт. 155-15-12551. Вал в гидротрансформаторе и коробке передач передаёт вращение и рассчитан на высокие нагрузки. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Износ шлицев и посадочных мест даёт люфт, замена вовремя защищает смежные узлы. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>155-15-12551</vendorCode>
+      <param name="Артикул">155-15-12551</param>
+    </offer>
+    <offer id="2865482109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-14</url>
+      <name>Вал 154-15-32530</name>
+      <price>1487</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_154-15-32530_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_154-15-32530_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_154-15-32530_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_154-15-32530_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_154-15-32530_1.jpg</picture>
+      <description>Вал, арт. 154-15-32530. Вал в гидротрансформаторе и коробке передач передаёт вращение и рассчитан на высокие нагрузки. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Износ шлицев и посадочных мест даёт люфт, замена вовремя защищает смежные узлы. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-15-32530</vendorCode>
+      <param name="Артикул">154-15-32530</param>
+    </offer>
+    <offer id="2865482309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-15</url>
+      <name>Вал 154-15-33240</name>
+      <price>23130</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_154-15-33240_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_154-15-33240_4.jpg</picture>
+      <description>Вал, арт. 154-15-33240. Вал в гидротрансформаторе и коробке передач передаёт вращение и рассчитан на высокие нагрузки. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Износ шлицев и посадочных мест даёт люфт, замена вовремя защищает смежные узлы. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-15-33240</vendorCode>
+      <param name="Артикул">154-15-33240</param>
+    </offer>
+    <offer id="2865482509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-16</url>
+      <name>Вал 155-15-12212</name>
+      <price>21183</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_155-15-12212_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_155-15-12212_2.jpg</picture>
+      <description>Вал, арт. 155-15-12212. Вал в гидротрансформаторе и коробке передач передаёт вращение и рассчитан на высокие нагрузки. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Износ шлицев и посадочных мест даёт люфт, замена вовремя защищает смежные узлы. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>155-15-12212</vendorCode>
+      <param name="Артикул">155-15-12212</param>
+    </offer>
+    <offer id="2865482909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-4</url>
+      <name>Клапан 154-15-34000</name>
+      <price>5916</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/klapan_154-15-34000_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_154-15-34000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_154-15-34000_1.jpg</picture>
+      <description>Клапан, арт. 154-15-34000. Клапан в гидротрансформаторе и коробке передач регулирует давление и поток рабочей среды. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Замена изношенного клапана возвращает системе стабильность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-15-34000</vendorCode>
+      <param name="Артикул">154-15-34000</param>
+    </offer>
+    <offer id="2865483109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-stopornoe-6</url>
+      <name>Кольцо стопорное 04064-08025</name>
+      <price>405</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/04064-08025_kolco_stopornoe_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/04064-08025_kolco_stopornoe_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/04064-08025_kolco_stopornoe_4.jpg</picture>
+      <description>Кольцо стопорное, арт. 04064-08025. Стопорное кольцо удерживает детали на валу или в корпусе в гидротрансформаторе и коробке передач от смещения. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Деформированное или ослабшее кольцо лучше менять при каждой разборке узла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>04064-08025</vendorCode>
+      <param name="Артикул">04064-08025</param>
+    </offer>
+    <offer id="2865483309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-stopornoe-7</url>
+      <name>Кольцо стопорное 04065-09030</name>
+      <price>81</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/04065-09030_kolco_stopornoe_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/04065-09030_kolco_stopornoe_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/04065-09030_kolco_stopornoe_4.jpg</picture>
+      <description>Кольцо стопорное, арт. 04065-09030. Стопорное кольцо удерживает детали на валу или в корпусе в гидротрансформаторе и коробке передач от смещения. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Деформированное или ослабшее кольцо лучше менять при каждой разборке узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>04065-09030</vendorCode>
+      <param name="Артикул">04065-09030</param>
+    </offer>
+    <offer id="2865483509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-uplotnitelnoe-12</url>
+      <name>Кольцо уплотнительное 175-13-21720</name>
+      <price>216</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/175-13-21720_kolco_uplotnitelnoe_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-13-21720_kolco_uplotnitelnoe_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-13-21720_kolco_uplotnitelnoe_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-13-21720_kolco_uplotnitelnoe_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-13-21720_kolco_uplotnitelnoe_1.jpg</picture>
+      <description>Кольцо уплотнительное, арт. 175-13-21720. Уплотнительное кольцо в гидротрансформаторе и коробке передач герметизирует соединение и удерживает давление масла. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-13-21720</vendorCode>
+      <param name="Артикул">175-13-21720</param>
+    </offer>
+    <offer id="2865483709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-uplotnitelnoe-13</url>
+      <name>Кольцо уплотнительное 144-15-11290</name>
+      <price>1378</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_144-15-11290_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_144-15-11290_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_144-15-11290_1.jpg</picture>
+      <description>Кольцо уплотнительное, арт. 144-15-11290. Уплотнительное кольцо в гидротрансформаторе и коробке передач герметизирует соединение и удерживает давление масла. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>144-15-11290</vendorCode>
+      <param name="Артикул">144-15-11290</param>
+    </offer>
+    <offer id="2865483909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-uplotnitelnoe-14</url>
+      <name>Кольцо уплотнительное 19M-15-19260</name>
+      <price>2142</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_19m-15-19260_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_19m-15-19260_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_19m-15-19260_1.jpg</picture>
+      <description>Кольцо уплотнительное, арт. 19M-15-19260. Уплотнительное кольцо в гидротрансформаторе и коробке передач герметизирует соединение и удерживает давление масла. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>19M-15-19260</vendorCode>
+      <param name="Артикул">19M-15-19260</param>
+    </offer>
+    <offer id="2865484109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-uplotnitelnoe-15</url>
+      <name>Кольцо уплотнительное 07018-11205</name>
+      <price>1326</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_07018-11205_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_07018-11205_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_07018-11205_4.jpg</picture>
+      <description>Кольцо уплотнительное, арт. 07018-11205. Уплотнительное кольцо в гидротрансформаторе и коробке передач герметизирует соединение и удерживает давление масла. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>07018-11205</vendorCode>
+      <param name="Артикул">07018-11205</param>
+    </offer>
+    <offer id="2865484509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/korpus-podshipnika-3</url>
+      <name>Корпус подшипника 154-15-33350</name>
+      <price>5702</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/korpus_podshipnika_154-15-33350_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/korpus_podshipnika_154-15-33350_1.jpg</picture>
+      <description>Корпус подшипника, арт. 154-15-33350. Деталь в гидротрансформаторе и коробке передач задаёт посадку подшипника и держит его в нужном положении. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Износ посадочного места даёт люфт и разрушает подшипник, замена возвращает узлу точность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-15-33350</vendorCode>
+      <param name="Артикул">154-15-33350</param>
+    </offer>
+    <offer id="2865484709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kryshka-9</url>
+      <name>Крышка 154-15-42940</name>
+      <price>7517</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kryshka_154-15-42940_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_154-15-42940_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_154-15-42940_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_154-15-42940_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_154-15-42940_4.jpg</picture>
+      <description>Крышка, арт. 154-15-42940. Крышка в гидротрансформаторе и коробке передач закрывает узел и защищает его от грязи и влаги. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Замена повреждённой крышки сохраняет герметичность узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-15-42940</vendorCode>
+      <param name="Артикул">154-15-42940</param>
+    </offer>
+    <offer id="2865485109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kryshka-11</url>
+      <name>Крышка 154-15-42930</name>
+      <price>7028</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kryshka_154-15-42930_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_154-15-42930_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_154-15-42930_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_154-15-42930_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_154-15-42930_1.jpg</picture>
+      <description>Крышка, арт. 154-15-42930. Крышка в гидротрансформаторе и коробке передач закрывает узел и защищает его от грязи и влаги. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Замена повреждённой крышки сохраняет герметичность узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-15-42930</vendorCode>
+      <param name="Артикул">154-15-42930</param>
+    </offer>
+    <offer id="2865485309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-transmissii-1</url>
+      <name>Насос трансмиссии 705-21-32051</name>
+      <price>11382</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_transmissii_705-21-32051_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_transmissii_705-21-32051_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_transmissii_705-21-32051_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_transmissii_705-21-32051_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_transmissii_705-21-32051_7.jpg</picture>
+      <description>Насос трансмиссии, арт. 705-21-32051. Насос трансмиссии подаёт масло в гидротрансформатор и коробку передач и создаёт рабочее давление. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Просадка давления масла — главный признак износа, замена насоса возвращает трансмиссии нормальную работу. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>705-21-32051</vendorCode>
+      <param name="Артикул">705-21-32051</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

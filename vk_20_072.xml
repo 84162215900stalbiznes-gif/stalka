@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865456309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/prokladka-6</url>
+      <name>Прокладка 175-15-45520</name>
+      <price>230</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/prokladka_175-15-45520.jpg</picture>
+      <description>Прокладка, арт. 175-15-45520. Прокладка в гидротрансформаторе и коробке передач обеспечивает плотное прилегание поверхностей и не пропускает масло. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Заменяйте при каждой разборке узла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-15-45520</vendorCode>
+      <param name="Артикул">175-15-45520</param>
+    </offer>
+    <offer id="2865456509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/prokladka-7</url>
+      <name>Прокладка 175-15-41121</name>
+      <price>787</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/prokladka_175-15-41121_3.jpg</picture>
+      <description>Прокладка, арт. 175-15-41121. Прокладка в гидротрансформаторе и коробке передач обеспечивает плотное прилегание поверхностей и не пропускает масло. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Заменяйте при каждой разборке узла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-15-41121</vendorCode>
+      <param name="Артикул">175-15-41121</param>
+    </offer>
+    <offer id="2865456709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/prokladka-8</url>
+      <name>Прокладка 175-15-45540</name>
+      <price>100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/prokladka_175-15-45540_1.jpg</picture>
+      <description>Прокладка, арт. 175-15-45540. Прокладка в гидротрансформаторе и коробке передач обеспечивает плотное прилегание поверхностей и не пропускает масло. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Заменяйте при каждой разборке узла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-15-45540</vendorCode>
+      <param name="Артикул">175-15-45540</param>
+    </offer>
+    <offer id="2865456909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/pruzhina-1</url>
+      <name>Пружина 175-15-42180</name>
+      <price>2231</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/pruzhina_175-15-42180_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/pruzhina_175-15-42180_1.jpg</picture>
+      <description>Пружина, арт. 175-15-42180. Пружина в гидротрансформаторе и коробке передач возвращает детали в исходное положение и поджимает их. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Просевшую пружину лучше заменить, пока не нарушилась работа узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-15-42180</vendorCode>
+      <param name="Артикул">175-15-42180</param>
+    </offer>
+    <offer id="2865457109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/pruzhina-2</url>
+      <name>Пружина 175-15-42880</name>
+      <price>45</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/175-15-42880_pruzhina_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-15-42880_pruzhina_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-15-42880_pruzhina_1.jpg</picture>
+      <description>Пружина, арт. 175-15-42880. Пружина в гидротрансформаторе и коробке передач возвращает детали в исходное положение и поджимает их. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Просевшую пружину лучше заменить, пока не нарушилась работа узла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-15-42880</vendorCode>
+      <param name="Артикул">175-15-42880</param>
+    </offer>
+    <offer id="2865457309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rvd-6</url>
+      <name>РВД 07102-20603 Фитинг(М30х1,5)-Фитинг(М30х1,5)</name>
+      <price>900</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/rvd_07102-20603_fitingm30h15-fitingm30h15_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rvd_07102-20603_fitingm30h15-fitingm30h15_4.jpg</picture>
+      <description>РВД 07102-20603 Фитинг(М30х1,5)-Фитинг(М30х1,5), арт. 07102-20603. РВД передаёт рабочую жидкость под высоким давлением и устойчив к вибрациям. Фитинги М30х1,5 на обоих концах. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Заменяйте при потливости и трещинах, чтобы не допустить прорыва и потери масла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>07102-20603</vendorCode>
+      <param name="Артикул">07102-20603</param>
+    </offer>
+    <offer id="2865457909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-2</url>
+      <name>Сальник 175-13-22760</name>
+      <price>300</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/175-13-22760_salnik_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-13-22760_salnik_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-13-22760_salnik_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-13-22760_salnik_1.jpg</picture>
+      <description>Сальник, арт. 175-13-22760. Масляное уплотнение в гидротрансформаторе и коробке передач удерживает смазку и защищает от грязи. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Заменяйте при подтёках масла, чтобы не потерять смазку. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-13-22760</vendorCode>
+      <param name="Артикул">175-13-22760</param>
+    </offer>
+    <offer id="2865458109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/uplotnenie-2</url>
+      <name>Уплотнение 175-13-21750</name>
+      <price>700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/uplotnenie_175-13-21750_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/uplotnenie_175-13-21750_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/uplotnenie_175-13-21750_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/uplotnenie_175-13-21750_6.jpg</picture>
+      <description>Уплотнение, арт. 175-13-21750. Масляное уплотнение в гидротрансформаторе и коробке передач удерживает смазку и защищает от грязи. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Заменяйте при подтёках масла, чтобы не потерять смазку. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-13-21750</vendorCode>
+      <param name="Артикул">175-13-21750</param>
+    </offer>
+    <offer id="2865458309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/uplotnenie-3</url>
+      <name>Уплотнение 16Y-11-00026</name>
+      <price>230</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/16y-11-00026_175-13-22730_uplotnenie_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-11-00026_175-13-22730_uplotnenie_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-11-00026_175-13-22730_uplotnenie_4.jpg</picture>
+      <description>Уплотнение, арт. 16Y-11-00026/175-13-22730. Масляное уплотнение в гидротрансформаторе и коробке передач удерживает смазку и защищает от грязи. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Заменяйте при подтёках масла, чтобы не потерять смазку. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-11-00026/175-13-22730</vendorCode>
+      <param name="Артикул">16Y-11-00026/175-13-22730</param>
+    </offer>
+    <offer id="2865458509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/flanec-4</url>
+      <name>Фланец 175-15-42151</name>
+      <price>6264</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/flanec_175-15-42151_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_175-15-42151_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_175-15-42151_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_175-15-42151_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_175-15-42151_1.jpg</picture>
+      <description>Фланец, арт. 175-15-42151. Деталь в гидротрансформаторе и коробке передач соединяет вращающиеся узлы и передаёт на них момент. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Замена изношенной детали убирает биение и вибрацию. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-15-42151</vendorCode>
+      <param name="Артикул">175-15-42151</param>
+    </offer>
+    <offer id="2865458709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/flanec-5</url>
+      <name>Фланец 175-13-21641</name>
+      <price>6239</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/flanec_175-13-21641_175-13-21662_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_175-13-21641_175-13-21662_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_175-13-21641_175-13-21662_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_175-13-21641_175-13-21662_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_175-13-21641_175-13-21662_6.jpg</picture>
+      <description>Фланец, арт. 175-13-21641/175-13-21662. Деталь в гидротрансформаторе и коробке передач соединяет вращающиеся узлы и передаёт на них момент. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Замена изношенной детали убирает биение и вибрацию. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-13-21641/175-13-21662</vendorCode>
+      <param name="Артикул">175-13-21641/175-13-21662</param>
+    </offer>
+    <offer id="2865458909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-14</url>
+      <name>Шайба 175-13-21770</name>
+      <price>500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/175-13-21770_shajba_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-13-21770_shajba_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-13-21770_shajba_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-13-21770_shajba_1.jpg</picture>
+      <description>Шайба, арт. 175-13-21770. Крепёж в гидротрансформаторе и коробке передач надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-13-21770</vendorCode>
+      <param name="Артикул">175-13-21770</param>
+    </offer>
+    <offer id="2865459109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-15</url>
+      <name>Шайба 09233-05125</name>
+      <price>270</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/09233-05125_shajba_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/09233-05125_shajba_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/09233-05125_shajba_4.jpg</picture>
+      <description>Шайба, арт. 09233-05125. Крепёж в гидротрансформаторе и коробке передач надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>09233-05125</vendorCode>
+      <param name="Артикул">09233-05125</param>
+    </offer>
+    <offer id="2865459309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-16</url>
+      <name>Шайба 09233-03820</name>
+      <price>265</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/09233-03820_shajba_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/09233-03820_shajba_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/09233-03820_shajba_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/09233-03820_shajba_5.jpg</picture>
+      <description>Шайба, арт. 09233-03820. Крепёж в гидротрансформаторе и коробке передач надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>09233-03820</vendorCode>
+      <param name="Артикул">09233-03820</param>
+    </offer>
+    <offer id="2865459509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-5</url>
+      <name>Шестерня 175-13-24111</name>
+      <price>3414</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_175-13-24111_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_175-13-24111_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_175-13-24111_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_175-13-24111_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_175-13-24111_5.jpg</picture>
+      <description>Шестерня, арт. 175-13-24111. Шестерня в гидротрансформаторе и коробке передач передаёт крутящий момент и рассчитана на высокие нагрузки. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Износ зубьев даёт шум и потерю момента, замена вовремя защищает смежные детали. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-13-24111</vendorCode>
+      <param name="Артикул">175-13-24111</param>
+    </offer>
+    <offer id="2865459709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-6</url>
+      <name>Шестерня 175-15-43232</name>
+      <price>8302</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_175-15-43232_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_175-15-43232_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_175-15-43232_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_175-15-43232_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_175-15-43232_1.jpg</picture>
+      <description>Шестерня, арт. 175-15-43232. Шестерня в гидротрансформаторе и коробке передач передаёт крутящий момент и рассчитана на высокие нагрузки. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Износ зубьев даёт шум и потерю момента, замена вовремя защищает смежные детали. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-15-43232</vendorCode>
+      <param name="Артикул">175-15-43232</param>
+    </offer>
+    <offer id="2865460109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-8</url>
+      <name>Шестерня 175-15-42620</name>
+      <price>14650</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_175-15-42620_1.jpg</picture>
+      <description>Шестерня, арт. 175-15-42620. Шестерня в гидротрансформаторе и коробке передач передаёт крутящий момент и рассчитана на высокие нагрузки. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Износ зубьев даёт шум и потерю момента, замена вовремя защищает смежные детали. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-15-42620</vendorCode>
+      <param name="Артикул">175-15-42620</param>
+    </offer>
+    <offer id="2865460309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-9</url>
+      <name>Шестерня 175-15-42610</name>
+      <price>13250</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_175-15-42610_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_175-15-42610_1.jpg</picture>
+      <description>Шестерня, арт. 175-15-42610. Шестерня в гидротрансформаторе и коробке передач передаёт крутящий момент и рассчитана на высокие нагрузки. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Износ зубьев даёт шум и потерю момента, замена вовремя защищает смежные детали. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-15-42610</vendorCode>
+      <param name="Артикул">175-15-42610</param>
+    </offer>
+    <offer id="2865460509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-10</url>
+      <name>Шестерня 175-15-42122</name>
+      <price>5408</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_175-15-42122_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_175-15-42122_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_175-15-42122_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_175-15-42122_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_175-15-42122_1.jpg</picture>
+      <description>Шестерня, арт. 175-15-42122. Шестерня в гидротрансформаторе и коробке передач передаёт крутящий момент и рассчитана на высокие нагрузки. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Износ зубьев даёт шум и потерю момента, замена вовремя защищает смежные детали. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-15-42122</vendorCode>
+      <param name="Артикул">175-15-42122</param>
+    </offer>
+    <offer id="2865460709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-11</url>
+      <name>Шестерня 175-15-42451</name>
+      <price>2163</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_175-15-42451_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_175-15-42451_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_175-15-42451_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_175-15-42451_6.jpg</picture>
+      <description>Шестерня, арт. 175-15-42451. Шестерня в гидротрансформаторе и коробке передач передаёт крутящий момент и рассчитана на высокие нагрузки. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Износ зубьев даёт шум и потерю момента, замена вовремя защищает смежные детали. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-15-42451</vendorCode>
+      <param name="Артикул">175-15-42451</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

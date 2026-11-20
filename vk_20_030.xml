@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346586309" parentId="346582909">Cummins NTA855C280, NTA855C360</category>
+      <category id="346586909" parentId="346582909">Shanghai C6121ZG57, SC11CB184G2B1</category>
+      <category id="346587109" parentId="346582909">Shanghai SC9D220G2B1, C6114, D9-220</category>
+      <category id="346587309" parentId="346582909">Yuchai YC6108G, YC6B125, YC4108</category>
+    </categories>
+    <offers>
+    <offer id="2865153109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/prokladka-klapannoj-kryshki-yc6b125-yc6108</url>
+      <name>Прокладка клапанной крышки YC6B125/YC6108 B7304-1003022</name>
+      <price>230</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587309</categoryId>
+      <picture>https://stalbiznes.ru/d/prokladka_klapannoj_kryshki_yc6b125_yc6108_b7304-1003022_j3200-1003022a_6105q-1003022_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/prokladka_klapannoj_kryshki_yc6b125_yc6108_b7304-1003022_j3200-1003022a_6105q-1003022_5.jpg</picture>
+      <description>Прокладка клапанной крышки YC6B125/YC6108, арт. B7304-1003022, J3200-1003022A, 6105Q-1003022. Точный размер и материал гарантируют надёжное уплотнение. Устанавливается в двигательные установки YUCHAI YC6108G YC6B125 YC4108. Хороший вариант для ремонта и ТО. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>B7304-1003022, J3200-1003022A, 6105Q-1003022</vendorCode>
+      <param name="Артикул">B7304-1003022, J3200-1003022A, 6105Q-1003022</param>
+    </offer>
+    <offer id="2865153709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen-privoda-dvigatelya-yuchai-yc6108-yc6b125-av22-1536</url>
+      <name>Ремень привода двигателя Yuchai YC6108/YC6B125 (AV22*1536) YC80-AV22-1535A</name>
+      <price>780</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587309</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_privoda_dvigatelya_yuchai_yc6108_yc6b125_av22x1536_yc80-av22-1535a_630-1307042a_1.jpg</picture>
+      <description>Ремень привода двигателя Yuchai YC6108/YC6B125 (AV22*1536), арт. YC80-AV22-1535A, 630-1307042A. Прочная конструкция выдерживает нагрузки и перепады температур. Устанавливается в двигательные установки YUCHAI YC6108G YC6B125 YC4108. Недорогая деталь, от которой зависит работа важных узлов. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>YC80-AV22-1535A, 630-1307042A</vendorCode>
+      <param name="Артикул">YC80-AV22-1535A, 630-1307042A</param>
+    </offer>
+    <offer id="2865154109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-dvigatelya-yc6108g-yc6b125</url>
+      <name>Ремкомплект двигателя YC6108G/YC6B125 Прокладки 330-9000100B</name>
+      <price>1400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587309</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_yc6108g_yc6b125_prokladki_330-9000100b_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_yc6108g_yc6b125_prokladki_330-9000100b_4.jpg</picture>
+      <description>Ремкомплект двигателя YC6108G/YC6B125 Прокладки, арт. 330-9000100B. Ремонтный комплект содержит детали для восстановления узла двигателя без замены агрегата целиком. Устанавливается в двигательные установки YUCHAI YC6108G YC6B125 YC4108. Правильно собранный ремкомплект продлевает ресурс двигателя и снижает расход масла и топлива. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>330-9000100B</vendorCode>
+      <param name="Артикул">330-9000100B</param>
+    </offer>
+    <offer id="2865154309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-100-125-12</url>
+      <name>Сальник (100*125*12) 803164083</name>
+      <price>200</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587309</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_100x125x12_803164083_gb98771-1988_53100038_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_100x125x12_803164083_gb98771-1988_53100038_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_100x125x12_803164083_gb98771-1988_53100038_3.jpg</picture>
+      <description>Сальник (100*125*12), арт. 803164083/GB9877.1-1988/53100038. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в двигательные установки YUCHAI YC6108G YC6B125 YC4108. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>803164083/GB9877.1-1988/53100038</vendorCode>
+      <param name="Артикул">803164083/GB9877.1-1988/53100038</param>
+    </offer>
+    <offer id="2865154509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-kolenvala-zadnij-dvigatelya-100-125-12</url>
+      <name>Сальник коленвала задний двигателя (100*125*12) YC209-B100125PL</name>
+      <price>600</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587309</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_kolenvala_zadnij_dvigatelya_100x125x12_yc209-b100125pl_yc6108_yc4d80_yc6b125_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_kolenvala_zadnij_dvigatelya_100x125x12_yc209-b100125pl_yc6108_yc4d80_yc6b125_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_kolenvala_zadnij_dvigatelya_100x125x12_yc209-b100125pl_yc6108_yc4d80_yc6b125_3.jpg</picture>
+      <description>Сальник коленвала задний двигателя (100*125*12), арт. YC209-B100125PL YC6108/YC4D80/YC6B125. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в двигательные установки YUCHAI YC6108G YC6B125 YC4108. Хорошо иметь в запасе для плановых ремонтов. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>YC209-B100125PL YC6108/YC4D80/YC6B125</vendorCode>
+      <param name="Артикул">YC209-B100125PL YC6108/YC4D80/YC6B125</param>
+    </offer>
+    <offer id="2865154709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-kolenvala-perednij-65-90-12</url>
+      <name>Сальник коленвала передний YC6108/YC4D80/YC6B125 (65*90*12) YC209-C065090PR</name>
+      <price>500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587309</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_kolenvala_perednij_65x90x12_yc209-c065090pr_yc209-065090fr_yc6108_yc4d80_yc6b125_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_kolenvala_perednij_65x90x12_yc209-c065090pr_yc209-065090fr_yc6108_yc4d80_yc6b125_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_kolenvala_perednij_65x90x12_yc209-c065090pr_yc209-065090fr_yc6108_yc4d80_yc6b125_3.jpg</picture>
+      <description>Сальник коленвала передний YC6108/YC4D80/YC6B125 (65*90*12), арт. YC209-C065090PR/YC209-065090FR. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в двигательные установки YUCHAI YC6108G YC6B125 YC4108. Недорогая позиция, которая спасает дорогостоящие агрегаты. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>YC209-C065090PR/YC209-065090FR</vendorCode>
+      <param name="Артикул">YC209-C065090PR/YC209-065090FR</param>
+    </offer>
+    <offer id="2865154909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/starter-24v-11-zubev-dvigatelya-yc4108-yc4b80g-yc4d80-yc4b90-t10</url>
+      <name>Стартер (24V, 11 зубьев) двигателя YC4108/YC4B80G/YC4D80/YC4B90-T10 D30-3708010A</name>
+      <price>10850</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587309</categoryId>
+      <picture>https://stalbiznes.ru/d/starter_24v_11_zubev_dvigatelya_yc4108_yc4b80g_yc4d80_yc4b90-t10_d30-3708010a_4110000560193_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_24v_11_zubev_dvigatelya_yc4108_yc4b80g_yc4d80_yc4b90-t10_d30-3708010a_4110000560193_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_24v_11_zubev_dvigatelya_yc4108_yc4b80g_yc4d80_yc4b90-t10_d30-3708010a_4110000560193_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_24v_11_zubev_dvigatelya_yc4108_yc4b80g_yc4d80_yc4b90-t10_d30-3708010a_4110000560193_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_24v_11_zubev_dvigatelya_yc4108_yc4b80g_yc4d80_yc4b90-t10_d30-3708010a_4110000560193_8.jpg</picture>
+      <description>Стартер (24V, 11 зубьев) двигателя YC4108/YC4B80G/YC4D80/YC4B90-T10, арт. D30-3708010A/4110000560193. Точная сборка и качественные материалы рассчитаны на тяжёлые условия эксплуатации. Устанавливается в двигательные установки YUCHAI YC6108G YC6B125 YC4108. Своевременная замена возвращает технике мощность и надёжность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>D30-3708010A/4110000560193</vendorCode>
+      <param name="Артикул">D30-3708010A/4110000560193</param>
+    </offer>
+    <offer id="2865155109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/starter-yuchai-yc6108-yc6b125-otkrytyj-bendiks</url>
+      <name>Стартер Yuchai YC6108/YC6B125 открытый бендикс B7617-3708100</name>
+      <price>15700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587309</categoryId>
+      <picture>https://stalbiznes.ru/d/starter_yuchai_yc6108_yc6b125_otkrytyj_bendiks_b7617-3708100_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_yuchai_yc6108_yc6b125_otkrytyj_bendiks_b7617-3708100_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_yuchai_yc6108_yc6b125_otkrytyj_bendiks_b7617-3708100_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_yuchai_yc6108_yc6b125_otkrytyj_bendiks_b7617-3708100_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_yuchai_yc6108_yc6b125_otkrytyj_bendiks_b7617-3708100_5.jpg</picture>
+      <description>Стартер Yuchai YC6108/YC6B125 открытый бендикс, арт. B7617-3708100. Агрегат или деталь двигателя и силовой установки обеспечивает стабильную работу машины. Устанавливается в двигательные установки YUCHAI YC6108G YC6B125 YC4108. Своевременная замена возвращает технике мощность и надёжность. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>B7617-3708100</vendorCode>
+      <param name="Артикул">B7617-3708100</param>
+    </offer>
+    <offer id="2865155309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/forsunka-yc6108-6b125</url>
+      <name>Форсунка YC6108/6B125 J3200-1112010A</name>
+      <price>2590</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587309</categoryId>
+      <picture>https://stalbiznes.ru/d/forsunka_yc6108_6b125_j3200-1112010a_j3200-a-005_ckbl68s001_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/forsunka_yc6108_6b125_j3200-1112010a_j3200-a-005_ckbl68s001_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/forsunka_yc6108_6b125_j3200-1112010a_j3200-a-005_ckbl68s001_1.jpg</picture>
+      <description>Форсунка YC6108/6B125, арт. J3200-1112010A/J3200-A-005/CKBL68S001. Агрегат или деталь двигателя и силовой установки обеспечивает стабильную работу машины. Устанавливается в двигательные установки YUCHAI YC6108G YC6B125 YC4108. Своевременная замена возвращает технике мощность и надёжность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>J3200-1112010A/J3200-A-005/CKBL68S001</vendorCode>
+      <param name="Артикул">J3200-1112010A/J3200-A-005/CKBL68S001</param>
+    </offer>
+    <offer id="2865155509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-bendiks-startera</url>
+      <name>Шестерня B7617-3708100</name>
+      <price>4100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587309</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_bendiks_startera_b7617-3708100_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_bendiks_startera_b7617-3708100_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_bendiks_startera_b7617-3708100_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_bendiks_startera_b7617-3708100_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_bendiks_startera_b7617-3708100_5.jpg</picture>
+      <description>Шестерня, арт. B7617-3708100 (бендикс стартера). Деталь трансмиссии передаёт крутящий момент и выдерживает высокие нагрузки. Устанавливается в двигательные установки YUCHAI YC6108G YC6B125 YC4108. Замена изношенных деталей предотвращает дорогой ремонт агрегата. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>B7617-3708100 (бендикс стартера)</vendorCode>
+      <param name="Артикул">B7617-3708100 (бендикс стартера)</param>
+    </offer>
+    <offer id="2865155709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/generator-jfz2503-28v-70a-dvigatelya-shanghai-sc9d-d6114-d9-220</url>
+      <name>Генератор JFZ2503 (28V, 70A) двигателя Shanghai SC9D/D6114/D9-220 D11-102-13+A</name>
+      <price>9000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587109</categoryId>
+      <picture>https://stalbiznes.ru/d/generator_jfz2503_28v_70a_dvigatelya_shanghai_sc9d_d6114_d9-220_d11-102-13a_d11-102-11b_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_jfz2503_28v_70a_dvigatelya_shanghai_sc9d_d6114_d9-220_d11-102-13a_d11-102-11b_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_jfz2503_28v_70a_dvigatelya_shanghai_sc9d_d6114_d9-220_d11-102-13a_d11-102-11b_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_jfz2503_28v_70a_dvigatelya_shanghai_sc9d_d6114_d9-220_d11-102-13a_d11-102-11b_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_jfz2503_28v_70a_dvigatelya_shanghai_sc9d_d6114_d9-220_d11-102-13a_d11-102-11b_1.jpg</picture>
+      <description>Генератор JFZ2503 (28V, 70A) двигателя Shanghai SC9D/D6114/D9-220, арт. D11-102-13+A/D11-102-11+B. Надёжный узел для замены или ремонта. Устанавливается в двигательные установки SHANGCHAI SC9D220G2B1 С6114 D9-220. Своевременная замена возвращает технике мощность и надёжность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>D11-102-13+A/D11-102-11+B</vendorCode>
+      <param name="Артикул">D11-102-13+A/D11-102-11+B</param>
+    </offer>
+    <offer id="2865155909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/patrubok-ohlazhdeniya-radiatora-dvs-shanghai-sc9d220-d160mm-d251mm</url>
+      <name>Патрубок охлаждения радиатора ДВС Shanghai SC9D220 (D1=60мм/D2=51мм) D24A-107-02A+B</name>
+      <price>1700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587109</categoryId>
+      <picture>https://stalbiznes.ru/d/patrubok_ohlazhdeniya_radiatora_dvs_shanghai_sc9d220_d160mm_d251mm_d24a-107-02ab_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_ohlazhdeniya_radiatora_dvs_shanghai_sc9d220_d160mm_d251mm_d24a-107-02ab_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_ohlazhdeniya_radiatora_dvs_shanghai_sc9d220_d160mm_d251mm_d24a-107-02ab_2_343344.jpg</picture>
+      <description>Патрубок охлаждения радиатора ДВС Shanghai SC9D220 (D1=60мм/D2=51мм), арт. D24A-107-02A+B. Точная геометрия упрощает монтаж и гарантирует герметичность соединений. Устанавливается в двигательные установки SHANGCHAI SC9D220G2B1 С6114 D9-220. Подходит для ремонта и плановой замены. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>D24A-107-02A+B</vendorCode>
+      <param name="Артикул">D24A-107-02A+B</param>
+    </offer>
+    <offer id="2865156109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/prokladka-gbc-d6114-d9-220</url>
+      <name>Прокладка ГБЦ D6114/D9-220 D02A-109-30A</name>
+      <price>1750</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587109</categoryId>
+      <picture>https://stalbiznes.ru/d/prokladka_gbc_d6114_d9-220_d02a-109-30a_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/prokladka_gbc_d6114_d9-220_d02a-109-30a_1.jpg</picture>
+      <description>Прокладка ГБЦ D6114/D9-220, арт. D02A-109-30A. Прокладка обеспечивает плотное прилегание поверхностей и герметичность соединения. Устанавливается в двигательные установки SHANGCHAI SC9D220G2B1 С6114 D9-220. Меняйте при каждой разборке узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>D02A-109-30A</vendorCode>
+      <param name="Артикул">D02A-109-30A</param>
+    </offer>
+    <offer id="2865156309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-dvigatelya-shanghai-sc9d-d6114-d9-220-full</url>
+      <name>Ремкомплект двигателя Shanghai SC9D/D6114/D9-220 FULL D9-220-XLB</name>
+      <price>3500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587109</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_shanghai_sc9d_d6114_d9-220_full_d9-220-xlb_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_shanghai_sc9d_d6114_d9-220_full_d9-220-xlb_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_shanghai_sc9d_d6114_d9-220_full_d9-220-xlb_2_747797.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_shanghai_sc9d_d6114_d9-220_full_d9-220-xlb_1_274998.jpg</picture>
+      <description>Ремкомплект двигателя Shanghai SC9D/D6114/D9-220 FULL, арт. D9-220-XLB. Набор деталей для ремонта двигателя, подобранных под единую сборку. Устанавливается в двигательные установки SHANGCHAI SC9D220G2B1 С6114 D9-220. Экономит время при ремонте и ТО двигателя. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>D9-220-XLB</vendorCode>
+      <param name="Артикул">D9-220-XLB</param>
+    </offer>
+    <offer id="2865156509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-kolenvala-zadnij-dvigatelya-shanghai-sc9d-d9-220-130-150-14</url>
+      <name>Сальник коленвала задний двигателя Shanghai SC9D/D9-220 (130*150*14) D02A-118-07+A</name>
+      <price>710</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587109</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_kolenvala_zadnij_dvigatelya_shanghai_sc9d_d9-220_130x150x14_d02a-118-07a_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_kolenvala_zadnij_dvigatelya_shanghai_sc9d_d9-220_130x150x14_d02a-118-07a_1.jpg</picture>
+      <description>Сальник коленвала задний двигателя Shanghai SC9D/D9-220 (130*150*14), арт. D02A-118-07+A. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в двигательные установки SHANGCHAI SC9D220G2B1 С6114 D9-220. Недорогая позиция, которая спасает дорогостоящие агрегаты. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>D02A-118-07+A</vendorCode>
+      <param name="Артикул">D02A-118-07+A</param>
+    </offer>
+    <offer id="2865156709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-kolenvala-perednij-dvigatelya-shanghai-sc9d220-d9-220-d6114-75-93-10</url>
+      <name>Сальник коленвала передний двигателя Shanghai SC9D220/D9-220/D6114 (75*93*10) D02B-104-02A+B</name>
+      <price>700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587109</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_kolenvala_perednij_dvigatelya_shanghai_sc9d220_d9-220_d6114_75x93x10_d02b-104-02ab_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_kolenvala_perednij_dvigatelya_shanghai_sc9d220_d9-220_d6114_75x93x10_d02b-104-02ab_1.jpg</picture>
+      <description>Сальник коленвала передний двигателя Shanghai SC9D220/D9-220/D6114 (75*93*10), арт. D02B-104-02A+B. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в двигательные установки SHANGCHAI SC9D220G2B1 С6114 D9-220. Хорошо иметь в запасе для плановых ремонтов. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>D02B-104-02A+B</vendorCode>
+      <param name="Артикул">D02B-104-02A+B</param>
+    </offer>
+    <offer id="2865156909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/starter-11-zubev-otkrytyj-bendiks-dvs-shanghai-sc9d220g2b1-xcmg-zl50fv</url>
+      <name>Стартер (11 зубьев, открытый бендикс) ДВС Shanghai SC9D220G2B1 XCMG ZL50FV S00013524+01</name>
+      <price>15000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587109</categoryId>
+      <picture>https://stalbiznes.ru/d/starter_11_zubev_otkrytyj_bendiks_dvs_shanghai_sc9d220g2b1_xcmg_zl50fv_s0001352401_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_11_zubev_otkrytyj_bendiks_dvs_shanghai_sc9d220g2b1_xcmg_zl50fv_s0001352401_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_11_zubev_otkrytyj_bendiks_dvs_shanghai_sc9d220g2b1_xcmg_zl50fv_s0001352401_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_11_zubev_otkrytyj_bendiks_dvs_shanghai_sc9d220g2b1_xcmg_zl50fv_s0001352401_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_11_zubev_otkrytyj_bendiks_dvs_shanghai_sc9d220g2b1_xcmg_zl50fv_s0001352401_6.jpg</picture>
+      <description>Стартер (11 зубьев, открытый бендикс) ДВС Shanghai SC9D220G2B1 XCMG ZL50FV, арт. S00013524+01. Надёжный узел для замены или ремонта. Устанавливается в двигательные установки SHANGCHAI SC9D220G2B1 С6114 D9-220. Своевременная замена возвращает технике мощность и надёжность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>S00013524+01</vendorCode>
+      <param name="Артикул">S00013524+01</param>
+    </offer>
+    <offer id="2865157109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/starter-bendiks-zakrytyj-11-zub-dvigatelya-shanghai-sc8d-sc9d-d6114-d9-220</url>
+      <name>Стартер (бендикс закрытый 11 зуб) двигателя Shanghai SC8D/SC9D/D6114/D9-220 D11-101-03B+C</name>
+      <price>24300</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346587109</categoryId>
+      <picture>https://stalbiznes.ru/d/starter_bendiks_zakrytyj_11_zub_dvigatelya_shanghai_sc8d_sc9d_d6114_d9-220_d11-101-03bc_d11-101-11_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_bendiks_zakrytyj_11_zub_dvigatelya_shanghai_sc8d_sc9d_d6114_d9-220_d11-101-03bc_d11-101-11_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_bendiks_zakrytyj_11_zub_dvigatelya_shanghai_sc8d_sc9d_d6114_d9-220_d11-101-03bc_d11-101-11_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_bendiks_zakrytyj_11_zub_dvigatelya_shanghai_sc8d_sc9d_d6114_d9-220_d11-101-03bc_d11-101-11_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_bendiks_zakrytyj_11_zub_dvigatelya_shanghai_sc8d_sc9d_d6114_d9-220_d11-101-03bc_d11-101-11_7.jpg</picture>
+      <description>Стартер (бендикс закрытый 11 зуб) двигателя Shanghai SC8D/SC9D/D6114/D9-220, арт. D11-101-03B+C/D11-101-11. Надёжный узел для замены или ремонта. Устанавливается в двигательные установки SHANGCHAI SC9D220G2B1 С6114 D9-220. Хороший выбор для ремонта с расчётом на долгий ресурс. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>D11-101-03B+C/D11-101-11</vendorCode>
+      <param name="Артикул">D11-101-03B+C/D11-101-11</param>
+    </offer>
+    <offer id="2865157509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/forsunka</url>
+      <name>Форсунка 3054218</name>
+      <price>5400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/forsunka_3054218_3013725_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/forsunka_3054218_3013725_1.jpg</picture>
+      <description>Форсунка, арт. 3054218/3013725. Агрегат или деталь двигателя и силовой установки обеспечивает стабильную работу машины. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хороший выбор для ремонта с расчётом на долгий ресурс. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>3054218/3013725</vendorCode>
+      <param name="Артикул">3054218/3013725</param>
+    </offer>
+    <offer id="2865157909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vkladyshi-koren-komp-14sht</url>
+      <name>Вкладыши корен.(комп) (14шт) STD 4W5738</name>
+      <price>3615</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/vkladyshi_korenkomp_14sht_4w5738_1.jpg</picture>
+      <description>Вкладыши корен.(комп) (14шт) STD, арт. 4W5738. Снижает люфты и биения в сопряжении. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Недорогая деталь, которая заметно продлевает ресурс всего узла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>4W5738</vendorCode>
+      <param name="Артикул">4W5738</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

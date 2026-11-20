@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582709">Фильтры для спецтехники</category>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346585509" parentId="346582709">Фильтры топливные</category>
+      <category id="346585709" parentId="346582709">Фильтры гидравлические</category>
+      <category id="346586309" parentId="346582909">Cummins NTA855C280, NTA855C360</category>
+    </categories>
+    <offers>
+    <offer id="2865524109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/termostat-2</url>
+      <name>Термостат 4936026</name>
+      <price>1356</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/termostat_4936026_4992231_5273379_malyj_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/termostat_4936026_4992231_5273379_malyj_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/termostat_4936026_4992231_5273379_malyj_1.jpg</picture>
+      <description>Термостат, арт. 4936026 (4992231, 5273379) (малый). Деталь системы охлаждения поддерживает рабочую температуру двигателя. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Недорогая деталь, от которой зависит ресурс двигателя. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>4936026 (4992231, 5273379) (малый)</vendorCode>
+      <param name="Артикул">4936026 (4992231, 5273379) (малый)</param>
+    </offer>
+    <offer id="2865524709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-38</url>
+      <name>Шестерня 3014614-20</name>
+      <price>9433</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_3014614-20_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_3014614-20_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_3014614-20_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_3014614-20_1.jpg</picture>
+      <description>Шестерня, арт. 3014614-20. Прочная конструкция рассчитана на тяжёлые условия эксплуатации. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Замена изношенных деталей предотвращает дорогой ремонт агрегата. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>3014614-20</vendorCode>
+      <param name="Артикул">3014614-20</param>
+    </offer>
+    <offer id="2865525109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shponka-7</url>
+      <name>Шпонка 210179-20</name>
+      <price>395</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/shponka_210179-20_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shponka_210179-20_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shponka_210179-20_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shponka_210179-20_4.jpg</picture>
+      <description>Шпонка, арт. 210179-20. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хороший выбор для ремонта и ТО. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>210179-20</vendorCode>
+      <param name="Артикул">210179-20</param>
+    </offer>
+    <offer id="2865525309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shchup-zamera-urovnya-masla-1</url>
+      <name>Щуп замера уровня масла 3326078-20</name>
+      <price>676</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/shchup_zamera_urovnya_masla_3326078-20_07m_1.jpg</picture>
+      <description>Щуп замера уровня масла, арт. 3326078-20. Элемент контроля и управления передаёт точные сигналы системе. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Недорогой способ вернуть технике работоспособность. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3326078-20</vendorCode>
+      <param name="Артикул">3326078-20</param>
+    </offer>
+    <offer id="2865525509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/element-ohlazhdayushchij-serdcevina-1</url>
+      <name>Элемент охлаждающий (сердцевина) 218754</name>
+      <price>21610</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/element_ohlazhdayushchij_serdcevina_218754_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/element_ohlazhdayushchij_serdcevina_218754_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/element_ohlazhdayushchij_serdcevina_218754_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/element_ohlazhdayushchij_serdcevina_218754_4.jpg</picture>
+      <description>Элемент охлаждающий (сердцевина), арт. 218754. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Хороший выбор для ремонта и ТО. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>218754</vendorCode>
+      <param name="Артикул">218754</param>
+    </offer>
+    <offer id="2865526709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-2</url>
+      <name>Фильтр гидравлический ST30855 14108EF / 4656523 / P502270 Stal</name>
+      <price>2402</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/st30855_14108ef_4656523_p502270_stal_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st30855_14108ef_4656523_p502270_stal_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st30855_14108ef_4656523_p502270_stal_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st30855_14108ef_4656523_p502270_stal_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st30855_14108ef_4656523_p502270_stal_6.jpg</picture>
+      <description>Фильтр гидравлический, арт. ST30855/14108EF /4656523 /P502270 Stal. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические узлы и агрегаты. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST30855/14108EF /4656523 /P502270 Stal</vendorCode>
+      <param name="Артикул">ST30855/14108EF /4656523 /P502270 Stal</param>
+    </offer>
+    <offer id="2865526909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-3</url>
+      <name>Фильтр гидравлический ST70870</name>
+      <price>1488</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/st70870_sp870_2471-9401a_h-27321_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st70870_sp870_2471-9401a_h-27321_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st70870_sp870_2471-9401a_h-27321_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st70870_sp870_2471-9401a_h-27321_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st70870_sp870_2471-9401a_h-27321_7.jpg</picture>
+      <description>Фильтр гидравлический, арт. ST70870/SP870/2471-9401A/H-27321. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в гидравлические узлы и агрегаты. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST70870/SP870/2471-9401A/H-27321</vendorCode>
+      <param name="Артикул">ST70870/SP870/2471-9401A/H-27321</param>
+    </offer>
+    <offer id="2865527109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-4</url>
+      <name>Фильтр гидравлический ST38732</name>
+      <price>1658</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/st38732_1r0732_hf6083_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st38732_1r0732_hf6083_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st38732_1r0732_hf6083_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st38732_1r0732_hf6083_5.jpg</picture>
+      <description>Фильтр гидравлический, арт. ST38732/1R0732/HF6083. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические узлы и агрегаты. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST38732/1R0732/HF6083</vendorCode>
+      <param name="Артикул">ST38732/1R0732/HF6083</param>
+    </offer>
+    <offer id="2865527309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-5</url>
+      <name>Фильтр гидравлический ST78050</name>
+      <price>1239</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/st78050_4648651_filtr_gidravlicheskij_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st78050_4648651_filtr_gidravlicheskij_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st78050_4648651_filtr_gidravlicheskij_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st78050_4648651_filtr_gidravlicheskij_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st78050_4648651_filtr_gidravlicheskij_6.jpg</picture>
+      <description>Фильтр гидравлический, арт. ST78050/4648651. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические узлы и агрегаты. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>ST78050/4648651</vendorCode>
+      <param name="Артикул">ST78050/4648651</param>
+    </offer>
+    <offer id="2865527709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravlicheskij-7</url>
+      <name>Фильтр гидравлический ST30867</name>
+      <price>912</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_st30867_jx867_hc-7906_hf6177_p171613_58832411_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_st30867_jx867_hc-7906_hf6177_p171613_58832411_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravlicheskij_st30867_jx867_hc-7906_hf6177_p171613_58832411_3.jpg</picture>
+      <description>Фильтр гидравлический, арт. ST30867/JX867 (HC-7906/HF6177/P171613/58832411). Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические узлы и агрегаты. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST30867/JX867 (HC-7906/HF6177/P171613/58832411)</vendorCode>
+      <param name="Артикул">ST30867/JX867 (HC-7906/HF6177/P171613/58832411)</param>
+    </offer>
+    <offer id="2865527909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidrobaka-1</url>
+      <name>Фильтр гидробака ST30072</name>
+      <price>3414</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidrobaka_st30072_400504-00035_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidrobaka_st30072_400504-00035_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidrobaka_st30072_400504-00035_3.jpg</picture>
+      <description>Фильтр гидробака, арт. ST30072/400504-00035. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические узлы и агрегаты. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST30072/400504-00035</vendorCode>
+      <param name="Артикул">ST30072/400504-00035</param>
+    </offer>
+    <offer id="2865528109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidrobaka-2</url>
+      <name>Фильтр гидробака W-15-01696</name>
+      <price>4037</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585709</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidrobaka_w-15-01696_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidrobaka_w-15-01696_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidrobaka_w-15-01696_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidrobaka_w-15-01696_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidrobaka_w-15-01696_4.jpg</picture>
+      <description>Фильтр гидробака, арт. W-15-01696. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические узлы и агрегаты. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>W-15-01696</vendorCode>
+      <param name="Артикул">W-15-01696</param>
+    </offer>
+    <offer id="2865528509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-1</url>
+      <name>Фильтр топливный ST28321</name>
+      <price>318</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/st28321_600-311-8321_ff5578_p550105_stal_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st28321_600-311-8321_ff5578_p550105_stal_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st28321_600-311-8321_ff5578_p550105_stal1.jpg</picture>
+      <description>Фильтр топливный, арт. ST28321/600-311-8321/FF5578/P550105/Stal. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в топливные системы двигательных установок. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST28321/600-311-8321/FF5578/P550105/Stal</vendorCode>
+      <param name="Артикул">ST28321/600-311-8321/FF5578/P550105/Stal</param>
+    </offer>
+    <offer id="2865528709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-2</url>
+      <name>Фильтр топливный ST20037</name>
+      <price>1734</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/st20037_8983129180_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st20037_8983129180_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st20037_8983129180_4.jpg</picture>
+      <description>Фильтр топливный, арт. ST20037/8983129180. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в топливные системы двигательных установок. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST20037/8983129180</vendorCode>
+      <param name="Артикул">ST20037/8983129180</param>
+    </offer>
+    <offer id="2865528909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-3</url>
+      <name>Фильтр топливный ST20098</name>
+      <price>1473</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/st20098_523-4987_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st20098_523-4987_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st20098_523-4987_3.jpg</picture>
+      <description>Фильтр топливный, арт. ST20098/523-4987. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в топливные системы двигательных установок. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST20098/523-4987</vendorCode>
+      <param name="Артикул">ST20098/523-4987</param>
+    </offer>
+    <offer id="2865529109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-4</url>
+      <name>Фильтр топливный ST20064</name>
+      <price>1359</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/st20064_60307173_mbc223_160603020043b_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st20064_60307173_mbc223_160603020043b_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st20064_60307173_mbc223_160603020043b_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st20064_60307173_mbc223_160603020043b_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st20064_60307173_mbc223_160603020043b_6.jpg</picture>
+      <description>Фильтр топливный, арт. ST20064/60307173/MBC223/160603020043B. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в топливные системы двигательных установок. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>ST20064/60307173/MBC223/160603020043B</vendorCode>
+      <param name="Артикул">ST20064/60307173/MBC223/160603020043B</param>
+    </offer>
+    <offer id="2865529309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-5</url>
+      <name>Фильтр топливный ST20097</name>
+      <price>1326</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/st20097_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st20097_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st20097_4.jpg</picture>
+      <description>Фильтр топливный, арт. ST20097. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в топливные системы двигательных установок. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST20097</vendorCode>
+      <param name="Артикул">ST20097</param>
+    </offer>
+    <offer id="2865529509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-6</url>
+      <name>Фильтр топливный ST30879</name>
+      <price>325</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_st30879_sp-879_f7914_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_st30879_sp-879_f7914_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_st30879_sp-879_f7914_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_st30879_sp-879_f7914_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_st30879_sp-879_f7914_6.jpg</picture>
+      <description>Фильтр топливный, арт. ST30879/SP-879/F7914. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в топливные системы двигательных установок. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST30879/SP-879/F7914</vendorCode>
+      <param name="Артикул">ST30879/SP-879/F7914</param>
+    </offer>
+    <offer id="2865529709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-7</url>
+      <name>Фильтр топливный CX0710B</name>
+      <price>450</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/cx0710b_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/cx0710b_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/cx0710b_5.jpg</picture>
+      <description>Фильтр топливный, арт. CX0710B. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в топливные системы двигательных установок. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>CX0710B</vendorCode>
+      <param name="Артикул">CX0710B</param>
+    </offer>
+    <offer id="2865529909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-8</url>
+      <name>Фильтр топливный D638-002-02</name>
+      <price>330</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_d638-002-02_cx0814s_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_d638-002-02_cx0814s_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_toplivnyj_d638-002-02_cx0814s_4.jpg</picture>
+      <description>Фильтр топливный, арт. D638-002-02/CX0814С. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в топливные системы двигательных установок. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>D638-002-02/CX0814С</vendorCode>
+      <param name="Артикул">D638-002-02/CX0814С</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

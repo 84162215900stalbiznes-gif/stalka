@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346584909" parentId="346582109">SEM 655D</category>
+      <category id="346586309" parentId="346582909">Cummins NTA855C280, NTA855C360</category>
+      <category id="346586909" parentId="346582909">Shanghai C6121ZG57, SC11CB184G2B1</category>
+      <category id="348491316">CAT 3304D1 для D5H</category>
+    </categories>
+    <offers>
+    <offer id="2865158109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vkladyshi-upornye-dvigatelya-c6121</url>
+      <name>Вкладыши упорные двигателя C6121 1003652</name>
+      <price>1260</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/vkladyshi_upornye_dvigatelya_c6121_1003652_1.jpg</picture>
+      <description>Вкладыши упорные двигателя C6121, арт. 1003652. Втулка принимает на себя трение и нагрузку в шарнирном узле, оберегая более дорогие детали. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Хороший выбор для ремонта и планового обслуживания. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>1003652</vendorCode>
+      <param name="Артикул">1003652</param>
+    </offer>
+    <offer id="2865158309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vkladyshi-shatunnye-komp-12sht</url>
+      <name>Вкладыши шатунные (комп.) (12шт.) STD 4W5739</name>
+      <price>3481</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/vkladyshi_shatunnye_komp_12sht_4w5739_1.jpg</picture>
+      <description>Вкладыши шатунные (комп.) (12шт.) STD, арт. 4W5739. Износостойкая деталь обеспечивает плавный ход и точную посадку в узле. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Замена изношенной втулки вовремя возвращает узлу точность и спасает соседние детали. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>4W5739</vendorCode>
+      <param name="Артикул">4W5739</param>
+    </offer>
+    <offer id="2865158509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulki-raspredvala-komplekt-c6121</url>
+      <name>Втулки распредвала комплект C6121 7M4046</name>
+      <price>2480</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulki_raspredvala_komplekt_c6121_7m4046_4sht_8n4110_1sht_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulki_raspredvala_komplekt_c6121_7m4046_4sht_8n4110_1sht_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulki_raspredvala_komplekt_c6121_7m4046_4sht_8n4110_1sht_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulki_raspredvala_komplekt_c6121_7m4046_4sht_8n4110_1sht_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulki_raspredvala_komplekt_c6121_7m4046_4sht_8n4110_1sht_4.jpg</picture>
+      <description>Втулки распредвала комплект C6121, арт. 7M4046 (4шт)/8N4110 (1шт). Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Своевременная замена снижает риск простоя и дорогого ремонта. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>7M4046 (4шт)/8N4110 (1шт)</vendorCode>
+      <param name="Артикул">7M4046 (4шт)/8N4110 (1шт)</param>
+    </offer>
+    <offer id="2865158709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/generator</url>
+      <name>Генератор 612600090705</name>
+      <price>9624</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/generator_612600090705_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_612600090705_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_612600090705_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_612600090705_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_612600090705_6.jpg</picture>
+      <description>Генератор, арт. 612600090705. Точная сборка и качественные материалы рассчитаны на тяжёлые условия эксплуатации. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена возвращает технике мощность и надёжность. Доставим до терминала любой удобной вам транспортной компании в Благовещенске. Подскажем по совместимости.</description>
+      <vendorCode>612600090705/</vendorCode>
+      <param name="Артикул">612600090705/</param>
+    </offer>
+    <offer id="2865158909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gilza</url>
+      <name>Гильза 1105800</name>
+      <price>2302</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/gilza_1105800_2p8889_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gilza_1105800_2p8889_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gilza_1105800_2p8889_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gilza_1105800_2p8889_1.jpg</picture>
+      <description>Гильза, арт. 1105800 (2P8889). Надёжный узел для замены или ремонта. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Хороший выбор для ремонта с расчётом на долгий ресурс. Доставим до терминала любой удобной вам транспортной компании в Благовещенске. Подскажем по совместимости.</description>
+      <vendorCode>1105800/2P8889</vendorCode>
+      <param name="Артикул">1105800/2P8889</param>
+    </offer>
+    <offer id="2865159309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-vpusknoj-c6121-novyj-obrazec</url>
+      <name>Клапан впускной C6121 (новый образец) C04AL-04AL602</name>
+      <price>490</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/klapan_vpusknoj_c6121_novyj_obrazec_c04al-04al602_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_vpusknoj_c6121_novyj_obrazec_c04al-04al602_1.jpg</picture>
+      <description>Клапан впускной C6121 (новый образец), арт. C04AL-04AL602. Надёжный клапан обеспечивает чёткую работу гидро- или топливной системы. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Замена изношенного клапана возвращает системе стабильность и отзывчивость. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>C04AL-04AL602</vendorCode>
+      <param name="Артикул">C04AL-04AL602</param>
+    </offer>
+    <offer id="2865159509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-vypusknoj</url>
+      <name>Клапан выпускной 145701</name>
+      <price>777</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/145701_3803519_3040830_3406659_123542_klapan_vypusknoj_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/145701_3803519_3040830_3406659_123542_klapan_vypusknoj_1.jpg</picture>
+      <description>Клапан выпускной, арт. 145701/3803519/3040830/3406659/123542. Надёжный клапан обеспечивает чёткую работу гидро- или топливной системы. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Правильная работа клапана защищает насосы и цилиндры. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>145701/3803519/3040830/3406659/123542</vendorCode>
+      <param name="Артикул">145701/3803519/3040830/3406659/123542</param>
+    </offer>
+    <offer id="2865159709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-vypusknoj-c6121-novyj-obrazec</url>
+      <name>Клапан выпускной C6121 (новый образец) C04AL-04AL603</name>
+      <price>540</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/klapan_vypusknoj_c6121_novyj_obrazec_c04al-04al603_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_vypusknoj_c6121_novyj_obrazec_c04al-04al603_1.jpg</picture>
+      <description>Клапан выпускной C6121 (новый образец), арт. C04AL-04AL603. Выдерживает частые циклы срабатывания и высокое давление. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Правильная работа клапана защищает насосы и цилиндры. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>C04AL-04AL603</vendorCode>
+      <param name="Артикул">C04AL-04AL603</param>
+    </offer>
+    <offer id="2865160109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolpachok-maslos-emnyj</url>
+      <name>Колпачок маслосъемный 1W5300</name>
+      <price>299</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/kolpachok_maslosemnyj_1w5300_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolpachok_maslosemnyj_1w5300_3.jpg</picture>
+      <description>Колпачок маслосъемный, арт. 1W5300. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Своевременная замена снижает риск простоя и дорогого ремонта. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>1W5300</vendorCode>
+      <param name="Артикул">1W5300</param>
+    </offer>
+    <offer id="2865160309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolca-na-gilzu-verhnie</url>
+      <name>ХОЛОСТОЙ КОЛЬЦО оригинал 2W6134</name>
+      <price>949</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>348491316</categoryId>
+      <picture>https://stalbiznes.ru/d/2w6134_kolca_na_gilzu_verhnie_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/2w6134_kolca_na_gilzu_verhnie_1.jpg</picture>
+      <description>Товар под заказ. ХОЛОСТОЙ КОЛЬЦО ОРИГИНАЛ, арт. 2W6134. Кольцо герметизирует соединение и удерживает рабочее давление в узле. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Правильное уплотнение предотвращает дорогостоящие простои. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>2W6134</vendorCode>
+      <param name="Артикул">2W6134</param>
+      <param name="Наличие">Под заказ</param>
+    </offer>
+    <offer id="2865160709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolca-porshnevye-s6121-komplekt-18-sht</url>
+      <name>Кольца поршневые С6121 (комплект 18 шт) 6I0499</name>
+      <price>4861</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/6i0499_10066941006695610499_kolca_porshnevye_s6121_komplekt_18_sht_1.jpg</picture>
+      <description>Кольца поршневые С6121 (комплект 18 шт), арт. 6I0499/(1006694+1006695+610499). Небольшая деталь, от которой зависит герметичность всей системы. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Правильное уплотнение предотвращает дорогостоящие простои. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>6I0499/(1006694+1006695+610499)</vendorCode>
+      <param name="Артикул">6I0499/(1006694+1006695+610499)</param>
+    </offer>
+    <offer id="2865160909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-gbc-c6121</url>
+      <name>Кольцо ГБЦ C6121 3S5496</name>
+      <price>90</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/3s5496_kolco_gbc_c6121_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3s5496_kolco_gbc_c6121_1.jpg</picture>
+      <description>Кольцо ГБЦ C6121, арт. 3S5496. Эластичное уплотнение защищает от течи масла и попадания грязи. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3S5496</vendorCode>
+      <param name="Артикул">3S5496</param>
+    </offer>
+    <offer id="2865161109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-stopornoe-porshnevoe</url>
+      <name>ФИЛЬТР CTP 1S9543</name>
+      <price>2001</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>348491316</categoryId>
+      <picture>https://stalbiznes.ru/d/1s9543_kolco_stopornoe_porshnevoe_1.jpg</picture>
+      <description>Товар под заказ. ФИЛЬТР CTP, арт. 1S9543. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>1S9543</vendorCode>
+      <param name="Артикул">1S9543</param>
+      <param name="Наличие">Под заказ</param>
+    </offer>
+    <offer id="2865161309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-uplotnitelnoe-pod-gilzu-nizhnee</url>
+      <name>Кольцо уплотнительное под гильзу (нижнее) 5S6670</name>
+      <price>70</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/5s6670_kolco_uplotnitelnoe_pod_gilzu_nizhnee_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/5s6670_kolco_uplotnitelnoe_pod_gilzu_nizhnee_1.jpg</picture>
+      <description>Кольцо уплотнительное под гильзу (нижнее), арт. 5S6670. Эластичное уплотнение защищает от течи масла и попадания грязи. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Недорогая позиция, которую лучше всегда иметь на складе. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>5S6670</vendorCode>
+      <param name="Артикул">5S6670</param>
+    </offer>
+    <offer id="2865161509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kompressor-vozdushnyj-dvigatelya-shanghai-c6121</url>
+      <name>Компрессор воздушный двигателя Shanghai C6121 C47AB-47AB003+B</name>
+      <price>14068</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/c47ab-47ab003b_kompressor_vozdushnyj_dvigatelya_shanghai_c6121_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/c47ab-47ab003b_kompressor_vozdushnyj_dvigatelya_shanghai_c6121_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/c47ab-47ab003b_kompressor_vozdushnyj_dvigatelya_shanghai_c6121_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/c47ab-47ab003b_kompressor_vozdushnyj_dvigatelya_shanghai_c6121_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/c47ab-47ab003b_kompressor_vozdushnyj_dvigatelya_shanghai_c6121_3.jpg</picture>
+      <description>Компрессор воздушный двигателя Shanghai C6121, арт. C47AB-47AB003+B. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Своевременная замена снижает риск простоя и дорогого ремонта. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>C47AB-47AB003+B</vendorCode>
+      <param name="Артикул">C47AB-47AB003+B</param>
+    </offer>
+    <offer id="2865161709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/krylchatka-ventilyatora-c6121</url>
+      <name>Крыльчатка вентилятора C6121 1N3586</name>
+      <price>9870</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/krylchatka_ventilyatora_c6121_1n3586_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/krylchatka_ventilyatora_c6121_1n3586_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/krylchatka_ventilyatora_c6121_1n3586_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/krylchatka_ventilyatora_c6121_1n3586_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/krylchatka_ventilyatora_c6121_1n3586_6.jpg</picture>
+      <description>Крыльчатка вентилятора C6121, арт. 1N3586. Прочная конструкция рассчитана на работу в пыли и вибрации. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Замена вышедшего из строя радиатора возвращает системе охлаждения полную эффективность. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>1N3586</vendorCode>
+      <param name="Артикул">1N3586</param>
+    </offer>
+    <offer id="2865161909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/napravlyayushchaya-vtulka-klapana-c6121</url>
+      <name>Направляющая втулка клапана C6121 C04AL-1487425+A</name>
+      <price>214</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/napravlyayushchaya_vtulka_klapana_c6121_c04al-1487425a_2p1262_1.jpg</picture>
+      <description>Направляющая втулка клапана C6121, арт. C04AL-1487425+A/2P1262. Элемент ходовой, который обеспечивает устойчивость и ровный ход машины. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Правильно подобранные детали ходовой снижают расход и продлевают срок службы гусеницы. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>C04AL-1487425+A/2P1262</vendorCode>
+      <param name="Артикул">C04AL-1487425+A/2P1262</param>
+    </offer>
+    <offer id="2865162109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/napravlyayushchaya-vtulka-klapana-c6121-novyj-obrazec</url>
+      <name>Направляющая втулка клапана C6121 (новый образец) 04AL608</name>
+      <price>215</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/napravlyayushchaya_vtulka_klapana_c6121_novyj_obrazec_04al608_1.jpg</picture>
+      <description>Направляющая втулка клапана C6121 (новый образец), арт. 04AL608. Износостойкая конструкция рассчитана на абразивную среду и ударные нагрузки. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Своевременная замена изношенных элементов экономит ресурс всей ходовой. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>04AL608</vendorCode>
+      <param name="Артикул">04AL608</param>
+    </offer>
+    <offer id="2865162309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-vodyanoj-pompa-dvigatelya-shanghai-c6121</url>
+      <name>Насос водяной (помпа) двигателя Shanghai C6121 2W8001</name>
+      <price>10310</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_pompa_dvigatelya_shanghai_c6121_2w8001_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_pompa_dvigatelya_shanghai_c6121_2w8001_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_pompa_dvigatelya_shanghai_c6121_2w8001_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_pompa_dvigatelya_shanghai_c6121_2w8001_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_pompa_dvigatelya_shanghai_c6121_2w8001_1.jpg</picture>
+      <description>Насос водяной (помпа) двигателя Shanghai C6121, арт. 2W8001. Насос обеспечивает стабильную подачу рабочей среды в системе. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Хороший способ вернуть технике производительность. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>2W8001</vendorCode>
+      <param name="Артикул">2W8001</param>
+    </offer>
+    <offer id="2865162509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-maslyanyj-dvigatelya-c6121</url>
+      <name>Насос масляный двигателя C6121 2W2448</name>
+      <price>10608</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_dvigatelya_c6121_2w2448_4w2448_6n2642_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_dvigatelya_c6121_2w2448_4w2448_6n2642_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_dvigatelya_c6121_2w2448_4w2448_6n2642_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_dvigatelya_c6121_2w2448_4w2448_6n2642_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_dvigatelya_c6121_2w2448_4w2448_6n2642_4.jpg</picture>
+      <description>Насос масляный двигателя C6121, арт. 2W2448/4W2448/6N2642. Насос обеспечивает стабильную подачу рабочей среды в системе. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Своевременная замена защищает двигатель и гидравлику от сбоев. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>2W2448/4W2448/6N2642</vendorCode>
+      <param name="Артикул">2W2448/4W2448/6N2642</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

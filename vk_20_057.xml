@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346584709" parentId="346582109">XCMG LW500 и ZL50</category>
+    </categories>
+    <offers>
+    <offer id="2865287709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-sochleneniya-niz-lw500f-80-70-220</url>
+      <name>Палец сочленения низ LW500F (80*70*220) 251804285</name>
+      <price>3349</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_sochleneniya_niz_lw500f_80x70x220_251804285_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_sochleneniya_niz_lw500f_80x70x220_251804285_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_sochleneniya_niz_lw500f_80x70x220_251804285_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_sochleneniya_niz_lw500f_80x70x220_251804285_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_sochleneniya_niz_lw500f_80x70x220_251804285_5.jpg</picture>
+      <description>Палец сочленения низ LW500F (80*70*220), арт. 251804285. Прочный палец обеспечивает надёжное шарнирное соединение рабочего оборудования и ходовой. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Свежий палец возвращает узлу чёткий ход и надёжность. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>251804285</vendorCode>
+      <param name="Артикул">251804285</param>
+    </offer>
+    <offer id="2865288309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-cilindra-pod-ema-strely-lw500fn-80-320</url>
+      <name>Палец цилиндра подъема стрелы LW500FN (80*320) 251800309</name>
+      <price>3550</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_cilindra_podema_strely_lw500fn_80x320_251800309_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_cilindra_podema_strely_lw500fn_80x320_251800309_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_cilindra_podema_strely_lw500fn_80x320_251800309_1.jpg</picture>
+      <description>Палец цилиндра подъема стрелы LW500FN (80*320), арт. 251800309. Палец соединяет подвижные элементы и воспринимает ударные и знакопеременные нагрузки. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Свежий палец возвращает узлу чёткий ход и надёжность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>251800309</vendorCode>
+      <param name="Артикул">251800309</param>
+    </offer>
+    <offer id="2865288509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/patrubok-radiatora-500k-1-1-50g-n</url>
+      <name>Патрубок радиатора 500K/1-1/50G-N 252900315</name>
+      <price>1250</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/patrubok_radiatora_500k_1-1_50g-n_252900315_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_radiatora_500k_1-1_50g-n_252900315_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_radiatora_500k_1-1_50g-n_252900315_4.jpg</picture>
+      <description>Патрубок радиатора 500K/1-1/50G-N, арт. 252900315. Точная геометрия упрощает монтаж и гарантирует герметичность соединений. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Подходит для ремонта и плановой замены. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>252900315</vendorCode>
+      <param name="Артикул">252900315</param>
+    </offer>
+    <offer id="2865288709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/patrubok-radiatora-500k-1-3a-50g-n</url>
+      <name>Патрубок радиатора 500K/1-3A/50G-N 252904543</name>
+      <price>1950</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/patrubok_radiatora_500k_1-3a_50g-n_252904543_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_radiatora_500k_1-3a_50g-n_252904543_4.jpg</picture>
+      <description>Патрубок радиатора 500K/1-3A/50G-N, арт. 252904543. Деталь обеспечивает надёжную подачу рабочих сред в системе. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Замените при трещинах и течи, чтобы избежать потери масла или охлаждающей жидкости. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>252904543</vendorCode>
+      <param name="Артикул">252904543</param>
+    </offer>
+    <offer id="2865288909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/plastina-yjsw315-20000-gtr</url>
+      <name>Пластина YJSW315-20000 ГТР 4110000011114</name>
+      <price>1585</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/plastina_yjsw315-20000_gtr_4110000011114_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_yjsw315-20000_gtr_4110000011114_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_yjsw315-20000_gtr_4110000011114_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_yjsw315-20000_gtr_4110000011114_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_yjsw315-20000_gtr_4110000011114_1.jpg</picture>
+      <description>Пластина YJSW315-20000 ГТР, арт. 4110000011114. Точная геометрия обеспечивает правильную сборку и посадку. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Небольшая деталь, которая защищает весь агрегат. Доставляем в Благовещенске до терминала любой удобной вам транспортной компании. Подбор по артикулу.</description>
+      <vendorCode>4110000011114/</vendorCode>
+      <param name="Артикул">4110000011114/</param>
+    </offer>
+    <offer id="2865289309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podushka-kpp-500f-2-3</url>
+      <name>Подушка КПП 500F.2.3 251800858</name>
+      <price>1480</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/podushka_kpp_500f23_251800858_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podushka_kpp_500f23_251800858_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podushka_kpp_500f23_251800858_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podushka_kpp_500f23_251800858_5.jpg</picture>
+      <description>Подушка КПП 500F.2.3, арт. 251800858. Рассчитана на тяжёлую работу и перепады температур. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Замена изношенных опор снижает вибрацию и шум. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>251800858</vendorCode>
+      <param name="Артикул">251800858</param>
+    </offer>
+    <offer id="2865289509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-rulevogo-giprocilindra-shsl</url>
+      <name>Подшипник (рулевого гипроцилиндра) ШСЛ GE40ES</name>
+      <price>550</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_rulevogo_giprocilindra_shsl_ge40es_800511491_b-g091630-00003_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rulevogo_giprocilindra_shsl_ge40es_800511491_b-g091630-00003_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rulevogo_giprocilindra_shsl_ge40es_800511491_b-g091630-00003_1.jpg</picture>
+      <description>Подшипник (рулевого гипроцилиндра) ШСЛ, арт. GE40ES/800511491/B-G091630-00003. Точная геометрия обеспечивает тихий и ровный ход. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Своевременная замена обходится дешевле ремонта узла целиком. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>GE40ES/800511491/B-G091630-00003</vendorCode>
+      <param name="Артикул">GE40ES/800511491/B-G091630-00003</param>
+    </offer>
+    <offer id="2865289709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-stupichnyj-zl50g-lw500kn</url>
+      <name>Подшипник ступичный ZL50G/LW500KN 32028</name>
+      <price>5921</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_stupichnyj_zl50g_lw500kn_32028_2007128_226800185_800511284_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_stupichnyj_zl50g_lw500kn_32028_2007128_226800185_800511284_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_stupichnyj_zl50g_lw500kn_32028_2007128_226800185_800511284_1.jpg</picture>
+      <description>Подшипник ступичный ZL50G/LW500KN, арт. 32028/2007128/226800185/800511284. Точная геометрия обеспечивает тихий и ровный ход. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Своевременная замена обходится дешевле ремонта узла целиком. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>32028/2007128/226800185/800511284</vendorCode>
+      <param name="Артикул">32028/2007128/226800185/800511284</param>
+    </offer>
+    <offer id="2865289909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-stupichnyj-vtulka-zl50g-lw500f-sem655d</url>
+      <name>Подшипник ступичный/втулка ZL50G/LW500F/SEM655D 32024</name>
+      <price>4250</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_stupichnyj_vtulka_zl50g_lw500f_sem655d_32024_800511281_b120400013_207124e_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_stupichnyj_vtulka_zl50g_lw500f_sem655d_32024_800511281_b120400013_207124e_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_stupichnyj_vtulka_zl50g_lw500f_sem655d_32024_800511281_b120400013_207124e_4.jpg</picture>
+      <description>Подшипник ступичный/втулка ZL50G/LW500F/SEM655D, арт. 32024/800511281/B120400013/207124E. Надёжный подшипник выдерживает радиальные и осевые нагрузки. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Качественный подшипник продлевает ресурс редукторов, мостов и ступиц. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>32024/800511281/B120400013/207124E</vendorCode>
+      <param name="Артикул">32024/800511281/B120400013/207124E</param>
+    </offer>
+    <offer id="2865290309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/porshen-supporta-zl50cn</url>
+      <name>Поршень суппорта ZL50CN 40*70</name>
+      <price>953</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/porshen_supporta_zl50cn_40h70_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_supporta_zl50cn_40h70_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_supporta_zl50cn_40h70_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_supporta_zl50cn_40h70_1.jpg</picture>
+      <description>Поршень суппорта ZL50CN, арт. 40*70. Надёжный узел для замены или ремонта. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Хороший выбор для ремонта с расчётом на долгий ресурс. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>40*70</vendorCode>
+      <param name="Артикул">40*70</param>
+    </offer>
+    <offer id="2865290709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/prokladka-regulirovochnaya</url>
+      <name>Прокладка регулировочная Z50E.12Q-4</name>
+      <price>630</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/prokladka_regulirovochnaya_z50e_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/prokladka_regulirovochnaya_z50e_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/prokladka_regulirovochnaya_z50e_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/prokladka_regulirovochnaya_z50e_5.jpg</picture>
+      <description>Прокладка регулировочная, арт. Z50E.12Q-4. Точный размер и материал гарантируют надёжное уплотнение. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Недорогая деталь, которая защищает от серьёзных последствий течи. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>Z50E.12Q-4</vendorCode>
+      <param name="Артикул">Z50E.12Q-4</param>
+    </offer>
+    <offer id="2865291109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/reduktor-zadnego-mosta-lw500f-7-37-zubev-26-shl-flanec-150-mm-8-otverstij</url>
+      <name>Редуктор заднего моста LW500F (7/37 зубьев, 26 шл, фланец 150 мм, 8 отверстий) 250300348</name>
+      <price>62900</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/reduktor_zadnego_mosta_lw500f_7-37_zubev_26_shl_flanec_150_mm_8_otverstij_250300348_zl502a1b_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/reduktor_zadnego_mosta_lw500f_7-37_zubev_26_shl_flanec_150_mm_8_otverstij_250300348_zl502a1b_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/reduktor_zadnego_mosta_lw500f_7-37_zubev_26_shl_flanec_150_mm_8_otverstij_250300348_zl502a1b_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/reduktor_zadnego_mosta_lw500f_7-37_zubev_26_shl_flanec_150_mm_8_otverstij_250300348_zl502a1b_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/reduktor_zadnego_mosta_lw500f_7-37_zubev_26_shl_flanec_150_mm_8_otverstij_250300348_zl502a1b_3.jpg</picture>
+      <description>Редуктор заднего моста LW500F (7/37 зубьев, 26 шл, фланец 150 мм, 8 отверстий), арт. 250300348/ZL50.2A.1B.2. Прочная конструкция рассчитана на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Хороший выбор для ремонта трансмиссии с расчётом на долгий ресурс. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>250300348/ZL50.2A.1B.2</vendorCode>
+      <param name="Артикул">250300348/ZL50.2A.1B.2</param>
+    </offer>
+    <offer id="2865291509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-gidrocilindra-naklona-kovsha-xcmg-lw500f</url>
+      <name>Ремкомплект гидроцилиндра наклона ковша XCMG LW500F 803004341</name>
+      <price>2500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_gidrocilindra_naklona_kovsha_xcmg_lw500f_803004341_xgyg01-137_1.jpg</picture>
+      <description>Ремкомплект гидроцилиндра наклона ковша XCMG LW500F, арт. 803004341/XGYG01-137. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>803004341/XGYG01-137</vendorCode>
+      <param name="Артикул">803004341/XGYG01-137</param>
+    </offer>
+    <offer id="2865291709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-gidrocilindra-povorota-lw500f-xgyx01-042</url>
+      <name>Ремкомплект гидроцилиндра поворота LW500F XGYX01-042 803004098</name>
+      <price>840</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_gidrocilindra_povorota_lw500f_xgyx01-042_803004098_1.jpg</picture>
+      <description>Ремкомплект гидроцилиндра поворота LW500F XGYX01-042, арт. 803004098. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Недорогая позиция, которая спасает дорогостоящие агрегаты. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>803004098</vendorCode>
+      <param name="Артикул">803004098</param>
+    </offer>
+    <offer id="2865291909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-gidrocilindra-povorota-zl50gn-lw500f</url>
+      <name>Ремкомплект гидроцилиндра поворота ZL50GN/LW500F 860102729</name>
+      <price>970</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_gidrocilindra_povorota_zl50gn_lw500f_860102729_1.jpg</picture>
+      <description>Ремкомплект гидроцилиндра поворота ZL50GN/LW500F, арт. 860102729. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>860102729</vendorCode>
+      <param name="Артикул">860102729</param>
+    </offer>
+    <offer id="2865292109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-gidrocilindra-pod-ema-strely-lw500f</url>
+      <name>Ремкомплект гидроцилиндра подъема стрелы LW500F 803004342</name>
+      <price>1900</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_gidrocilindra_podema_strely_lw500f_803004342_803004000_2.jpg</picture>
+      <description>Ремкомплект гидроцилиндра подъема стрелы LW500F, арт. 803004342/803004343. Уплотнение удерживает смазку внутри узла и защищает от грязи и влаги. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Хорошо иметь в запасе для плановых ремонтов. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>803004342/803004343</vendorCode>
+      <param name="Артикул">803004342/803004343</param>
+    </offer>
+    <offer id="2865292309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-gidrocilindra-strely-lw500f</url>
+      <name>Ремкомплект гидроцилиндра стрелы LW500F 803013064</name>
+      <price>2500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_gidrocilindra_strely_lw500f_803013064_803013000_1.jpg</picture>
+      <description>Ремкомплект гидроцилиндра стрелы LW500F, арт. 803013064/803013063. Уплотнение удерживает смазку внутри узла и защищает от грязи и влаги. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Хорошо иметь в запасе для плановых ремонтов. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>803013064/803013063</vendorCode>
+      <param name="Артикул">803013064/803013063</param>
+    </offer>
+    <offer id="2865292909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-kpp-lw300f-uplotneniya</url>
+      <name>Ремкомплект КПП LW300F (уплотнения) BS428</name>
+      <price>2310</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_kpp_lw300f_uplotneniya_bs428_860110568_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_kpp_lw300f_uplotneniya_bs428_860110568_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_kpp_lw300f_uplotneniya_bs428_860110568_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_kpp_lw300f_uplotneniya_bs428_860110568_3.jpg</picture>
+      <description>Ремкомплект КПП LW300F (уплотнения), арт. BS428/860110568. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>BS428/860110568</vendorCode>
+      <param name="Артикул">BS428/860110568</param>
+    </offer>
+    <offer id="2865293109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-kpp-zl50</url>
+      <name>Ремкомплект КПП ZL50 Полный 4110000184181A</name>
+      <price>3300</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_kpp_zl50_4110000184181a_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_kpp_zl50_4110000184181a_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_kpp_zl50_4110000184181a_2_418195.jpg</picture>
+      <description>Ремкомплект КПП ZL50 Полный, арт. 4110000184181A. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Недорогая позиция, которая спасает дорогостоящие агрегаты. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>4110000184181A</vendorCode>
+      <param name="Артикул">4110000184181A</param>
+    </offer>
+    <offer id="2865293309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-pgu</url>
+      <name>Ремкомплект ПГУ XZ50K</name>
+      <price>657</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_pgu_xz50k_860113914_860117735_4120000675_1.jpg</picture>
+      <description>Ремкомплект ПГУ, арт. XZ50K/860113914/860117735/4120000675/4120000675/4120000641/20000675024. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>XZ50K/860113914/860117735/4120000675/4120000675/4120000641/20000675024</vendorCode>
+      <param name="Артикул">XZ50K/860113914/860117735/4120000675/4120000675/4120000641/20000675024</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

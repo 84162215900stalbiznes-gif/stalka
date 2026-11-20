@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346586309" parentId="346582909">Cummins NTA855C280, NTA855C360</category>
+      <category id="346586909" parentId="346582909">Shanghai C6121ZG57, SC11CB184G2B1</category>
+      <category id="348491316">CAT 3304D1 для D5H</category>
+    </categories>
+    <offers>
+    <offer id="2865162909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-porshnya</url>
+      <name>Палец поршня 3934046</name>
+      <price>590</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_porshnya_3934046_3901597_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_porshnya_3934046_3901597_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_porshnya_3934046_3901597_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_porshnya_3934046_3901597_4.jpg</picture>
+      <description>Палец поршня, арт. 3934046/3901597. Прочный палец обеспечивает надёжное шарнирное соединение рабочего оборудования и ходовой. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Заменяйте при люфтах, чтобы не изнашивались проушины и втулки. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>3934046/3901597</vendorCode>
+      <param name="Артикул">3934046/3901597</param>
+    </offer>
+    <offer id="2865163309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/plita-c6121</url>
+      <name>Плита C6121 7N7998</name>
+      <price>16470</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/plita_c6121_7n7998_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plita_c6121_7n7998_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plita_c6121_7n7998_4.jpg</picture>
+      <description>Плита C6121, арт. 7N7998. Конструктивная деталь надёжно удерживает узлы и воспринимает нагрузки при работе. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Замена деформированной детали сохраняет надёжность всего узла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>7N7998</vendorCode>
+      <param name="Артикул">7N7998</param>
+    </offer>
+    <offer id="2865163509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/porshnevaya-gruppa-na-dvigatel-shanghai-c6121-sc11cb</url>
+      <name>Поршневая группа на двигатель SHANGHAI C6121 SC11CB</name>
+      <price>45084</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/porshnevaya_gruppa_na_dvigatel_shanghai_c6121_sc11_sc11lpt-fcb_05al502.jpg</picture>
+      <description>Поршневая группа на двигатель SHANGHAI C6121 SC11CB, арт. C6121/SC11LPT-F/05AL502. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Своевременная замена снижает риск простоя и дорогого ремонта. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>C6121/SC11LPT-F/05AL502</vendorCode>
+      <param name="Артикул">C6121/SC11LPT-F/05AL502</param>
+    </offer>
+    <offer id="2865163709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/porshnevaya-gruppa-na-dvigatel-shanghai-c6121-sc11cb-novyj-obrazec</url>
+      <name>Поршневая группа на двигатель SHANGHAI C6121 SC11CB новый образец</name>
+      <price>43500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/porshnevaya_gruppa_na_dvigatel_c6121_sc11s_c11lpt-fcb_novyj_obrazec_05al601.jpg</picture>
+      <description>Поршневая группа на двигатель SHANGHAI C6121 SC11CB новый образец, арт. C6121/SC11LPT-F/05AL601. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Своевременная замена снижает риск простоя и дорогого ремонта. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>C6121/SC11LPT-F/05AL601</vendorCode>
+      <param name="Артикул">C6121/SC11LPT-F/05AL601</param>
+    </offer>
+    <offer id="2865163909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/privod-ventilyatora-sd16-c6121</url>
+      <name>Привод вентилятора SD16 C6121 16AZ009</name>
+      <price>18793</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/privod_ventilyatora_sd16_c6121_16az009_1.jpg</picture>
+      <description>Привод вентилятора SD16 C6121, арт. 16AZ009. Агрегат или деталь двигателя и силовой установки обеспечивает стабильную работу машины. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Хороший выбор для ремонта с расчётом на долгий ресурс. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16AZ009</vendorCode>
+      <param name="Артикул">16AZ009</param>
+    </offer>
+    <offer id="2865164109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/prokladka-pod-vyhlopnoj-kollektor-dvs-s6121</url>
+      <name>Прокладка под выхлопной коллектор ДВС С6121 9Y1979</name>
+      <price>148</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/prokladka_pod_vyhlopnoj_kollektor_dvs_s6121_9y1979_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/prokladka_pod_vyhlopnoj_kollektor_dvs_s6121_9y1979_1.jpg</picture>
+      <description>Прокладка под выхлопной коллектор ДВС С6121, арт. 9Y1979. Точный размер и материал гарантируют надёжное уплотнение. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Недорогая деталь, которая защищает от серьёзных последствий течи. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>9Y1979</vendorCode>
+      <param name="Артикул">9Y1979</param>
+    </offer>
+    <offer id="2865164309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/prokladka-poddona</url>
+      <name>Прокладка поддона 3099083-20</name>
+      <price>1339</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/prokladka_poddona_3099083-20_1.jpg</picture>
+      <description>Прокладка поддона, арт. 3099083-20. Прокладка обеспечивает плотное прилегание поверхностей и герметичность соединения. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Недорогая деталь, которая защищает от серьёзных последствий течи. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3099083-20</vendorCode>
+      <param name="Артикул">3099083-20</param>
+    </offer>
+    <offer id="2865164509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/raspredval-sc11cb184-c6121</url>
+      <name>Распредвал SC11CB184/C6121 7E9980</name>
+      <price>16770</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/raspredval_sc11cb184_c6121_7e9980_1.jpg</picture>
+      <description>Распредвал SC11CB184/C6121, арт. 7E9980. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Хороший выбор для ремонта и ТО. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>7E9980</vendorCode>
+      <param name="Артикул">7E9980</param>
+    </offer>
+    <offer id="2865164709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen-ventilyatora-generatora-s6121-20-2190</url>
+      <name>Ремень вентилятора/генератора С6121 20*2190 2W8951</name>
+      <price>820</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_ventilyatora_generatora_s6121_20x2190_2w8951.jpg</picture>
+      <description>Ремень вентилятора/генератора С6121 20*2190, арт. 2W8951. Деталь передаёт усилие и обеспечивает стабильную работу навесных агрегатов. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Заменяйте по регламенту, чтобы избежать внезапной остановки техники. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>2W8951</vendorCode>
+      <param name="Артикул">2W8951</param>
+    </offer>
+    <offer id="2865164909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-dvigatelya-c6121-full-polnyj</url>
+      <name>Ремкомплект двигателя C6121 full полный C6121FDJXLB-F</name>
+      <price>7097</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_c6121_full_polnyj_c6121fdjxlb-f_2_112140.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_c6121_full_polnyj_c6121fdjxlb-f_1_666493.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_c6121_full_polnyj_c6121fdjxlb-f_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_dvigatelya_c6121_full_polnyj_c6121fdjxlb-f_2.jpg</picture>
+      <description>Ремкомплект двигателя C6121 full полный, арт. C6121FDJXLB-F. Набор деталей для ремонта двигателя, подобранных под единую сборку. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Экономит время при ремонте и ТО двигателя. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>C6121FDJXLB-F</vendorCode>
+      <param name="Артикул">C6121FDJXLB-F</param>
+    </offer>
+    <offer id="2865165309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-kolenvala-zadnij-s6121-original</url>
+      <name>Сальник коленвала задний С6121 4W0452</name>
+      <price>1245</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_kolenvala_zadnij_s6121_4w0452_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_kolenvala_zadnij_s6121_original_4w0452_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_kolenvala_zadnij_s6121_original_4w0452_1.jpg</picture>
+      <description>Сальник коленвала задний С6121, арт. 4W0452 ОРИГИНАЛ. Уплотнение удерживает смазку внутри узла и защищает от грязи и влаги. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Недорогая позиция, которая спасает дорогостоящие агрегаты. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>4W0452 ОРИГИНАЛ</vendorCode>
+      <param name="Артикул">4W0452 ОРИГИНАЛ</param>
+    </offer>
+    <offer id="2865165509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-kolenvala-zadnij-dvigatelya-shanghai-d6114-130-150-14</url>
+      <name>Сальник коленвала задний двигателя Shanghai D6114 (130*150*14) D02A-118-02B</name>
+      <price>643</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_kolenvala_zadnij_dvigatelya_shanghai_d6114_130x150x14_d02a-118-02b_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_kolenvala_zadnij_dvigatelya_shanghai_d6114_130x150x14_d02a-118-02b_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_kolenvala_zadnij_dvigatelya_shanghai_d6114_130x150x14_d02a-118-02b_3.jpg</picture>
+      <description>Сальник коленвала задний двигателя Shanghai D6114 (130*150*14), арт. D02A-118-02B. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Хорошо иметь в запасе для плановых ремонтов. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>D02A-118-02B</vendorCode>
+      <param name="Артикул">D02A-118-02B</param>
+    </offer>
+    <offer id="2865165709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/sapun-maslozabornik</url>
+      <name>САПУН В СБОРЕ CTP 2W9162</name>
+      <price>2018</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>348491316</categoryId>
+      <picture>https://stalbiznes.ru/d/sapun_maslozabornik_2w9162_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/sapun_maslozabornik_2w9162_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/sapun_maslozabornik_2w9162_4.jpg</picture>
+      <description>Товар под заказ. САПУН В СБОРЕ CTP, арт. 2W9162. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Хороший выбор для ремонта и ТО. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>2W9162</vendorCode>
+      <param name="Артикул">2W9162</param>
+      <param name="Наличие">Под заказ</param>
+    </offer>
+    <offer id="2865165909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/solenoid-tnvd-glushilka-klapan-ostanovki-dvigatelya</url>
+      <name>Соленоид ТНВД (глушилка)/Клапан остановки двигателя C6121</name>
+      <price>7511</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/solenoid_tnvd_glushilka_klapan_ostanovki_dvigatelya_c6121_d9-220_d59-105-22a_c59al-59al214_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/solenoid_tnvd_glushilka_klapan_ostanovki_dvigatelya_c6121_d9-220_d59-105-22a_c59al-59al214_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/solenoid_tnvd_glushilka_klapan_ostanovki_dvigatelya_c6121_d9-220_d59-105-22a_c59al-59al214_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/solenoid_tnvd_glushilka_klapan_ostanovki_dvigatelya_c6121_d9-220_d59-105-22a_c59al-59al214_7.jpg</picture>
+      <description>Соленоид ТНВД (глушилка)/Клапан остановки двигателя, арт. C6121/D9-220/D59-105-22+A/C59AL-59AL214. Надёжный клапан обеспечивает чёткую работу гидро- или топливной системы. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Замена изношенного клапана возвращает системе стабильность и отзывчивость. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>C6121/D9-220/D59-105-22+A/C59AL-59AL214</vendorCode>
+      <param name="Артикул">C6121/D9-220/D59-105-22+A/C59AL-59AL214</param>
+    </offer>
+    <offer id="2865166109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/starter-otkrytyj-bendiks-sd16-c6121</url>
+      <name>Стартер открытый бендикс SD16 (C6121) 4N3181</name>
+      <price>16068</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/starter_otkrytyj_bendiks_sd16_c6121_4n3181_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_otkrytyj_bendiks_sd16_c6121_4n3181_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_otkrytyj_bendiks_sd16_c6121_4n3181_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_otkrytyj_bendiks_sd16_c6121_4n3181_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_otkrytyj_bendiks_sd16_c6121_4n3181_6.jpg</picture>
+      <description>Стартер открытый бендикс SD16 (C6121), арт. 4N3181. Агрегат или деталь двигателя и силовой установки обеспечивает стабильную работу машины. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Своевременная замена возвращает технике мощность и надёжность. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>4N3181</vendorCode>
+      <param name="Артикул">4N3181</param>
+    </offer>
+    <offer id="2865166309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/tnvd-s6121</url>
+      <name>ТНВД С6121 P10Z005</name>
+      <price>58370</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/tnvd_s6121_p10z005_bh6p110_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tnvd_s6121_p10z005_bh6p110_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tnvd_s6121_p10z005_bh6p110_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tnvd_s6121_p10z005_bh6p110_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tnvd_s6121_p10z005_bh6p110_7.jpg</picture>
+      <description>Тнвд С6121, арт. P10Z005/BH6P110. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Хороший выбор для ремонта и ТО. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>P10Z005/BH6P110</vendorCode>
+      <param name="Артикул">P10Z005/BH6P110</param>
+    </offer>
+    <offer id="2865166509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/tolkatel-c6121</url>
+      <name>ТОЛКАТЕЛЬ CTP 7S3161</name>
+      <price>28254</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>348491316</categoryId>
+      <picture>https://stalbiznes.ru/d/tolkatel_c6121_7s3161_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tolkatel_c6121_7s3161_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tolkatel_c6121_7s3161_4.jpg</picture>
+      <description>Товар под заказ. ТОЛКАТЕЛЬ CTP, арт. 7S3161. Точная сборка и качественные материалы рассчитаны на тяжёлые условия эксплуатации. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Своевременная замена возвращает технике мощность и надёжность. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>7S3161</vendorCode>
+      <param name="Артикул">7S3161</param>
+      <param name="Наличие">Под заказ</param>
+    </offer>
+    <offer id="2865166709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/turbokompressor-sd16-s6121</url>
+      <name>Турбокомпрессор SD16 С6121 38AB006</name>
+      <price>20909</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/turbokompressor_sd16_s6121_38ab006_td08h_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_sd16_s6121_38ab006_td08h_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_sd16_s6121_38ab006_td08h_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_sd16_s6121_38ab006_td08h_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_sd16_s6121_38ab006_td08h_5.jpg</picture>
+      <description>Турбокомпрессор SD16 С6121, арт. 38AB006/TD08H. Агрегат или деталь двигателя и силовой установки обеспечивает стабильную работу машины. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Хороший выбор для ремонта с расчётом на долгий ресурс. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>38AB006/TD08H</vendorCode>
+      <param name="Артикул">38AB006/TD08H</param>
+    </offer>
+    <offer id="2865166909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/uplotnenie-kolenvala-loboviny</url>
+      <name>Уплотнение коленвала (лобовины) 9Y9895</name>
+      <price>537</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/uplotnenie_kolenvala_loboviny_9y9895_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/uplotnenie_kolenvala_loboviny_9y9895_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/uplotnenie_kolenvala_loboviny_9y9895_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/uplotnenie_kolenvala_loboviny_9y9895_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/uplotnenie_kolenvala_loboviny_9y9895_1.jpg</picture>
+      <description>Уплотнение коленвала (лобовины), арт. 9Y9895. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Хорошо иметь в запасе для плановых ремонтов. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>9Y9895</vendorCode>
+      <param name="Артикул">9Y9895</param>
+    </offer>
+    <offer id="2865167109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/uplotnenie-kolenvala-zadnij</url>
+      <name>Уплотнение коленвала задний 7C3628</name>
+      <price>1005</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/uplotnenie_kolenvala_zadnij_7c3628_7c4297_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/uplotnenie_kolenvala_zadnij_7c3628_7c4297_1.jpg</picture>
+      <description>Уплотнение коленвала задний, арт. 7C3628/7C4297. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>7C3628/7C4297</vendorCode>
+      <param name="Артикул">7C3628/7C4297</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

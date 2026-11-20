@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346586709" parentId="346582909">Weichai WD10, WD615, TD226, WP6G</category>
+      <category id="346586909" parentId="346582909">Shanghai C6121ZG57, SC11CB184G2B1</category>
+    </categories>
+    <offers>
+    <offer id="2865167309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/fiksator-forsunki</url>
+      <name>Фиксатор форсунки 7C3469</name>
+      <price>228</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/fiksator_forsunki_7c3469_1.jpg</picture>
+      <description>Фиксатор форсунки, арт. 7C3469. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Хороший выбор для ремонта и ТО. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>7C3469</vendorCode>
+      <param name="Артикул">7C3469</param>
+    </offer>
+    <offer id="2865167509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/forsunka-sc11-novogo-obrazca</url>
+      <name>Форсунка SC11 нового образца C26AB-26AB701+A</name>
+      <price>2652</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/forsunka_sc11_novogo_obrazca_c26ab-26ab701a_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/forsunka_sc11_novogo_obrazca_c26ab-26ab701a_1.jpg</picture>
+      <description>Форсунка SC11 нового образца, арт. C26AB-26AB701+A. Надёжный узел для замены или ремонта. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Хороший выбор для ремонта с расчётом на долгий ресурс. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>C26AB-26AB701+A</vendorCode>
+      <param name="Артикул">C26AB-26AB701+A</param>
+    </offer>
+    <offer id="2865167709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/forsunka-maslyanaya</url>
+      <name>Форсунка масляная 2S1541</name>
+      <price>225</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/forsunka_maslyanaya_2s1541_1.jpg</picture>
+      <description>Форсунка масляная, арт. 2S1541. Агрегат или деталь двигателя и силовой установки обеспечивает стабильную работу машины. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Своевременная замена возвращает технике мощность и надёжность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>2S1541</vendorCode>
+      <param name="Артикул">2S1541</param>
+    </offer>
+    <offer id="2865167909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shatun-dvigatelya-shanghai-s6121</url>
+      <name>Шатун двигателя Shanghai С6121 C05AB-8N1721</name>
+      <price>6760</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/shatun_dvigatelya_shanghai_s6121_c05ab-8n1721_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shatun_dvigatelya_shanghai_s6121_c05ab-8n1721_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shatun_dvigatelya_shanghai_s6121_c05ab-8n1721_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shatun_dvigatelya_shanghai_s6121_c05ab-8n1721_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shatun_dvigatelya_shanghai_s6121_c05ab-8n1721_6.jpg</picture>
+      <description>Шатун двигателя Shanghai С6121, арт. C05AB-8N1721. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Своевременная замена снижает риск простоя и дорогого ремонта. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>C05AB-8N1721</vendorCode>
+      <param name="Артикул">C05AB-8N1721</param>
+    </offer>
+    <offer id="2865168109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shtanga</url>
+      <name>Штанга 5S5918</name>
+      <price>490</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/shtanga_5s5918_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shtanga_5s5918_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shtanga_5s5918_1.jpg</picture>
+      <description>Штанга, арт. 5S5918. Прочная деталь рассчитана на вибрации и ударные нагрузки спецтехники. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Небольшая деталь, которая защищает весь агрегат. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>5S5918</vendorCode>
+      <param name="Артикул">5S5918</param>
+    </offer>
+    <offer id="2865168309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-shatuna-gajka-s6121</url>
+      <name>Болт шатуна + гайка С6121 1P9956+5S6348</name>
+      <price>442</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/1p99565s6348_bolt_shatuna_gajka_s6121_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/1p99565s6348_bolt_shatuna_gajka_s6121_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/1p99565s6348_bolt_shatuna_gajka_s6121_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/1p99565s6348_bolt_shatuna_gajka_s6121_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/1p99565s6348_bolt_shatuna_gajka_s6121_7.jpg</picture>
+      <description>Болт шатуна + гайка С6121, арт. 1P9956+5S6348. Крепёжный элемент, от которого зависит надёжность соединения. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Мелочь, которую удобно заказать вместе с основной деталью. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>1P9956+5S6348</vendorCode>
+      <param name="Артикул">1P9956+5S6348</param>
+    </offer>
+    <offer id="2865168709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-vypusknogo-kollektora-m10h120mm</url>
+      <name>Болт выпускного коллектора М10х120мм 61560110104</name>
+      <price>150</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/61560110104_bolt_vypusknogo_kollektora_m10h120mm_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/61560110104_bolt_vypusknogo_kollektora_m10h120mm_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/61560110104_bolt_vypusknogo_kollektora_m10h120mm_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/61560110104_bolt_vypusknogo_kollektora_m10h120mm_5.jpg</picture>
+      <description>Болт выпускного коллектора М10х120мм, арт. 61560110104. Крепёжный элемент, от которого зависит надёжность соединения. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Мелочь, которую удобно заказать вместе с основной деталью. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>61560110104</vendorCode>
+      <param name="Артикул">61560110104</param>
+    </offer>
+    <offer id="2865168909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-korennoj-posteli-wd10-wd615</url>
+      <name>Болт коренной постели WD10/WD615 614010114</name>
+      <price>300</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/614010114_bolt_korennoj_posteli_wd10_wd615_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/614010114_bolt_korennoj_posteli_wd10_wd615_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/614010114_bolt_korennoj_posteli_wd10_wd615_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/614010114_bolt_korennoj_posteli_wd10_wd615_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/614010114_bolt_korennoj_posteli_wd10_wd615_5.jpg</picture>
+      <description>Болт коренной постели WD10/WD615, арт. 614010114. Крепёжный элемент, от которого зависит надёжность соединения. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Замените изношенный или деформированный крепёж при ремонте, чтобы не рисковать узлом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>614010114</vendorCode>
+      <param name="Артикул">614010114</param>
+    </offer>
+    <offer id="2865169109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-krepleniya-gbc</url>
+      <name>Болт крепления ГБЦ 612600040452</name>
+      <price>250</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/vg1500040023_61500040023_bolt_krepleniya_gbc_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vg1500040023_61500040023_bolt_krepleniya_gbc_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vg1500040023_61500040023_bolt_krepleniya_gbc_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vg1500040023_61500040023_bolt_krepleniya_gbc_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vg1500040023_61500040023_bolt_krepleniya_gbc_6.jpg</picture>
+      <description>Болт крепления ГБЦ, арт. 612600040452/61500040023. Крепёж надёжно фиксирует узлы и не ослабевает под вибрацией. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Мелочь, которую удобно заказать вместе с основной деталью. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>612600040452/61500040023</vendorCode>
+      <param name="Артикул">612600040452/61500040023</param>
+    </offer>
+    <offer id="2865169309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-krepleniya-mahovika</url>
+      <name>Болт крепления маховика 61500020046</name>
+      <price>185</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/61500020046_wg1500020046_bolt_krepleniya_mahovika_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/61500020046_wg1500020046_bolt_krepleniya_mahovika_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/61500020046_wg1500020046_bolt_krepleniya_mahovika_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/61500020046_wg1500020046_bolt_krepleniya_mahovika_5.jpg</picture>
+      <description>Болт крепления маховика, арт. 61500020046/WG1500020046. Крепёж надёжно фиксирует узлы и не ослабевает под вибрацией. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Правильный крепёж помогает избежать самораскручивания и поломок. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>61500020046/WG1500020046</vendorCode>
+      <param name="Артикул">61500020046/WG1500020046</param>
+    </offer>
+    <offer id="2865169509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-krepleniya-osi-koromysel</url>
+      <name>Болт крепления оси коромысел 90003802655</name>
+      <price>150</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/90003802655_bolt_krepleniya_osi_koromysel_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/90003802655_bolt_krepleniya_osi_koromysel_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/90003802655_bolt_krepleniya_osi_koromysel_4.jpg</picture>
+      <description>Болт крепления оси коромысел, арт. 90003802655. Крепёж надёжно фиксирует узлы и не ослабевает под вибрацией. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Мелочь, которую удобно заказать вместе с основной деталью. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>90003802655</vendorCode>
+      <param name="Артикул">90003802655</param>
+    </offer>
+    <offer id="2865169709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-shkiva-kolenvala-wd615-wd10</url>
+      <name>Болт шкива коленвала WD615/WD10 90003802558</name>
+      <price>150</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/90003802558_bolt_shkiva_kolenvala_wd615_wd10_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/90003802558_bolt_shkiva_kolenvala_wd615_wd10_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/90003802558_bolt_shkiva_kolenvala_wd615_wd10_5.jpg</picture>
+      <description>Болт шкива коленвала WD615/WD10, арт. 90003802558. Крепёж надёжно фиксирует узлы и не ослабевает под вибрацией. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Правильный крепёж помогает избежать самораскручивания и поломок. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>90003802558</vendorCode>
+      <param name="Артикул">90003802558</param>
+    </offer>
+    <offer id="2865169909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-shtucer-toplivnyj-f6</url>
+      <name>Болт штуцер топливный Ф6 61500080090</name>
+      <price>16</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/61500080090_bolt_shtucer_toplivnyj_f6_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/61500080090_bolt_shtucer_toplivnyj_f6_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/61500080090_bolt_shtucer_toplivnyj_f6_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/61500080090_bolt_shtucer_toplivnyj_f6_5.jpg</picture>
+      <description>Болт штуцер топливный Ф6, арт. 61500080090. Крепёж надёжно фиксирует узлы и не ослабевает под вибрацией. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Замените изношенный или деформированный крепёж при ремонте, чтобы не рисковать узлом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>61500080090</vendorCode>
+      <param name="Артикул">61500080090</param>
+    </offer>
+    <offer id="2865170509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-raspredelitelnyj-weichai-wd10-wd615</url>
+      <name>Вал распределительный Weichai WD10/WD615 61500050096</name>
+      <price>9634</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/val_raspredelitelnyj_wd10_wd615_61500050096_612600050085_1.jpg</picture>
+      <description>Вал распределительный Weichai WD10/WD615, арт. 61500050096/612600050085. Точная обработка обеспечивает правильное зацепление и плавный ход. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Замена изношенных деталей предотвращает дорогой ремонт агрегата. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>61500050096/612600050085</vendorCode>
+      <param name="Артикул">61500050096/612600050085</param>
+    </offer>
+    <offer id="2865170709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ventilyator-sd16-wd10g</url>
+      <name>Вентилятор SD16 WD10G 612600100050</name>
+      <price>13200</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/ventilyator_sd16_wd10g_612600100050_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ventilyator_sd16_wd10g_612600100050_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ventilyator_sd16_wd10g_612600100050_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ventilyator_sd16_wd10g_612600100050_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ventilyator_sd16_wd10g_612600100050_5.jpg</picture>
+      <description>Вентилятор SD16 WD10G, арт. 612600100050. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Хороший выбор для ремонта и ТО. Доставим до терминала любой удобной вам транспортной компании в Благовещенске. Подскажем по совместимости.</description>
+      <vendorCode>612600100050/</vendorCode>
+      <param name="Артикул">612600100050/</param>
+    </offer>
+    <offer id="2865170909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-kompressora-wd10g220</url>
+      <name>Ремкомплект компрессора WD10G220 612600130496XLB</name>
+      <price>1300</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_kompressora_wd10g220_612600130496xlb_612600130531_1.jpg</picture>
+      <description>Ремкомплект компрессора WD10G220, арт. 612600130496XLB (612600130531). Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Недорогая позиция, которая спасает дорогостоящие агрегаты. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>612600130496XLB (612600130531)</vendorCode>
+      <param name="Артикул">612600130496XLB (612600130531)</param>
+    </offer>
+    <offer id="2865171109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vkladyshi-korennye-wd615-wd10</url>
+      <name>Вкладыши коренные WD615/WD10 STD VG1500010046</name>
+      <price>3080</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/vkladyshi_korennye_wd615_wd10_vg1500010046_81500010046_1.jpg</picture>
+      <description>Вкладыши коренные WD615/WD10 STD, арт. VG1500010046/81500010046. Втулка принимает на себя трение и нагрузку в шарнирном узле, оберегая более дорогие детали. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Хороший выбор для ремонта и планового обслуживания. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>VG1500010046/81500010046</vendorCode>
+      <param name="Артикул">VG1500010046/81500010046</param>
+    </offer>
+    <offer id="2865171309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vkladyshi-shatunnye-12-sht-dvigatelya-weichai-wd615-wp10</url>
+      <name>Вкладыши шатунные (12 шт) двигателя Weichai WD615/WP10 61560030033</name>
+      <price>2162</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/vkladyshi_shatunnye_12_sht_dvigatelya_weichai_wd615_wp10_61560030033_61260030020_1.jpg</picture>
+      <description>Вкладыши шатунные (12 шт) двигателя Weichai WD615/WP10, арт. 61560030033/61260030020. Втулка принимает на себя трение и нагрузку в шарнирном узле, оберегая более дорогие детали. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Недорогая деталь, которая заметно продлевает ресурс всего узла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>61560030033/61260030020</vendorCode>
+      <param name="Артикул">61560030033/61260030020</param>
+    </offer>
+    <offer id="2865171509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vkladyshi-shatunnye-12-sht-dvigatelya-weichai-wd615-wp10-sht-alyuminij</url>
+      <name>Вкладыши шатунные (12 шт) двигателя Weichai WD615/WP10 61560030033 (алюминий)</name>
+      <price>1900</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/61560030033_61260030020_vkladyshi_shatunnye_12_sht_dvigatelya_weichai_wd615_wp10_sht_alyuminij_1.jpg</picture>
+      <description>Вкладыши шатунные (12 шт) двигателя Weichai WD615/WP10, арт. 61560030033/61260030020 (алюминий). Втулка принимает на себя трение и нагрузку в шарнирном узле, оберегая более дорогие детали. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Недорогая деталь, которая заметно продлевает ресурс всего узла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>61560030033/61260030020 (алюминий)</vendorCode>
+      <param name="Артикул">61560030033/61260030020 (алюминий)</param>
+    </offer>
+    <offer id="2865171709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-gazoraspredelitelnogo-vala-v-komplekte-7sht</url>
+      <name>Втулка газораспределительного вала ( в комплекте 7шт.) VG1560010029</name>
+      <price>1560</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_gazoraspredelitelnogo_vala_v_komplekte_7sht_vg1560010029_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_gazoraspredelitelnogo_vala_v_komplekte_7sht_vg1560010029_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_gazoraspredelitelnogo_vala_v_komplekte_7sht_vg1560010029_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_gazoraspredelitelnogo_vala_v_komplekte_7sht_vg1560010029_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_gazoraspredelitelnogo_vala_v_komplekte_7sht_vg1560010029_6.jpg</picture>
+      <description>Втулка газораспределительного вала ( в комплекте 7шт.), арт. VG1560010029. Втулка принимает на себя трение и нагрузку в шарнирном узле, оберегая более дорогие детали. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Недорогая деталь, которая заметно продлевает ресурс всего узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>VG1560010029</vendorCode>
+      <param name="Артикул">VG1560010029</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

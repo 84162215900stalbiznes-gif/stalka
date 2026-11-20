@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346582309">Запчасти для автогрейдеров</category>
+      <category id="346582509">Адаптеры, коронки, зубья</category>
+      <category id="346582709">Фильтры для спецтехники</category>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346584909" parentId="346582109">SEM 655D</category>
+      <category id="346585509" parentId="346582709">Фильтры топливные</category>
+      <category id="346586309" parentId="346582909">Cummins NTA855C280, NTA855C360</category>
+      <category id="346586709" parentId="346582909">Weichai WD10, WD615, TD226, WP6G</category>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865555909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-koronki-2</url>
+      <name>Палец коронки 09244-02516</name>
+      <price>220</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_koronki_09244-02516_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_koronki_09244-02516_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_koronki_09244-02516_1.jpg</picture>
+      <description>Палец коронки, арт. 09244-02516. Прочный палец обеспечивает надёжное шарнирное соединение рабочего оборудования и ходовой. Устанавливается в узлы и агрегаты рабочего оборудования. Заменяйте при люфтах, чтобы не изнашивались проушины и втулки. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>09244-02516</vendorCode>
+      <param name="Артикул">09244-02516</param>
+    </offer>
+    <offer id="2865556109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-koronki-3</url>
+      <name>Палец коронки 705-00006</name>
+      <price>175</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_koronki_705-00006_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_koronki_705-00006_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_koronki_705-00006_1.jpg</picture>
+      <description>Палец коронки, арт. 705-00006. Палец соединяет подвижные элементы и воспринимает ударные и знакопеременные нагрузки. Устанавливается в узлы и агрегаты рабочего оборудования. Вовремя установленный палец дешевле восстановления отверстий. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>705-00006</vendorCode>
+      <param name="Артикул">705-00006</param>
+    </offer>
+    <offer id="2865556309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-koronki-4</url>
+      <name>Палец коронки 09244-03036</name>
+      <price>311</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_koronki_09244-03036_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_koronki_09244-03036_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_koronki_09244-03036_1.jpg</picture>
+      <description>Палец коронки, арт. 09244-03036/208-70-14152. Палец соединяет подвижные элементы и воспринимает ударные и знакопеременные нагрузки. Устанавливается в узлы и агрегаты рабочего оборудования. Заменяйте при люфтах, чтобы не изнашивались проушины и втулки. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>09244-03036/208-70-14152</vendorCode>
+      <param name="Артикул">09244-03036/208-70-14152</param>
+    </offer>
+    <offer id="2865556909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gajka-16</url>
+      <name>Гайка 2J-3505-YX</name>
+      <price>47</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582309</categoryId>
+      <picture>https://stalbiznes.ru/d/gajka_2j-3505-yx_m20h2_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_2j-3505-yx_m20h2_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_2j-3505-yx_m20h2_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_2j-3505-yx_m20h2_4.jpg</picture>
+      <description>Гайка, арт. 2J-3505-YX M20*2.5. Прочный крепёж рассчитан на высокие нагрузки спецтехники. Устанавливается в узлы и агрегаты Автогрейдеров XCMG. Правильный крепёж помогает избежать самораскручивания и поломок. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>2J-3505-YX M20*2.5</vendorCode>
+      <param name="Артикул">2J-3505-YX M20*2.5</param>
+    </offer>
+    <offer id="2865557109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/patrubok-verhnij-1</url>
+      <name>Патрубок верхний MG19024007</name>
+      <price>3310</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582309</categoryId>
+      <picture>https://stalbiznes.ru/d/patrubok_verhnij_mg19024007_5529552_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_verhnij_mg19024007_5529552_1.jpg</picture>
+      <description>Патрубок верхний, арт. MG19024007/5529552. Деталь обеспечивает надёжную подачу рабочих сред в системе. Устанавливается в узлы и агрегаты Автогрейдеров XCMG. Замените при трещинах и течи, чтобы избежать потери масла или охлаждающей жидкости. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>MG19024007/5529552</vendorCode>
+      <param name="Артикул">MG19024007/5529552</param>
+    </offer>
+    <offer id="2865557309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/patrubok-nizhnij-1</url>
+      <name>Патрубок нижний MG19024009</name>
+      <price>2724</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582309</categoryId>
+      <picture>https://stalbiznes.ru/d/patrubok_nizhnij_mg19024009_5392182_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_nizhnij_mg19024009_5392182_1.jpg</picture>
+      <description>Патрубок нижний, арт. MG19024009/5392182. Деталь обеспечивает надёжную подачу рабочих сред в системе. Устанавливается в узлы и агрегаты Автогрейдеров XCMG. Подходит для ремонта и плановой замены. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>MG19024009/5392182</vendorCode>
+      <param name="Артикул">MG19024009/5392182</param>
+    </offer>
+    <offer id="2865557509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-37</url>
+      <name>Втулка ZL50G2-11000-7B</name>
+      <price>6800</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582109</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_zl50g2-11000-7b_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_zl50g2-11000-7b_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_zl50g2-11000-7b_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_zl50g2-11000-7b_4.jpg</picture>
+      <description>Втулка, арт. ZL50G2-11000-7B. Втулка принимает на себя трение и нагрузку в шарнирном узле, оберегая более дорогие детали. Устанавливается в узлы и агрегаты Автогрейдеров XCMG. Хороший выбор для ремонта и планового обслуживания. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ZL50G2-11000-7B</vendorCode>
+      <param name="Артикул">ZL50G2-11000-7B</param>
+    </offer>
+    <offer id="2865557709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-upravleniya-3</url>
+      <name>Насос управления 6 шлиц 4120001803</name>
+      <price>23706</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582109</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_upravleniya_4120001803_jhp2a100_6_shlic_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_upravleniya_4120001803_jhp2a100_6_shlic_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_upravleniya_4120001803_jhp2a100_6_shlic_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_upravleniya_4120001803_jhp2a100_6_shlic_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_upravleniya_4120001803_jhp2a100_6_shlic_1.jpg</picture>
+      <description>Насос управления 6 шлиц, арт. 4120001803/JHP2A100. Насос обеспечивает стабильную подачу рабочей среды в системе. Устанавливается в узлы и агрегаты Автогрейдеров XCMG. Своевременная замена защищает двигатель и гидравлику от сбоев. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>4120001803/JHP2A100</vendorCode>
+      <param name="Артикул">4120001803/JHP2A100</param>
+    </offer>
+    <offer id="2865558109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-8</url>
+      <name>Сальник 75*95*12</name>
+      <price>200</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582109</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_75x95x12_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_75x95x12_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_75x95x12_4.jpg</picture>
+      <description>Сальник, арт. 75*95*12. Уплотнение удерживает смазку внутри узла и защищает от грязи и влаги. Устанавливается в узлы и агрегаты Автогрейдеров XCMG. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>75*95*12</vendorCode>
+      <param name="Артикул">75*95*12</param>
+    </offer>
+    <offer id="2865558709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-24</url>
+      <name>Шайба 29070012681</name>
+      <price>144</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582109</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_29070012681_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_29070012681_1.jpg</picture>
+      <description>Шайба, арт. 29070012681. Крепёж надёжно фиксирует узлы и не ослабевает под вибрацией. Устанавливается в узлы и агрегаты Автогрейдеров XCMG. Мелочь, которую удобно заказать вместе с основной деталью. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>29070012681</vendorCode>
+      <param name="Артикул">29070012681</param>
+    </offer>
+    <offer id="2865559509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/termostat-3</url>
+      <name>Термостат 65.06402-5015</name>
+      <price>2717</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/6506402-5015_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/6506402-5015_2.jpg</picture>
+      <description>Термостат, арт. 65.06402-5015. Точная геометрия обеспечивает герметичность и стабильную работу системы. Устанавливается в узлы и агрегаты спецтехники DOOSAN. Замена исправной детали защищает двигатель от перегрева и переохлаждения. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>65.06402-5015</vendorCode>
+      <param name="Артикул">65.06402-5015</param>
+    </offer>
+    <offer id="2891738909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-na-gilzu-nta-855-2</url>
+      <name>Кольцо на гильзу NTA 855 3032874</name>
+      <price>79</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/3032874_kolco_na_gilzu_nta_855_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3032874_kolco_na_gilzu_nta_855_1.jpg</picture>
+      <description>Кольцо на гильзу NTA 855, арт. 3032874. Эластичное уплотнение защищает от течи масла и попадания грязи. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Правильное уплотнение предотвращает дорогостоящие простои. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>3032874</vendorCode>
+      <param name="Артикул">3032874</param>
+    </offer>
+    <offer id="2891739109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-korennoj-posteli-wd10-wd615-3</url>
+      <name>Болт коренной постели WD10/WD615 614010217</name>
+      <price>317</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/614010217_bolt_korennoj_posteli_wd10_wd615_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/614010217_bolt_korennoj_posteli_wd10_wd615_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/614010217_bolt_korennoj_posteli_wd10_wd615_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/614010217_bolt_korennoj_posteli_wd10_wd615_1.jpg</picture>
+      <description>Болт коренной постели WD10/WD615, арт. 614010217. Крепёж надёжно фиксирует узлы и не ослабевает под вибрацией. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Замените изношенный или деформированный крепёж при ремонте, чтобы не рисковать узлом. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>614010217</vendorCode>
+      <param name="Артикул">614010217</param>
+    </offer>
+    <offer id="2891739309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kronshtejn-toplivnogo-filtra-1</url>
+      <name>Кронштейн топливного фильтра 612600070031</name>
+      <price>1450</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/kronshtejn_toplivnogo_filtra_612600070031_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kronshtejn_toplivnogo_filtra_612600070031_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kronshtejn_toplivnogo_filtra_612600070031_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kronshtejn_toplivnogo_filtra_612600070031_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kronshtejn_toplivnogo_filtra_612600070031_6.jpg</picture>
+      <description>Кронштейн топливного фильтра, арт. 612600070031. Кронштейн удерживает топливный фильтр на месте и выдерживает вибрации двигателя. Применяется в топливных системах двигательных установок. Замена деформированного или треснувшего кронштейна исключает вибрацию фильтра и подтёки топлива. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>612600070031/</vendorCode>
+      <param name="Артикул">612600070031/</param>
+    </offer>
+    <offer id="2891739709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/generator-1</url>
+      <name>Генератор 612600090506</name>
+      <price>9624</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/generator_612600090506_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_612600090506_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_612600090506_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_612600090506_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_612600090506_5.jpg</picture>
+      <description>Генератор, арт. 612600090506. Генератор вырабатывает электроэнергию для зарядки аккумулятора и питания электрооборудования при работающем двигателе. Применяется во фронтальном погрузчике SEM655D. Слабая зарядка и разряжающийся аккумулятор — признаки износа, замена возвращает стабильное питание бортовой сети. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>612600090506/</vendorCode>
+      <param name="Артикул">612600090506/</param>
+    </offer>
+    <offer id="2891740109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-26</url>
+      <name>Болт 01010-51890</name>
+      <price>106</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/bolt_01010-51890_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_01010-51890_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_01010-51890_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_01010-51890_5.jpg</picture>
+      <description>Болт, арт. 01010-51890. Крепёж в узлах отвала и рыхлителя надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>01010-51890</vendorCode>
+      <param name="Артикул">01010-51890</param>
+    </offer>
+    <offer id="2891740309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-bugelya-2</url>
+      <name>Болт бугеля 01051-53090</name>
+      <price>436</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/01051-53090_01011-53090_bolt_bugelya_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01051-53090_01011-53090_bolt_bugelya_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01051-53090_01011-53090_bolt_bugelya_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01051-53090_01011-53090_bolt_bugelya_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01051-53090_01011-53090_bolt_bugelya_5.jpg</picture>
+      <description>Болт бугеля, арт. 01051-53090/01011-53090. Болт крепит бугель и воспринимает нагрузку отвала. Применяется в ходовой части бульдозера Shantui SD32. Ослабший болт лучше заменить сразу, чтобы не разбить посадку. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>01051-53090/01011-53090</vendorCode>
+      <param name="Артикул">01051-53090/01011-53090</param>
+    </offer>
+    <offer id="2891740509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-25</url>
+      <name>Шайба 01643-32060</name>
+      <price>35</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_01643-32060_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_01643-32060_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_01643-32060_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_01643-32060_1.jpg</picture>
+      <description>Шайба, арт. 01643-32060. Крепёж в узлах отвала и рыхлителя надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. При ремонте заменяйте изношенный или деформированный крепёж. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>01643-32060</vendorCode>
+      <param name="Артикул">01643-32060</param>
+    </offer>
+    <offer id="2891740709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-stopornoe-13</url>
+      <name>Кольцо стопорное 04065-01140</name>
+      <price>86</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/04065-01140_04065-01110_kolco_stopornoe_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/04065-01140_04065-01110_kolco_stopornoe_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/04065-01140_04065-01110_kolco_stopornoe_1.jpg</picture>
+      <description>Кольцо стопорное, арт. 04065-01140/04065-01110. Стопорное кольцо удерживает детали на валу или в корпусе в системе управления рабочим оборудованием от смещения. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD32. Деформированное или ослабшее кольцо лучше менять при каждой разборке узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>04065-01140/04065-01110</vendorCode>
+      <param name="Артикул">04065-01140/04065-01110</param>
+    </offer>
+    <offer id="2891740909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/proushina-tyagi-nakonechnik-2</url>
+      <name>Проушина тяги (наконечник) 04250-60847</name>
+      <price>368</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/proushina_tyagi_nakonechnik_04250-60847_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/proushina_tyagi_nakonechnik_04250-60847_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/proushina_tyagi_nakonechnik_04250-60847_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/proushina_tyagi_nakonechnik_04250-60847_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/proushina_tyagi_nakonechnik_04250-60847_6.jpg</picture>
+      <description>Проушина тяги (наконечник), арт. 04250-60847. Проушина тяги закрепляет тягу и воспринимает постоянные нагрузки при работе. Является частью двигательной установки бульдозера Shantui SD16. Замените при люфте и повреждении резьбы, чтобы тяга работала без рывков. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>04250-60847</vendorCode>
+      <param name="Артикул">04250-60847</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

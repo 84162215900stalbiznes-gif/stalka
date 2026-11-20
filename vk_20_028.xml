@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865142709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kpp-v-sbore-shantui-sd16</url>
+      <name>КПП SD16 16Y-15-00000</name>
+      <price>535000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/16y-15-00000.jpg</picture>
+      <description>КПП SD16, арт. 16Y-15-00000/144-15-00120. Коробка передач в сборе передаёт крутящий момент от гидротрансформатора на механизм поворота и обеспечивает переключение скоростей. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Готовый узел в сборе сокращает ремонт: машина возвращается к работе без разборки коробки. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-15-00000/144-15-00120</vendorCode>
+      <param name="Артикул">16Y-15-00000/144-15-00120</param>
+    </offer>
+    <offer id="2865143109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kryshka-flanec-18-zubov</url>
+      <name>Крышка/фланец 18 зубов 16Y-11-10000</name>
+      <price>4017</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kryshka_flanec_18_zubov_16y-11-10000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_flanec_18_zubov_16y-11-10000_2.jpg</picture>
+      <description>Крышка/фланец 18 зубов, арт. 16Y-11-10000. Фланец соединяет гидротрансформатор с приводом и передаёт крутящий момент. Количество зубьев: 18. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Замена изношенного фланца убирает биение и вибрацию узла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-11-10000</vendorCode>
+      <param name="Артикул">16Y-11-10000</param>
+    </offer>
+    <offer id="2865143309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/mufta-vtulka</url>
+      <name>Муфта/втулка 16Y-15-00015</name>
+      <price>811</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/mufta_vtulka_16y-15-00015_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/mufta_vtulka_16y-15-00015_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/mufta_vtulka_16y-15-00015_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/mufta_vtulka_16y-15-00015_1.jpg</picture>
+      <description>Муфта/втулка, арт. 16Y-15-00015. Втулка муфты направляет вращающиеся детали и снижает трение. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Замена изношенной втулки возвращает узлу плавный ход. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-15-00015</vendorCode>
+      <param name="Артикул">16Y-15-00015</param>
+    </offer>
+    <offer id="2865143509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/mufta-porshen</url>
+      <name>Муфта/поршень 16Y-15-00043</name>
+      <price>7995</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/mufta_porshen_16y-15-00043_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/mufta_porshen_16y-15-00043_1.jpg</picture>
+      <description>Муфта/поршень, арт. 16Y-15-00043. Поршень под давлением масла сжимает пакет дисков и включает передачу. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Износ поршня и уплотнений даёт пробуксовку, замена возвращает чёткое включение. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-15-00043</vendorCode>
+      <param name="Артикул">16Y-15-00043</param>
+    </offer>
+    <offer id="2865143709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-otkachivayushchij-gtr</url>
+      <name>Насос откачивающий ГТР 16Y-11-40000</name>
+      <price>7139</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_otkachivayushchij_gtr_16y-11-40000_175-13-23500_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_otkachivayushchij_gtr_16y-11-40000_175-13-23500_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_otkachivayushchij_gtr_16y-11-40000_175-13-23500_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_otkachivayushchij_gtr_16y-11-40000_175-13-23500_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_otkachivayushchij_gtr_16y-11-40000_175-13-23500_3.jpg</picture>
+      <description>Насос откачивающий ГТР, арт. 16Y-11-40000/175-13-23500. Откачивающий насос отводит масло из гидротрансформатора и поддерживает его циркуляцию. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16 / SD22 / SD32. Исправный насос защищает гидротрансформатор от перегрева масла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-11-40000/175-13-23500</vendorCode>
+      <param name="Артикул">16Y-11-40000/175-13-23500</param>
+    </offer>
+    <offer id="2865143909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/obojma-mufta-statora</url>
+      <name>Обойма/Муфта статора 16Y-11-00020</name>
+      <price>3900</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/obojma_mufta_statora_16y-11-00020_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/obojma_mufta_statora_16y-11-00020_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/obojma_mufta_statora_16y-11-00020_4.jpg</picture>
+      <description>Обойма/Муфта статора, арт. 16Y-11-00020. Статор направляет поток масла между турбиной и насосным колесом и повышает передаваемый момент. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Замена изношенного статора возвращает гидротрансформатору эффективность. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-11-00020</vendorCode>
+      <param name="Артикул">16Y-11-00020</param>
+    </offer>
+    <offer id="2865144109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/plastina-kpp</url>
+      <name>Пластина КПП 4110000184078</name>
+      <price>3348</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/plastina_kpp_16y-15-00003_2.jpg</picture>
+      <description>Пластина КПП, арт. 4110000184078. Прочная деталь рассчитана на вибрации и ударные нагрузки спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Замена деформированной детали сохраняет надёжность всего узла. Доставим до терминала любой удобной вам транспортной компании в Благовещенске. Подскажем по совместимости.</description>
+      <vendorCode>4110000184078/</vendorCode>
+      <param name="Артикул">4110000184078/</param>
+    </offer>
+    <offer id="2865144309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/plastina-shplintovochnaya</url>
+      <name>Пластина шплинтовочная 16Y-11-00016</name>
+      <price>120</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/plastina_shplintovochnaya_16y-11-00016_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_shplintovochnaya_16y-11-00016_1.jpg</picture>
+      <description>Пластина шплинтовочная, арт. 16Y-11-00016. Шплинтовочная пластина фиксирует крепёж и не даёт ему самоотвинчиваться. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Недорогая деталь, которая защищает узел от серьёзной поломки. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-11-00016</vendorCode>
+      <param name="Артикул">16Y-11-00016</param>
+    </offer>
+    <offer id="2865144509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-rolikovyj-v-gtr-sd16-sd22-85-130-154-13-41160</url>
+      <name>Подшипник роликовый в ГТР SD16 SD22 85*130 154-13-41160 GB283-81</name>
+      <price>1675</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_v_gtr_sd16_sd22_85x130_154-13-41160_gb283-81_c3g2117_gb283-n1017c3_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_v_gtr_sd16_sd22_85x130_154-13-41160_gb283-81_c3g2117_gb283-n1017c3_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_v_gtr_sd16_sd22_85x130_154-13-41160_gb283-81_c3g2117_gb283-n1017c3_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_v_gtr_sd16_sd22_85x130_154-13-41160_gb283-81_c3g2117_gb283-n1017c3_1.jpg</picture>
+      <description>Подшипник роликовый в ГТР SD16 SD22 85*130 154-13-41160, арт. GB283-81/C3G2117/GB283-N1017C3. Роликовый подшипник в гидротрансформаторе и коробке передач выдерживает высокие радиальные нагрузки и обеспечивает плавное вращение. Типоразмер 85х130 мм. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16 / SD22 / SD85. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>GB283-81/C3G2117/GB283-N1017C3</vendorCode>
+      <param name="Артикул">GB283-81/C3G2117/GB283-N1017C3</param>
+    </offer>
+    <offer id="2865144709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-rolikovyj-v-korobku-peredach-sd16</url>
+      <name>Подшипник роликовый в коробку передач SD16 16Y-15-06000</name>
+      <price>2812</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_v_korobku_peredach_sd16_16y-15-06000_3g187215e_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_v_korobku_peredach_sd16_16y-15-06000_3g187215e_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_v_korobku_peredach_sd16_16y-15-06000_3g187215e_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_v_korobku_peredach_sd16_16y-15-06000_3g187215e_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_v_korobku_peredach_sd16_16y-15-06000_3g187215e_4.jpg</picture>
+      <description>Подшипник роликовый в коробку передач SD16, арт. 16Y-15-06000/3G187215E. Роликовый подшипник в гидротрансформаторе и коробке передач выдерживает высокие радиальные нагрузки и обеспечивает плавное вращение. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-15-06000/3G187215E</vendorCode>
+      <param name="Артикул">16Y-15-06000/3G187215E</param>
+    </offer>
+    <offer id="2865144909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-rolikovyj-v-kpp</url>
+      <name>Подшипник роликовый в КПП GB283-87</name>
+      <price>1193</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_v_kpp_gb283-87_c4g32509_nu2209em_c4_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_v_kpp_gb283-87_c4g32509_nu2209em_c4_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_v_kpp_gb283-87_c4g32509_nu2209em_c4_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_v_kpp_gb283-87_c4g32509_nu2209em_c4_1.jpg</picture>
+      <description>Подшипник роликовый в КПП, арт. GB283-87/C4G32509/NU2209EM/C4. Роликовый подшипник в гидротрансформаторе и коробке передач выдерживает высокие радиальные нагрузки и обеспечивает плавное вращение. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>GB283-87/C4G32509/NU2209EM/C4</vendorCode>
+      <param name="Артикул">GB283-87/C4G32509/NU2209EM/C4</param>
+    </offer>
+    <offer id="2865145109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-rolikovyj-v-kpp-sd16</url>
+      <name>Подшипник роликовый в КПП SD16 GB283-NU1015C4</name>
+      <price>1420</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_v_kpp_sd16_gb283-nu1015c4_gb283-87_c432509_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_v_kpp_sd16_gb283-nu1015c4_gb283-87_c432509_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_v_kpp_sd16_gb283-nu1015c4_gb283-87_c432509_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_v_kpp_sd16_gb283-nu1015c4_gb283-87_c432509_1.jpg</picture>
+      <description>Подшипник роликовый в КПП SD16, арт. GB283-NU1015C4/GB283-87/C432509. Роликовый подшипник в гидротрансформаторе и коробке передач выдерживает высокие радиальные нагрузки и обеспечивает плавное вращение. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>GB283-NU1015C4/GB283-87/C432509</vendorCode>
+      <param name="Артикул">GB283-NU1015C4/GB283-87/C432509</param>
+    </offer>
+    <offer id="2865145309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-sharikovyj-v-gtr-sd16-komplekt-2-sht-45-85</url>
+      <name>Подшипник шариковый в ГТР SD16 (комплект 2 шт.) (45*85) GB295-64</name>
+      <price>2340</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_v_gtr_sd16_komplekt_2_sht_45x85_gb295-64_3g366209_gb292-7209b_dfc3_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_v_gtr_sd16_komplekt_2_sht_45x85_gb295-64_3g366209_gb292-7209b_dfc3_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_v_gtr_sd16_komplekt_2_sht_45x85_gb295-64_3g366209_gb292-7209b_dfc3_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_v_gtr_sd16_komplekt_2_sht_45x85_gb295-64_3g366209_gb292-7209b_dfc3_1.jpg</picture>
+      <description>Подшипник шариковый в ГТР SD16 (комплект 2 шт.) (45*85), арт. GB295-64/3G366209/GB292-7209B/DFC3. Шариковый подшипник в гидротрансформаторе и коробке передач обеспечивает плавное вращение и снижает трение. Типоразмер 45х85 мм. В комплекте 2 шт. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>GB295-64/3G366209/GB292-7209B/DFC3</vendorCode>
+      <param name="Артикул">GB295-64/3G366209/GB292-7209B/DFC3</param>
+    </offer>
+    <offer id="2865145509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-sharikovyj-v-gtr-sd16-4g311</url>
+      <name>Подшипник шариковый в ГТР SD16 4G311 GB276-6311</name>
+      <price>1196</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_v_gtr_sd16_4g311_gb276-6311_gb276-64_06040-06311_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_v_gtr_sd16_4g311_gb276-6311_gb276-64_06040-06311_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_v_gtr_sd16_4g311_gb276-6311_gb276-64_06040-06311_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_v_gtr_sd16_4g311_gb276-6311_gb276-64_06040-06311_1.jpg</picture>
+      <description>Подшипник шариковый в ГТР SD16 4G311, арт. GB276-6311/GB276-64/06040-06311. Шариковый подшипник в гидротрансформаторе и коробке передач обеспечивает плавное вращение и снижает трение. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>GB276-6311/GB276-64/06040-06311</vendorCode>
+      <param name="Артикул">GB276-6311/GB276-64/06040-06311</param>
+    </offer>
+    <offer id="2865145709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-sharikovyj-v-kpp</url>
+      <name>Подшипник шариковый в КПП 16Y-15-05000</name>
+      <price>1989</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_v_kpp_16y-15-05000_61922m_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_v_kpp_16y-15-05000_61922m_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_v_kpp_16y-15-05000_61922m_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_v_kpp_16y-15-05000_61922m_5.jpg</picture>
+      <description>Подшипник шариковый в КПП, арт. 16Y-15-05000/61922M. Шариковый подшипник в гидротрансформаторе и коробке передач обеспечивает плавное вращение и снижает трение. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-15-05000/61922M</vendorCode>
+      <param name="Артикул">16Y-15-05000/61922M</param>
+    </offer>
+    <offer id="2865145909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-sharikovyj-v-kpp-sd16</url>
+      <name>Подшипник шариковый в КПП SD16 GB276-6022C4</name>
+      <price>1352</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_v_kpp_sd16_gb276-6022c4_4g122_gb276-82_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_v_kpp_sd16_gb276-6022c4_4g122_gb276-82_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_v_kpp_sd16_gb276-6022c4_4g122_gb276-82_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_v_kpp_sd16_gb276-6022c4_4g122_gb276-82_1.jpg</picture>
+      <description>Подшипник шариковый в КПП SD16, арт. GB276-6022C4/4G122/GB276-82. Шариковый подшипник в гидротрансформаторе и коробке передач обеспечивает плавное вращение и снижает трение. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>GB276-6022C4/4G122/GB276-82</vendorCode>
+      <param name="Артикул">GB276-6022C4/4G122/GB276-82</param>
+    </offer>
+    <offer id="2865146309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/prokladka-gtr</url>
+      <name>Прокладка ГТР 16Y-11-00010</name>
+      <price>464</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/prokladka_gtr_16y-11-00010_1.jpg</picture>
+      <description>Прокладка ГТР, арт. 16Y-11-00010. Прокладка герметизирует соединение корпусов гидротрансформатора и не пропускает масло. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Заменяйте при каждой разборке узла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-11-00010</vendorCode>
+      <param name="Артикул">16Y-11-00010</param>
+    </offer>
+    <offer id="2865146509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/prokladka-korpusa-kpp</url>
+      <name>Прокладка корпуса КПП 16Y-15-00072</name>
+      <price>500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/prokladka_korpusa_kpp_16y-15-00072_1.jpg</picture>
+      <description>Прокладка корпуса КПП, арт. 16Y-15-00072. Деталь закрывает и герметизирует корпус коробки передач. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Замена при подтёках масла сохраняет уровень смазки в коробке. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-15-00072</vendorCode>
+      <param name="Артикул">16Y-15-00072</param>
+    </offer>
+    <offer id="2865146709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/prokladka-kpp-sd16</url>
+      <name>Прокладка КПП SD16 144-15-25520</name>
+      <price>210</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/prokladka_kpp_sd16_144-15-25520_1.jpg</picture>
+      <description>Прокладка КПП SD16, арт. 144-15-25520. Деталь закрывает и герметизирует корпус коробки передач. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Замена при подтёках масла сохраняет уровень смазки в коробке. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>144-15-25520</vendorCode>
+      <param name="Артикул">144-15-25520</param>
+    </offer>
+    <offer id="2865146909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-gidrotransformatora-sd16</url>
+      <name>Ремкомплект гидротрансформатора SD16 16Y-11-11111</name>
+      <price>900</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_gidrotransformatora_sd16_16y-11-11111_1.jpg</picture>
+      <description>Ремкомплект гидротрансформатора SD16, арт. 16Y-11-11111. Ремкомплект содержит детали для ремонта гидротрансформатора без замены узла целиком. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Нужные детали собраны в одном заказе, поэтому ремонт идёт быстрее. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-11-11111</vendorCode>
+      <param name="Артикул">16Y-11-11111</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

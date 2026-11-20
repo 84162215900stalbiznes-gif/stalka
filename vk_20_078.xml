@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865485909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/plastina-8</url>
+      <name>Пластина 424-15-12720</name>
+      <price>2917</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/plastina_424-15-12720_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_424-15-12720_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_424-15-12720_4.jpg</picture>
+      <description>Пластина, арт. 424-15-12720. Пластина в гидротрансформаторе и коробке передач фиксирует детали узла и не даёт им смещаться. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Деформированную пластину лучше заменить при разборке. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>424-15-12720</vendorCode>
+      <param name="Артикул">424-15-12720</param>
+    </offer>
+    <offer id="2865486109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-igolchatyj-1</url>
+      <name>Подшипник игольчатый 09232-05138</name>
+      <price>338</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_igolchatyj_09232-05138_06007-k516138_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_igolchatyj_09232-05138_06007-k516138_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_igolchatyj_09232-05138_06007-k516138_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_igolchatyj_09232-05138_06007-k516138_1.jpg</picture>
+      <description>Подшипник игольчатый, арт. 09232-05138/06007-K516138. Игольчатый подшипник в гидротрансформаторе и коробке передач выдерживает высокие радиальные нагрузки при малых габаритах. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>09232-05138/06007-K516138</vendorCode>
+      <param name="Артикул">09232-05138/06007-K516138</param>
+    </offer>
+    <offer id="2865486309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-igolchatyj-2</url>
+      <name>Подшипник игольчатый 154-15-49410</name>
+      <price>400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_igolchatyj_154-15-49410_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_igolchatyj_154-15-49410_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_igolchatyj_154-15-49410_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_igolchatyj_154-15-49410_1.jpg</picture>
+      <description>Подшипник игольчатый, арт. 154-15-49410. Игольчатый подшипник в гидротрансформаторе и коробке передач выдерживает высокие радиальные нагрузки при малых габаритах. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-15-49410</vendorCode>
+      <param name="Артикул">154-15-49410</param>
+    </offer>
+    <offer id="2865486509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-rolikovyj-8</url>
+      <name>Подшипник роликовый 154-15-29120</name>
+      <price>2800</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_154-15-29120_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_154-15-29120_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_154-15-29120_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_154-15-29120_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_154-15-29120_5.jpg</picture>
+      <description>Подшипник роликовый, арт. 154-15-29120. Роликовый подшипник в гидротрансформаторе и коробке передач выдерживает высокие радиальные нагрузки и обеспечивает плавное вращение. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-15-29120</vendorCode>
+      <param name="Артикул">154-15-29120</param>
+    </offer>
+    <offer id="2865486709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-rolikovyj-9</url>
+      <name>Подшипник роликовый 154-15-39110</name>
+      <price>1326</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_154-15-39110_nu2213nm_c4_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_154-15-39110_nu2213nm_c4_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_154-15-39110_nu2213nm_c4_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_154-15-39110_nu2213nm_c4_1.jpg</picture>
+      <description>Подшипник роликовый, арт. 154-15-39110/NU2213NM/C4. Роликовый подшипник в гидротрансформаторе и коробке передач выдерживает высокие радиальные нагрузки и обеспечивает плавное вращение. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-15-39110/NU2213NM/C4</vendorCode>
+      <param name="Артикул">154-15-39110/NU2213NM/C4</param>
+    </offer>
+    <offer id="2865486909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-rolikovyj-10</url>
+      <name>Подшипник роликовый 150-09-13240</name>
+      <price>6365</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_150-09-13240_nj2319m_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_150-09-13240_nj2319m_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_150-09-13240_nj2319m_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_rolikovyj_150-09-13240_nj2319m_1.jpg</picture>
+      <description>Подшипник роликовый, арт. 150-09-13240//NJ2319M. Роликовый подшипник в системе управления поворотом и бортовом редукторе выдерживает высокие радиальные нагрузки и обеспечивает плавное вращение. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD22. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>150-09-13240//NJ2319M</vendorCode>
+      <param name="Артикул">150-09-13240//NJ2319M</param>
+    </offer>
+    <offer id="2865487109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-sharikovyj-5</url>
+      <name>Подшипник шариковый 06040-06314</name>
+      <price>1359</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_06040-06314_gb276-6314c4_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_06040-06314_gb276-6314c4_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_06040-06314_gb276-6314c4_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_sharikovyj_06040-06314_gb276-6314c4_1.jpg</picture>
+      <description>Подшипник шариковый, арт. 06040-06314/GB276-6314C4. Шариковый подшипник в гидротрансформаторе и коробке передач обеспечивает плавное вращение и снижает трение. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>06040-06314/GB276-6314C4</vendorCode>
+      <param name="Артикул">06040-06314/GB276-6314C4</param>
+    </offer>
+    <offer id="2865487309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/porshen-4</url>
+      <name>Поршень 155-15-12880</name>
+      <price>6156</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/porshen_155-15-12880_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/porshen_155-15-12880_2.jpg</picture>
+      <description>Поршень, арт. 155-15-12880. Деталь в гидротрансформаторе и коробке передач создаёт и передаёт давление масла. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Замена при износе возвращает узлу рабочее усилие. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>155-15-12880</vendorCode>
+      <param name="Артикул">155-15-12880</param>
+    </offer>
+    <offer id="2865487509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/pruzhina-4</url>
+      <name>Пружина 154-15-22760</name>
+      <price>95</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/pruzhina_154-15-22760_1.jpg</picture>
+      <description>Пружина, арт. 154-15-22760. Пружина в гидротрансформаторе и коробке передач возвращает детали в исходное положение и поджимает их. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Просевшую пружину лучше заменить, пока не нарушилась работа узла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-15-22760</vendorCode>
+      <param name="Артикул">154-15-22760</param>
+    </offer>
+    <offer id="2865487709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/pruzhina-5</url>
+      <name>Пружина 145-14-12810</name>
+      <price>85</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/pruzhina_145-14-12810_1.jpg</picture>
+      <description>Пружина, арт. 145-14-12810. Пружина в гидротрансформаторе и коробке передач возвращает детали в исходное положение и поджимает их. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Просевшую пружину лучше заменить, пока не нарушилась работа узла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>145-14-12810</vendorCode>
+      <param name="Артикул">145-14-12810</param>
+    </offer>
+    <offer id="2865488109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-18</url>
+      <name>Шайба 154-13-11730</name>
+      <price>229</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/154-13-11730_shajba_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/154-13-11730_shajba_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/154-13-11730_shajba_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/154-13-11730_shajba_1.jpg</picture>
+      <description>Шайба, арт. 154-13-11730. Крепёж в гидротрансформаторе и коробке передач надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. При ремонте заменяйте изношенный или деформированный крепёж. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-13-11730</vendorCode>
+      <param name="Артикул">154-13-11730</param>
+    </offer>
+    <offer id="2865488309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-25</url>
+      <name>Шестерня 154-15-32460</name>
+      <price>1482</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_154-15-32460_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-15-32460_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-15-32460_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-15-32460_1.jpg</picture>
+      <description>Шестерня, арт. 154-15-32460. Шестерня в гидротрансформаторе и коробке передач передаёт крутящий момент и рассчитана на высокие нагрузки. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Износ зубьев даёт шум и потерю момента, замена вовремя защищает смежные детали. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-15-32460</vendorCode>
+      <param name="Артикул">154-15-32460</param>
+    </offer>
+    <offer id="2865488509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-26</url>
+      <name>Шестерня 154-15-32490</name>
+      <price>2012</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_154-15-32490_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-15-32490_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-15-32490_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-15-32490_1.jpg</picture>
+      <description>Шестерня, арт. 154-15-32490. Шестерня в гидротрансформаторе и коробке передач передаёт крутящий момент и рассчитана на высокие нагрузки. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Износ зубьев даёт шум и потерю момента, замена вовремя защищает смежные детали. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-15-32490</vendorCode>
+      <param name="Артикул">154-15-32490</param>
+    </offer>
+    <offer id="2865488709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-27</url>
+      <name>Шестерня 154-13-41141</name>
+      <price>6159</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_154-13-41141_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-13-41141_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-13-41141_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-13-41141_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-13-41141_7.jpg</picture>
+      <description>Шестерня, арт. 154-13-41141. Шестерня в гидротрансформаторе и коробке передач передаёт крутящий момент и рассчитана на высокие нагрузки. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Износ зубьев даёт шум и потерю момента, замена вовремя защищает смежные детали. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-13-41141</vendorCode>
+      <param name="Артикул">154-13-41141</param>
+    </offer>
+    <offer id="2865488909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-28</url>
+      <name>Шестерня 154-15-32470</name>
+      <price>1550</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_154-15-32470_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-15-32470_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-15-32470_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-15-32470_1.jpg</picture>
+      <description>Шестерня, арт. 154-15-32470. Шестерня в гидротрансформаторе и коробке передач передаёт крутящий момент и рассчитана на высокие нагрузки. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Износ зубьев даёт шум и потерю момента, замена вовремя защищает смежные детали. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-15-32470</vendorCode>
+      <param name="Артикул">154-15-32470</param>
+    </offer>
+    <offer id="2865489109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-17</url>
+      <name>Вал 154-01-12220</name>
+      <price>5105</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_154-01-12220_154-01-12221_20.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_154-01-12220_154-01-12221_18.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_154-01-12220_154-01-12221_11.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_154-01-12220_154-01-12221_12.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_154-01-12220_154-01-12221_13.jpg</picture>
+      <description>Вал, арт. 154-01-12220/154-01-12221. Вал в двигательной установке передаёт вращение и рассчитан на высокие нагрузки. Применяется в двигательной установке бульдозера Shantui SD22. Износ шлицев и посадочных мест даёт люфт, замена вовремя защищает смежные узлы. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-01-12220/154-01-12221</vendorCode>
+      <param name="Артикул">154-01-12220/154-01-12221</param>
+    </offer>
+    <offer id="2865489909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-30</url>
+      <name>Шестерня 154-01-12410</name>
+      <price>5733</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_154-01-12410_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-01-12410_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-01-12410_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-01-12410_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_154-01-12410_7.jpg</picture>
+      <description>Шестерня, арт. 154-01-12410. Шестерня в двигательной установке передаёт крутящий момент и рассчитана на высокие нагрузки. Применяется в двигательной установке бульдозера Shantui SD22. Износ зубьев даёт шум и потерю момента, замена вовремя защищает смежные детали. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>154-01-12410</vendorCode>
+      <param name="Артикул">154-01-12410</param>
+    </offer>
+    <offer id="2865490109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-26</url>
+      <name>Втулка 141-30-34140</name>
+      <price>2550</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_141-30-34140_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_141-30-34140_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_141-30-34140_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_141-30-34140_1.jpg</picture>
+      <description>Втулка, арт. 141-30-34140. Втулка в двигательной установке принимает на себя трение и снижает износ соединения. Применяется в двигательной установке бульдозера Shantui SD22. Замена изношенной втулки убирает люфт и продлевает ресурс соседних деталей. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>141-30-34140</vendorCode>
+      <param name="Артикул">141-30-34140</param>
+    </offer>
+    <offer id="2865490509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/schetchik-motochasov-1</url>
+      <name>Счетчик моточасов Murphy D2170-00010</name>
+      <price>1494</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/schetchik_motochasov_murphy_d2170-00010_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/schetchik_motochasov_murphy_d2170-00010_1.jpg</picture>
+      <description>Счетчик моточасов Murphy, арт. D2170-00010. Счётчик моточасов фиксирует наработку и помогает планировать ТО. Применяется в кабине бульдозера Shantui SD16. Замена вышедшего из строя счётчика возвращает контроль наработки. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>D2170-00010</vendorCode>
+      <param name="Артикул">D2170-00010</param>
+    </offer>
+    <offer id="2865490709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rele-startera-1</url>
+      <name>Реле стартера D2660-02000</name>
+      <price>663</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/rele_startera_d2660-02000_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rele_startera_d2660-02000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rele_startera_d2660-02000_4.jpg</picture>
+      <description>Реле стартера, арт. D2660-02000. Реле стартера подаёт ток на стартер при запуске двигателя. Применяется в электрической системе бульдозера Shantui SD16. Замена неисправного реле возвращает уверенный запуск. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>D2660-02000</vendorCode>
+      <param name="Артикул">D2660-02000</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346582709">Фильтры для спецтехники</category>
+      <category id="346584909" parentId="346582109">SEM 655D</category>
+      <category id="346585109" parentId="346582709">Фильтры воздушные</category>
+    </categories>
+    <offers>
+    <offer id="2865237709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-af26664-af27843-a-28770-s-a8526s</url>
+      <name>Фильтр воздушный AF26664 AF27843 A-28770-S A8526S ST40638AB</name>
+      <price>4727</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_af26664_af27843_a-28770-s_a8526s_st40638ab_11nb-20120_11nb-20130_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_af26664_af27843_a-28770-s_a8526s_st40638ab_11nb-20120_11nb-20130_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_af26664_af27843_a-28770-s_a8526s_st40638ab_11nb-20120_11nb-20130_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_af26664_af27843_a-28770-s_a8526s_st40638ab_11nb-20120_11nb-20130_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_af26664_af27843_a-28770-s_a8526s_st40638ab_11nb-20120_11nb-20130_4.jpg</picture>
+      <description>Фильтр воздушный AF26664 AF27843 A-28770-S A8526S, арт. ST40638AB/11NB-20120/11NB-20130. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в двигательные установки. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST40638AB/11NB-20120/11NB-20130</vendorCode>
+      <param name="Артикул">ST40638AB/11NB-20120/11NB-20130</param>
+    </offer>
+    <offer id="2865237909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-p782093-p777639</url>
+      <name>Фильтр воздушный P782093+P777639 ST40630AB</name>
+      <price>2653</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_p782093p777639_st40630ab_st630ab_af25964af25491_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_p782093p777639_st40630ab_st630ab_af25964af25491_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_p782093p777639_st40630ab_st630ab_af25964af25491_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_p782093p777639_st40630ab_st630ab_af25964af25491_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_p782093p777639_st40630ab_st630ab_af25964af25491_1.jpg</picture>
+      <description>Фильтр воздушный P782093+P777639, арт. ST40630AB/ST630AB/AF25964+AF25491. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>ST40630AB/ST630AB/AF25964+AF25491</vendorCode>
+      <param name="Артикул">ST40630AB/ST630AB/AF25964+AF25491</param>
+    </offer>
+    <offer id="2865238309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-s00022840</url>
+      <name>Фильтр воздушный S00022840 KW2440</name>
+      <price>1473</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_s00022840_5184406_kw2440_612600114993_s00022841_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_s00022840_5184406_kw2440_612600114993_s00022841_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_s00022840_5184406_kw2440_612600114993_s00022841_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_s00022840_5184406_kw2440_612600114993_s00022841_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_s00022840_5184406_kw2440_612600114993_s00022841_8.jpg</picture>
+      <description>Фильтр воздушный S00022840, арт. KW2440/612600114993/S00022841/S00022840/5184406. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в двигательные установки. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>KW2440/612600114993/S00022841/S00022840/5184406</vendorCode>
+      <param name="Артикул">KW2440/612600114993/S00022841/S00022840/5184406</param>
+    </offer>
+    <offer id="2865238509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-sd32-novogo-obrazca</url>
+      <name>Фильтр воздушный SD32 GUOIII (нового образца) 117C-01D-06000</name>
+      <price>2569</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/117c-01d-06000_tpklq541c-2000_tpklq541c-3000w-l_filtr_vozdushnyj_sd32_guo_novogo_obrazca_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/117c-01d-06000_tpklq541c-2000_tpklq541c-3000w-l_filtr_vozdushnyj_sd32_guo_novogo_obrazca_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/117c-01d-06000_tpklq541c-2000_tpklq541c-3000w-l_filtr_vozdushnyj_sd32_guo_novogo_obrazca_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/117c-01d-06000_tpklq541c-2000_tpklq541c-3000w-l_filtr_vozdushnyj_sd32_guo_novogo_obrazca_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/117c-01d-06000_tpklq541c-2000_tpklq541c-3000w-l_filtr_vozdushnyj_sd32_guo_novogo_obrazca_1.jpg</picture>
+      <description>Фильтр воздушный SD32 GUOIII (нового образца), арт. 117C-01D-06000/TPKLQ541C-2000/TPKLQ541C-3000W-L. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>117C-01D-06000/TPKLQ541C-2000/TPKLQ541C-3000W-L</vendorCode>
+      <param name="Артикул">117C-01D-06000/TPKLQ541C-2000/TPKLQ541C-3000W-L</param>
+    </offer>
+    <offer id="2865238709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-sd32-guo-iii-original-novogo-obrazca</url>
+      <name>Фильтр воздушный SD32 GUO III оригинал (нового образца) TPKLQ541C-2000</name>
+      <price>4200</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_sd32_guo_iii_original_novogo_obrazca_tpklq541c-2000_tpklq541c-3000w-l_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_sd32_guo_iii_original_novogo_obrazca_tpklq541c-2000_tpklq541c-3000w-l_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_sd32_guo_iii_original_novogo_obrazca_tpklq541c-2000_tpklq541c-3000w-l_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_sd32_guo_iii_original_novogo_obrazca_tpklq541c-2000_tpklq541c-3000w-l_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_sd32_guo_iii_original_novogo_obrazca_tpklq541c-2000_tpklq541c-3000w-l_1.jpg</picture>
+      <description>Фильтр воздушный SD32 GUO III ОРИГИНАЛ (нового образца), арт. TPKLQ541C-2000/TPKLQ541C-3000W-L/117C-01D-06000. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>TPKLQ541C-2000/TPKLQ541C-3000W-L/117C-01D-06000</vendorCode>
+      <param name="Артикул">TPKLQ541C-2000/TPKLQ541C-3000W-L/117C-01D-06000</param>
+    </offer>
+    <offer id="2865238909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-shantui-sd16-s6121</url>
+      <name>Фильтр воздушный Shantui SD16 С6121 6I0273T</name>
+      <price>1487</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_shantui_sd16_s6121_6i0273t_6i0274_k2933_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_shantui_sd16_s6121_6i0273t_6i0274_k2933_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_shantui_sd16_s6121_6i0273t_6i0274_k2933_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_shantui_sd16_s6121_6i0273t_6i0274_k2933_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_shantui_sd16_s6121_6i0273t_6i0274_k2933_6.jpg</picture>
+      <description>Фильтр воздушный Shantui SD16 С6121, арт. 6I0273T/6I0274/K2933. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>6I0273T/6I0274/K2933</vendorCode>
+      <param name="Артикул">6I0273T/6I0274/K2933</param>
+    </offer>
+    <offer id="2865239109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-sapuna</url>
+      <name>Фильтр сапуна ST40099</name>
+      <price>239</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_sapuna_400504-00254_fk-4240_st40099_k1029257_400504-00217_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_sapuna_400504-00254_fk-4240_st40099_k1029257_400504-00217_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_sapuna_400504-00254_fk-4240_st40099_k1029257_400504-00217_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_sapuna_400504-00254_fk-4240_st40099_k1029257_400504-00217_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_sapuna_400504-00254_fk-4240_st40099_k1029257_400504-00217_5.jpg</picture>
+      <description>Фильтр сапуна, арт. ST40099/K1029257/400504-00217/400504-00254. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST40099/K1029257/400504-00217/400504-00254</vendorCode>
+      <param name="Артикул">ST40099/K1029257/400504-00217/400504-00254</param>
+    </offer>
+    <offer id="2865239309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-sapuna-gidrobaka</url>
+      <name>Фильтр сапуна гидробака ST86849</name>
+      <price>241</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/st86849_kt6849_4437838_vo521-6591_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st86849_kt6849_4437838_vo521-6591_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st86849_kt6849_4437838_vo521-6591_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st86849_kt6849_4437838_vo521-6591_4.jpg</picture>
+      <description>Фильтр сапуна гидробака, арт. ST86849/KT6849/4437838/VO521-6591. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST86849/KT6849/4437838/VO521-6591</vendorCode>
+      <param name="Артикул">ST86849/KT6849/4437838/VO521-6591</param>
+    </offer>
+    <offer id="2865239509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/blok-frikcionov</url>
+      <name>Блок фрикционов 1-3 передача NZ51021058000</name>
+      <price>24500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/peredacha_v_sbore_1-3_sem655d_nz51021058000_iiii_clutch_b070150001_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/peredacha_v_sbore_1-3_sem655d_nz51021058000_iiii_clutch_b070150001_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/peredacha_v_sbore_1-3_sem655d_nz51021058000_iiii_clutch_b070150001_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/peredacha_v_sbore_1-3_sem655d_nz51021058000_iiii_clutch_b070150001_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/peredacha_v_sbore_1-3_sem655d_nz51021058000_iiii_clutch_b070150001_6.jpg</picture>
+      <description>Блок фрикционов 1-3 передача, арт. NZ51021058000/B070150001. Агрегат или деталь двигателя и силовой установки обеспечивает стабильную работу машины. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта с расчётом на долгий ресурс. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>NZ51021058000/B070150001</vendorCode>
+      <param name="Артикул">NZ51021058000/B070150001</param>
+    </offer>
+    <offer id="2865239709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-kovsh-strela-70-90-120</url>
+      <name>Втулка (ковш-стрела) 70*90*120 Z5B05700200</name>
+      <price>1200</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_kovsh-strela_70x90x120_z5b05700200_5219876_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_kovsh-strela_70x90x120_z5b05700200_5219876_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_kovsh-strela_70x90x120_z5b05700200_5219876_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_kovsh-strela_70x90x120_z5b05700200_5219876_1.jpg</picture>
+      <description>Втулка (ковш-стрела) 70*90*120, арт. Z5B05700200/5219876. Втулка принимает на себя трение и нагрузку в шарнирном узле, оберегая более дорогие детали. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Недорогая деталь, которая заметно продлевает ресурс всего узла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>Z5B05700200/5219876</vendorCode>
+      <param name="Артикул">Z5B05700200/5219876</param>
+    </offer>
+    <offer id="2865239909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-strely-verhnyaya</url>
+      <name>Втулка стрелы верхняя 5356334</name>
+      <price>6700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_strely_verhnyaya_5356334_110x90x160_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_strely_verhnyaya_5356334_110x90x160_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_strely_verhnyaya_5356334_110x90x160_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_strely_verhnyaya_5356334_110x90x160_1.jpg</picture>
+      <description>Втулка стрелы верхняя, арт. 5356334. Износостойкая деталь обеспечивает плавный ход и точную посадку в узле. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Недорогая деталь, которая заметно продлевает ресурс всего узла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>5356334</vendorCode>
+      <param name="Артикул">5356334</param>
+    </offer>
+    <offer id="2865240109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gajka-regulirovochnaya</url>
+      <name>Гайка регулировочная W041401161</name>
+      <price>474</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/gajka_regulirovochnaya_w041401161_75200118_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_regulirovochnaya_w041401161_75200118_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_regulirovochnaya_w041401161_75200118_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_regulirovochnaya_w041401161_75200118_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_regulirovochnaya_w041401161_75200118_1.jpg</picture>
+      <description>Гайка регулировочная, арт. W041401161/75200118. Прочный крепёж рассчитан на высокие нагрузки спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Правильный крепёж помогает избежать самораскручивания и поломок. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>W041401161/75200118</vendorCode>
+      <param name="Артикул">W041401161/75200118</param>
+    </offer>
+    <offer id="2865240309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-381-3-1</url>
+      <name>Кольцо 381*3.1 W041401051</name>
+      <price>270</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/w041401051_75501908_kolco_3813_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/w041401051_75501908_kolco_3813_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/w041401051_75501908_kolco_3813_1.jpg</picture>
+      <description>Кольцо 381*3.1, арт. W041401051/75501908. Небольшая деталь, от которой зависит герметичность всей системы. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Правильное уплотнение предотвращает дорогостоящие простои. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W041401051/75501908</vendorCode>
+      <param name="Артикул">W041401051/75501908</param>
+    </offer>
+    <offer id="2865240909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-soedineniya-ramy-b120525035-5367903</url>
+      <name>Подшипник соединения рамы B120525035</name>
+      <price>600</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/ge50es_ge50es-2rs_podshipnik_soedineniya_ramy_b120525035_5367903_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ge50es_ge50es-2rs_podshipnik_soedineniya_ramy_b120525035_5367903_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ge50es_ge50es-2rs_podshipnik_soedineniya_ramy_b120525035_5367903_1.jpg</picture>
+      <description>Подшипник соединения рамы, арт. B120525035/5367903/GE50ES/GE50ES-2RS. Точная геометрия обеспечивает тихий и ровный ход. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Качественный подшипник продлевает ресурс редукторов, мостов и ступиц. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>B120525035/5367903/GE50ES/GE50ES-2RS</vendorCode>
+      <param name="Артикул">B120525035/5367903/GE50ES/GE50ES-2RS</param>
+    </offer>
+    <offer id="2865241109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/poluos-l-1222mm-d-53mm-41shlic-sem-50f-2-653d-655d-656d-sem28</url>
+      <name>Полуось (L-1222мм, D-53мм, 41шлиц) SEM 50F-2 653D 655D 656D SEM28 5228139</name>
+      <price>8400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/poluos_l-1222mm_d-53mm_41shlic_sem_50f-2_653d_655d_656d_sem28_5228139_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/poluos_l-1222mm_d-53mm_41shlic_sem_50f-2_653d_655d_656d_sem28_5228139_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/poluos_l-1222mm_d-53mm_41shlic_sem_50f-2_653d_655d_656d_sem28_5228139_1.jpg</picture>
+      <description>Полуось (L-1222мм, D-53мм, 41шлиц) SEM 50F-2 653D 655D 656D SEM28 5228139. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта и ТО. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>5228139</vendorCode>
+      <param name="Артикул">5228139</param>
+    </offer>
+    <offer id="2865242109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-gidrocilindra-oprokidyvaniya-kovsha-sem655d</url>
+      <name>Ремкомплект гидроцилиндра опрокидывания ковша SEM655D 5371494</name>
+      <price>3000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_gidrocilindra_oprokidyvaniya_kovsha_sem655d_5371494_1.jpg</picture>
+      <description>Ремкомплект гидроцилиндра опрокидывания ковша SEM655D, арт. 5371494. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хорошо иметь в запасе для плановых ремонтов. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>5371494</vendorCode>
+      <param name="Артикул">5371494</param>
+    </offer>
+    <offer id="2865242309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-sochleneniya-ramy-sem655d</url>
+      <name>Ремкомплект сочленения рамы SEM655D SEM655DJJXLB</name>
+      <price>19000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_sochleneniya_ramy_sem655d_sem655djjxlb_3.jpg</picture>
+      <description>Ремкомплект сочленения рамы SEM655D, арт. SEM655DJJXLB. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хорошо иметь в запасе для плановых ремонтов. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>SEM655DJJXLB</vendorCode>
+      <param name="Артикул">SEM655DJJXLB</param>
+    </offer>
+    <offer id="2865242509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-120-140-10</url>
+      <name>Сальник 120*140*10 B160210052</name>
+      <price>310</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_120x140x10_b160210052_5383099_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_120x140x10_b160210052_5383099_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_120x140x10_b160210052_5383099_3.jpg</picture>
+      <description>Сальник 120*140*10, арт. B160210052/5383099. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хорошо иметь в запасе для плановых ремонтов. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>B160210052/5383099</vendorCode>
+      <param name="Артикул">B160210052/5383099</param>
+    </offer>
+    <offer id="2865242709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-140-170-15</url>
+      <name>Сальник 140*170*15 53100005</name>
+      <price>500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_140x170x15_53100005_53100010_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_140x170x15_53100005_53100010_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_140x170x15_53100005_53100010_3.jpg</picture>
+      <description>Сальник 140*170*15, арт. 53100005/53100013. Уплотнение удерживает смазку внутри узла и защищает от грязи и влаги. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хорошо иметь в запасе для плановых ремонтов. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>53100005/53100013</vendorCode>
+      <param name="Артикул">53100005/53100013</param>
+    </offer>
+    <offer id="2865243309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-z75-95-10</url>
+      <name>Сальник Z75*95*10 B160610001</name>
+      <price>280</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_75x95x10_b160610001_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_75x95x10_b160610001_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_75x95x10_b160610001_3.jpg</picture>
+      <description>Сальник Z75*95*10, арт. B160610001. Уплотнение удерживает смазку внутри узла и защищает от грязи и влаги. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>B160610001</vendorCode>
+      <param name="Артикул">B160610001</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

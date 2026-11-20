@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346586909" parentId="346582909">Shanghai C6121ZG57, SC11CB184G2B1</category>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865111509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-kpp-sd23</url>
+      <name>Ремкомплект КПП (SD23) 154-15-01000</name>
+      <price>4900</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_kpp_sd23_154-15-01000_1.jpg</picture>
+      <description>Ремкомплект КПП (SD23), арт. 154-15-01000. Ремкомплект содержит детали для восстановления коробки передач без замены узла целиком. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD23. Нужные детали собраны в одном заказе, поэтому ремонт идёт быстрее. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>154-15-01000</vendorCode>
+      <param name="Артикул">154-15-01000</param>
+    </offer>
+    <offer id="2865111709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-100-125-13</url>
+      <name>Сальник 100*125*13 07012-50100</name>
+      <price>352</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_100h125h13_07012-50100_07012-40100_07012-10100_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_100h125h13_07012-50100_07012-40100_07012-10100_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_100h125h13_07012-50100_07012-40100_07012-10100_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_100h125h13_07012-50100_07012-40100_07012-10100_3.jpg</picture>
+      <description>Сальник 100*125*13, арт. 07012-50100/07012-40100/07012-10100. Масляное уплотнение в гидротрансформаторе и коробке передач удерживает смазку и защищает от грязи. Типоразмер 100х125х13 мм. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Заменяйте при подтёках масла, чтобы не потерять смазку. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>07012-50100/07012-40100/07012-10100</vendorCode>
+      <param name="Артикул">07012-50100/07012-40100/07012-10100</param>
+    </offer>
+    <offer id="2865111909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-uplotnenie</url>
+      <name>Сальник/уплотнение 07145-00075</name>
+      <price>225</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/07145-00075_salnik_uplotnenie_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/07145-00075_salnik_uplotnenie_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/07145-00075_salnik_uplotnenie_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/07145-00075_salnik_uplotnenie_1.jpg</picture>
+      <description>Сальник/уплотнение, арт. 07145-00075. Масляное уплотнение в гидротрансформаторе и коробке передач удерживает смазку и защищает от грязи. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Заменяйте при подтёках масла, чтобы не потерять смазку. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>07145-00075</vendorCode>
+      <param name="Артикул">07145-00075</param>
+    </offer>
+    <offer id="2865112109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/stator-v-gtr-sd22</url>
+      <name>Статор в гтр SD22 154-13-42110</name>
+      <price>4376</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/stator_v_gtr_sd22_154-13-42110_2.jpg</picture>
+      <description>Статор в гтр SD22, арт. 154-13-42110. Статор направляет поток масла между турбиной и насосным колесом и повышает передаваемый момент. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Замена изношенного статора возвращает гидротрансформатору эффективность. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-13-42110</vendorCode>
+      <param name="Артикул">154-13-42110</param>
+    </offer>
+    <offer id="2865112309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/turbinnoe-koleso-v-gtr-sd22</url>
+      <name>Турбинное колесо в ГТР sd22 154-13-41510</name>
+      <price>14040</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/turbinnoe_koleso_v_gtr_sd22_154-13-41510_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbinnoe_koleso_v_gtr_sd22_154-13-41510_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbinnoe_koleso_v_gtr_sd22_154-13-41510_2.jpg</picture>
+      <description>Турбинное колесо в ГТР sd22, арт. 154-13-41510. Турбинное колесо воспринимает поток масла от насосного колеса и передаёт момент на вал турбины. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Повреждённые лопатки снижают тягу и греют масло, замена возвращает трансмиссии отзывчивость. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-13-41510</vendorCode>
+      <param name="Артикул">154-13-41510</param>
+    </offer>
+    <offer id="2865112509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/flanec-mufta</url>
+      <name>Фланец/муфта 154-13-41660</name>
+      <price>5758</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/flanec_mufta_154-13-41660_154-13-51870_154-13-51660_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_mufta_154-13-41660_154-13-51870_154-13-51660_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_mufta_154-13-41660_154-13-51870_154-13-51660_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_mufta_154-13-41660_154-13-51870_154-13-51660_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_mufta_154-13-41660_154-13-51870_154-13-51660_9.jpg</picture>
+      <description>Фланец/муфта, арт. 154-13-41660/154-13-51870/154-13-51660. Муфта-фланец соединяет коробку передач с приводом и передаёт крутящий момент. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Замена изношенной детали убирает биение и вибрацию. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-13-41660/154-13-51870/154-13-51660</vendorCode>
+      <param name="Артикул">154-13-41660/154-13-51870/154-13-51660</param>
+    </offer>
+    <offer id="2865112709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-nk</url>
+      <name>Шестерня (НК) 154-13-41143</name>
+      <price>9150</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_nk_154-13-41143_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_nk_154-13-41143_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_nk_154-13-41143_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_nk_154-13-41143_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_nk_154-13-41143_9.jpg</picture>
+      <description>Шестерня (НК), арт. 154-13-41143. Шестерня в гидротрансформаторе и коробке передач передаёт крутящий момент и рассчитана на высокие нагрузки. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Износ зубьев даёт шум и потерю момента, замена вовремя защищает смежные детали. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-13-41143</vendorCode>
+      <param name="Артикул">154-13-41143</param>
+    </offer>
+    <offer id="2865112909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/amortizator-dempfer-radiatora</url>
+      <name>Амортизатор (демпфер) радиатора 195-03-22520</name>
+      <price>2846</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/amortizator_dempfer_radiatora_195-03-22520_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/amortizator_dempfer_radiatora_195-03-22520_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/amortizator_dempfer_radiatora_195-03-22520_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/amortizator_dempfer_radiatora_195-03-22520_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/amortizator_dempfer_radiatora_195-03-22520_1.jpg</picture>
+      <description>Амортизатор (демпфер) радиатора, арт. 195-03-22520. Амортизатор гасит вибрации и удары и защищает радиатор от трещин. Применяется в двигательной установке бульдозера Shantui SD22. Замена изношенного амортизатора продлевает жизнь радиатора. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>195-03-22520</vendorCode>
+      <param name="Артикул">195-03-22520</param>
+    </offer>
+    <offer id="2865113109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/amortizator-pruzhina-v-rezine</url>
+      <name>Амортизатор (пружина в резине) 155-30-13230</name>
+      <price>335</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/155-30-13230_amortizator_pruzhina_v_rezine_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/155-30-13230_amortizator_pruzhina_v_rezine_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/155-30-13230_amortizator_pruzhina_v_rezine_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/155-30-13230_amortizator_pruzhina_v_rezine_1.jpg</picture>
+      <description>Амортизатор (пружина в резине), арт. 155-30-13230. Амортизатор (пружина в резине) гасит вибрации и удары в узле. Применяется в двигательной установке бульдозера Shantui SD22. Замена просевшего амортизатора снижает нагрузку на соседние детали. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>155-30-13230</vendorCode>
+      <param name="Артикул">155-30-13230</param>
+    </offer>
+    <offer id="2865113309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bochata-vodyanye</url>
+      <name>Бочата водяные 7N8018</name>
+      <price>98</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/bochata_vodyanye_7n8018_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bochata_vodyanye_7n8018_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bochata_vodyanye_7n8018_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bochata_vodyanye_7n8018_1.jpg</picture>
+      <description>Бочата водяные, арт. 7N8018. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Является частью системы двигательной установки бульдозера Shantui SD16. Хороший выбор для ремонта и ТО. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>7N8018</vendorCode>
+      <param name="Артикул">7N8018</param>
+    </offer>
+    <offer id="2865113509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-privoda-nasosa-t-pod-shlicy</url>
+      <name>Вал привода насоса Т (под шлицы) 6691-23-4311</name>
+      <price>1885</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_privoda_nasosa_t_pod_shlicy_6691-23-4311_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_privoda_nasosa_t_pod_shlicy_6691-23-4311_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_privoda_nasosa_t_pod_shlicy_6691-23-4311_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_privoda_nasosa_t_pod_shlicy_6691-23-4311_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_privoda_nasosa_t_pod_shlicy_6691-23-4311_7.jpg</picture>
+      <description>Вал привода насоса Т (под шлицы), арт. 6691-23-4311. Вал привода насоса передаёт крутящий момент от двигателя на насос и рассчитан на высокие нагрузки. Применяется в двигательной установке бульдозера Shantui SD22. Износ шлицев даёт вибрацию и падение подачи, поэтому замену лучше не откладывать. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>6691-23-4311</vendorCode>
+      <param name="Артикул">6691-23-4311</param>
+    </offer>
+    <offer id="2865113909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-prostavka</url>
+      <name>Кольцо/проставка 6691-21-4560</name>
+      <price>715</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/6691-21-4560_kolco_prostavka_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/6691-21-4560_kolco_prostavka_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/6691-21-4560_kolco_prostavka_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/6691-21-4560_kolco_prostavka_1.jpg</picture>
+      <description>Кольцо/проставка, арт. 6691-21-4560. Кольцо-проставка задаёт нужный зазор между деталями узла. Применяется в двигательной установке бульдозера Shantui SD22. Правильная проставка нужна для точной сборки и долгого ресурса узла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>6691-21-4560</vendorCode>
+      <param name="Артикул">6691-21-4560</param>
+    </offer>
+    <offer id="2865114109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/patrubok-verhnij</url>
+      <name>Патрубок верхний 154-03-11574</name>
+      <price>750</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/patrubok_verhnij_154-03-11574_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_verhnij_154-03-11574_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_verhnij_154-03-11574_1.jpg</picture>
+      <description>Патрубок верхний, арт. 154-03-11574. Верхний патрубок подводит нагретую охлаждающую жидкость от двигателя к радиатору. Применяется в двигательной установке бульдозера Shantui SD22. Заменяйте при трещинах и подтёках, чтобы двигатель не перегревался. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-03-11574</vendorCode>
+      <param name="Артикул">154-03-11574</param>
+    </offer>
+    <offer id="2865114309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/patrubok-nizhnij</url>
+      <name>Патрубок нижний 154-03-11594</name>
+      <price>750</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/patrubok_nizhnij_154-03-11594_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_nizhnij_154-03-11594_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_nizhnij_154-03-11594_1.jpg</picture>
+      <description>Патрубок нижний, арт. 154-03-11594. Нижний патрубок возвращает охлаждённую жидкость из радиатора в двигатель. Применяется в двигательной установке бульдозера Shantui SD22. Заменяйте при трещинах и подтёках, чтобы не потерять охлаждающую жидкость. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-03-11594</vendorCode>
+      <param name="Артикул">154-03-11594</param>
+    </offer>
+    <offer id="2865114509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/patrubok-ot-turbiny-do-filtra</url>
+      <name>Патрубок от турбины до фильтра 6691-11-4740</name>
+      <price>568</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/patrubok_ot_turbiny_do_filtra_6691-11-4740_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_ot_turbiny_do_filtra_6691-11-4740_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_ot_turbiny_do_filtra_6691-11-4740_4.jpg</picture>
+      <description>Патрубок от турбины до фильтра, арт. 6691-11-4740. Патрубок соединяет турбину с воздушным фильтром и обеспечивает подачу воздуха. Применяется в двигательной установке бульдозера Shantui SD22. Замена потрескавшегося патрубка исключает подсос неочищенного воздуха. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>6691-11-4740</vendorCode>
+      <param name="Артикул">6691-11-4740</param>
+    </offer>
+    <offer id="2865115109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-centralnaya</url>
+      <name>Шестерня центральная 154-01-12230</name>
+      <price>5718</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_centralnaya_154-01-12230_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_centralnaya_154-01-12230_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_centralnaya_154-01-12230_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_centralnaya_154-01-12230_4.jpg</picture>
+      <description>Шестерня центральная, арт. 154-01-12230. Шестерня в двигательной установке передаёт крутящий момент и рассчитана на высокие нагрузки. Применяется в двигательной установке бульдозера Shantui SD22. Износ зубьев даёт шум и потерю момента, замена вовремя защищает смежные детали. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>154-01-12230</vendorCode>
+      <param name="Артикул">154-01-12230</param>
+    </offer>
+    <offer id="2865115309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/motor-stekloochistitelya-v-sbore-zadnij</url>
+      <name>Мотор стеклоочистителя в сборе задний SD16 16Y-56C-00013</name>
+      <price>6500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/motor_stekloochistitelya_v_sbore_zadnij_16y-56c-00013_d2801-09510_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motor_stekloochistitelya_v_sbore_zadnij_16y-56c-00013_d2801-09510_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motor_stekloochistitelya_v_sbore_zadnij_16y-56c-00013_d2801-09510_1.jpg</picture>
+      <description>Мотор стеклоочистителя в сборе задний SD16, арт. 16Y-56C-00013/D2801-09510. Мотор стеклоочистителя приводит в движение щётку и очищает заднее стекло. Применяется в кабине бульдозера Shantui SD16. Замена вышедшего из строя мотора возвращает обзор в дождь и снег. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-56C-00013/D2801-09510</vendorCode>
+      <param name="Артикул">16Y-56C-00013/D2801-09510</param>
+    </offer>
+    <offer id="2865115509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/motor-stekloochistitelya-v-sbore-perednij</url>
+      <name>Стеклоочиститель в сборе передний SD16 16Y-56C-00004</name>
+      <price>6760</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/motor_stekloochistitelya_v_sbore_perednij_16y-56c-00004_d2801-03000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motor_stekloochistitelya_v_sbore_perednij_16y-56c-00004_d2801-03000_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motor_stekloochistitelya_v_sbore_perednij_16y-56c-00004_d2801-03000_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motor_stekloochistitelya_v_sbore_perednij_16y-56c-00004_d2801-03000_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/motor_stekloochistitelya_v_sbore_perednij_16y-56c-00004_d2801-03000_1.jpg</picture>
+      <description>Стеклоочиститель в сборе передний SD16, арт. 16Y-56C-00004/D2801-03000. Стеклоочиститель в сборе очищает переднее стекло от воды и грязи. Применяется в кабине бульдозера Shantui SD16. Исправный стеклоочиститель — безопасность в дождь и снег. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-56C-00004/D2801-03000</vendorCode>
+      <param name="Артикул">16Y-56C-00004/D2801-03000</param>
+    </offer>
+    <offer id="2865115709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ruchka</url>
+      <name>Ручка 16Y-86C-11000</name>
+      <price>850</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/ruchka_16y-86c-11000_1.jpg</picture>
+      <description>Ручка, арт. 16Y-86C-11000. Ручка надёжно сидит на рычаге и удобна для оператора. Применяется в кабине бульдозера Shantui SD16. Замена потрескавшейся ручки возвращает комфорт управления. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-86C-11000</vendorCode>
+      <param name="Артикул">16Y-86C-11000</param>
+    </offer>
+    <offer id="2865115909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ruchka-rychaga-kpp</url>
+      <name>Ручка рычага КПП 09304-01240</name>
+      <price>834</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/ruchka_rychaga_kpp_09304-01240_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ruchka_rychaga_kpp_09304-01240_3.jpg</picture>
+      <description>Ручка рычага КПП, арт. 09304-01240. Ручка надёжно сидит на рычаге и удобна для оператора. Применяется в кабине бульдозера Shantui SD16. Замена потрескавшейся ручки возвращает комфорт управления. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>09304-01240</vendorCode>
+      <param name="Артикул">09304-01240</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

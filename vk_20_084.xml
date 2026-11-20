@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346586309" parentId="346582909">Cummins NTA855C280, NTA855C360</category>
+      <category id="346586509" parentId="346582909">Cummins 6BT5.9, 6CTA8.3</category>
+      <category id="346586709" parentId="346582909">Weichai WD10, WD615, TD226, WP6G</category>
+      <category id="346586909" parentId="346582909">Shanghai C6121ZG57, SC11CB184G2B1</category>
+    </categories>
+    <offers>
+    <offer id="2865517309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/forsunka-1</url>
+      <name>Форсунка 8N7005</name>
+      <price>3550</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/forsunka_8n7005_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/forsunka_8n7005_1.jpg</picture>
+      <description>Форсунка, арт. 8N7005. Надёжный узел для замены или ремонта. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Своевременная замена возвращает технике мощность и надёжность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>8N7005</vendorCode>
+      <param name="Артикул">8N7005</param>
+    </offer>
+    <offer id="2865517509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bochata-vodyanye-1</url>
+      <name>Бочата водяные 9Y1798</name>
+      <price>95</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586909</categoryId>
+      <picture>https://stalbiznes.ru/d/bochata_vodyanye_9y1798_4w8087_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bochata_vodyanye_9y1798_4w8087_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bochata_vodyanye_9y1798_4w8087_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bochata_vodyanye_9y1798_4w8087_3.jpg</picture>
+      <description>Бочата водяные, арт. 9Y1798/4W8087. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в двигательные установки SHANGCHAI C6121ZG57 SC11CB184G2B1. Своевременная замена снижает риск простоя и дорогого ремонта. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>9Y1798/4W8087</vendorCode>
+      <param name="Артикул">9Y1798/4W8087</param>
+    </offer>
+    <offer id="2865517709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-korennoj-posteli-wd10-wd615-1</url>
+      <name>Болт коренной постели WD10/WD615 90003802493</name>
+      <price>150</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/90003802493_bolt_korennoj_posteli_wd10_wd615_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/90003802493_bolt_korennoj_posteli_wd10_wd615_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/90003802493_bolt_korennoj_posteli_wd10_wd615_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/90003802493_bolt_korennoj_posteli_wd10_wd615_1.jpg</picture>
+      <description>Болт коренной постели WD10/WD615, арт. 90003802493. Крепёж надёжно фиксирует узлы и не ослабевает под вибрацией. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Замените изношенный или деформированный крепёж при ремонте, чтобы не рисковать узлом. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>90003802493</vendorCode>
+      <param name="Артикул">90003802493</param>
+    </offer>
+    <offer id="2865518309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-vpusknoj-2</url>
+      <name>Клапан впускной VG1560050042</name>
+      <price>581</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/klapan_vpusknoj_vg1560050042_612600050073_wd10_wd615_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_vpusknoj_vg1560050042_612600050073_wd10_wd615_1.jpg</picture>
+      <description>Клапан впускной, арт. VG1560050042/612600050073 WD10/WD615. Клапан точно регулирует давление и поток рабочей среды. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Замена изношенного клапана возвращает системе стабильность и отзывчивость. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>VG1560050042/612600050073 WD10/WD615</vendorCode>
+      <param name="Артикул">VG1560050042/612600050073 WD10/WD615</param>
+    </offer>
+    <offer id="2865518509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-vypusknoj-1</url>
+      <name>Клапан выпускной WD10/WD615 VG1560050041</name>
+      <price>581</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/klapan_vypusknoj_wd10_wd615_vg1560050041_612600050025_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_vypusknoj_wd10_wd615_vg1560050041_612600050025_1.jpg</picture>
+      <description>Клапан выпускной WD10/WD615, арт. VG1560050041/612600050025. Выдерживает частые циклы срабатывания и высокое давление. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Замена изношенного клапана возвращает системе стабильность и отзывчивость. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>VG1560050041/612600050025</vendorCode>
+      <param name="Артикул">VG1560050041/612600050025</param>
+    </offer>
+    <offer id="2865518909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/raspylitel-1</url>
+      <name>Распылитель DLLA153P1146</name>
+      <price>2660</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/raspylitel_dlla153p1146_1.jpg</picture>
+      <description>Распылитель, арт. DLLA153P1146. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена снижает риск простоя и дорогого ремонта. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>DLLA153P1146</vendorCode>
+      <param name="Артикул">DLLA153P1146</param>
+    </offer>
+    <offer id="2865519109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen-1</url>
+      <name>Ремень 10PK1334</name>
+      <price>560</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_10pk1334_612600061349_4110001015026_1.jpg</picture>
+      <description>Ремень, арт. 10PK1334/612600061349/4110001015026. Надёжный привод и управление без пробуксовки и люфтов. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Недорогая деталь, от которой зависит работа важных узлов. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>10PK1334/612600061349/4110001015026</vendorCode>
+      <param name="Артикул">10PK1334/612600061349/4110001015026</param>
+    </offer>
+    <offer id="2865519309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen-2</url>
+      <name>Ремень 8PK950</name>
+      <price>380</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_8pk950_612600090682_4110001015025_1.jpg</picture>
+      <description>Ремень, арт. 8PK950/612600090682/4110001015025. Надёжный привод и управление без пробуксовки и люфтов. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Недорогая деталь, от которой зависит работа важных узлов. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>8PK950/612600090682/4110001015025</vendorCode>
+      <param name="Артикул">8PK950/612600090682/4110001015025</param>
+    </offer>
+    <offer id="2865519709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen-4</url>
+      <name>Ремень 8PK1112</name>
+      <price>790</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_8pk1112_612600020283_1.jpg</picture>
+      <description>Ремень, арт. 8PK1112/612600020283. Прочная конструкция выдерживает нагрузки и перепады температур. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Недорогая деталь, от которой зависит работа важных узлов. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>8PK1112/612600020283</vendorCode>
+      <param name="Артикул">8PK1112/612600020283</param>
+    </offer>
+    <offer id="2865519909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rolik-natyazhnoj-1</url>
+      <name>Ролик натяжной 612600061256</name>
+      <price>1989</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/rolik_natyazhnoj_612600061256_612600061332_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rolik_natyazhnoj_612600061256_612600061332_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rolik_natyazhnoj_612600061256_612600061332_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rolik_natyazhnoj_612600061256_612600061332_1.jpg</picture>
+      <description>Ролик натяжной, арт. 612600061256/612600061332. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Хороший выбор для ремонта и ТО. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>612600061256/612600061332</vendorCode>
+      <param name="Артикул">612600061256/612600061332</param>
+    </offer>
+    <offer id="2865520109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gilza-1</url>
+      <name>Гильза 3800328</name>
+      <price>3700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586509</categoryId>
+      <picture>https://stalbiznes.ru/d/gilza_3800328_3948095_5405741_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gilza_3800328_3948095_5405741_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gilza_3800328_3948095_5405741_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gilza_3800328_3948095_5405741_5.jpg</picture>
+      <description>Гильза, арт. 3800328/3948095/5405741. Агрегат или деталь двигателя и силовой установки обеспечивает стабильную работу машины. Устанавливается в двигательные установки CUMMINS 6ВТ5. Хороший выбор для ремонта с расчётом на долгий ресурс. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>3800328/3948095/5405741</vendorCode>
+      <param name="Артикул">3800328/3948095/5405741</param>
+    </offer>
+    <offer id="2865520309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-maslyanyj-6c8-3-1</url>
+      <name>Насос масляный 6C8.3 4941464</name>
+      <price>6000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586509</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_6c83_4941464_3966840_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_6c83_4941464_3966840_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_6c83_4941464_3966840_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_6c83_4941464_3966840_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_6c83_4941464_3966840_5.jpg</picture>
+      <description>Насос масляный 6C8.3, арт. 4941464/3966840. Насос обеспечивает стабильную подачу рабочей среды в системе. Устанавливается в двигательные установки CUMMINS 6ВТ5. Своевременная замена защищает двигатель и гидравлику от сбоев. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>4941464/3966840</vendorCode>
+      <param name="Артикул">4941464/3966840</param>
+    </offer>
+    <offer id="2865520909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-20</url>
+      <name>Кольцо 07000-13140</name>
+      <price>240</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/07000-13140_07000-03140_kolco_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/07000-13140_07000-03140_kolco_1.jpg</picture>
+      <description>Кольцо, арт. 07000-13140/07000-03140. Эластичное уплотнение защищает от течи масла и попадания грязи. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Правильное уплотнение предотвращает дорогостоящие простои. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>07000-13140/07000-03140</vendorCode>
+      <param name="Артикул">07000-13140/07000-03140</param>
+    </offer>
+    <offer id="2865521709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-rolika-1</url>
+      <name>Палец ролика 3013331</name>
+      <price>540</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/3013331_palec_rolika_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3013331_palec_rolika_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3013331_palec_rolika_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3013331_palec_rolika_1.jpg</picture>
+      <description>Палец ролика, арт. 3013331. Термообработанная поверхность рассчитана на тяжёлую работу в грязи и пыли. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Заменяйте при люфтах, чтобы не изнашивались проушины и втулки. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3013331</vendorCode>
+      <param name="Артикул">3013331</param>
+    </offer>
+    <offer id="2865521909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-s-cilindricheskimi-rolikami-1</url>
+      <name>Подшипник с цилиндрическими роликами 3655115-20</name>
+      <price>980</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_s_cilindricheskimi_rolikami_3655115-20_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_s_cilindricheskimi_rolikami_3655115-20_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_s_cilindricheskimi_rolikami_3655115-20_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_s_cilindricheskimi_rolikami_3655115-20_1.jpg</picture>
+      <description>Подшипник с цилиндрическими роликами, арт. 3655115-20. Точная геометрия обеспечивает тихий и ровный ход. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Качественный подшипник продлевает ресурс редукторов, мостов и ступиц. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>3655115-20</vendorCode>
+      <param name="Артикул">3655115-20</param>
+    </offer>
+    <offer id="2865522509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen-5</url>
+      <name>Ремень 10PK1703</name>
+      <price>1650</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_10pk1703_11221889_3681823_1.jpg</picture>
+      <description>Ремень, арт. 10PK1703/11221889. Прочная конструкция выдерживает нагрузки и перепады температур. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Недорогая деталь, от которой зависит работа важных узлов. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>10PK1703/11221889</vendorCode>
+      <param name="Артикул">10PK1703/11221889</param>
+    </offer>
+    <offer id="2865522709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen-6</url>
+      <name>Ремень 8PK1727</name>
+      <price>950</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_8pk1727_1.jpg</picture>
+      <description>Ремень, арт. 8PK1727. Деталь передаёт усилие и обеспечивает стабильную работу навесных агрегатов. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Заменяйте по регламенту, чтобы избежать внезапной остановки техники. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>8PK1727</vendorCode>
+      <param name="Артикул">8PK1727</param>
+    </offer>
+    <offer id="2865522909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen-7</url>
+      <name>Ремень 8PK1443</name>
+      <price>690</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_8pk1443_8pk1445_612600061464_1.jpg</picture>
+      <description>Ремень, арт. 8PK1443/8PK1445/612600061464. Деталь передаёт усилие и обеспечивает стабильную работу навесных агрегатов. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Недорогая деталь, от которой зависит работа важных узлов. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>8PK1443/8PK1445/612600061464</vendorCode>
+      <param name="Артикул">8PK1443/8PK1445/612600061464</param>
+    </offer>
+    <offer id="2865523109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen-8</url>
+      <name>Ремень 8PK1525</name>
+      <price>650</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_8pk1525_3911571_1.jpg</picture>
+      <description>Ремень, арт. 8PK1525/3911571. Надёжный привод и управление без пробуксовки и люфтов. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Заменяйте по регламенту, чтобы избежать внезапной остановки техники. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>8PK1525/3911571</vendorCode>
+      <param name="Артикул">8PK1525/3911571</param>
+    </offer>
+    <offer id="2865523309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remen-9</url>
+      <name>Ремень 3002201</name>
+      <price>2500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/remen_3002201_15pk1660_1.jpg</picture>
+      <description>Ремень, арт. 3002201/15PK1660. Надёжный привод и управление без пробуксовки и люфтов. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Заменяйте по регламенту, чтобы избежать внезапной остановки техники. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>3002201/15PK1660</vendorCode>
+      <param name="Артикул">3002201/15PK1660</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

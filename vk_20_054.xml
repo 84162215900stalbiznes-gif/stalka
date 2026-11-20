@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346584709" parentId="346582109">XCMG LW500 и ZL50</category>
+      <category id="346584909" parentId="346582109">SEM 655D</category>
+    </categories>
+    <offers>
+    <offer id="2865271109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/tros-gaza-drosselnoj-zaslonki-steyr</url>
+      <name>Трос газа (дроссельной заслонки (Steyr)) W47000006</name>
+      <price>1050</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/tros_gaza_drosselnoj_zaslonki_steyr_w47000006_5219838_1.jpg</picture>
+      <description>Трос газа (дроссельной заслонки (Steyr)), арт. W47000006. Надёжный привод и управление без пробуксовки и люфтов. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Заменяйте по регламенту, чтобы избежать внезапной остановки техники. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>W47000006</vendorCode>
+      <param name="Артикул">W47000006</param>
+    </offer>
+    <offer id="2865271309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ukazatel-davleniya-vozduha-barometr</url>
+      <name>Указатель давления воздуха (барометр) W110002780</name>
+      <price>1277</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/ukazatel_davleniya_vozduha_barometr_w110002780_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ukazatel_davleniya_vozduha_barometr_w110002780_1.jpg</picture>
+      <description>Указатель давления воздуха (барометр), арт. W110002780. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта и ТО. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W110002780</vendorCode>
+      <param name="Артикул">W110002780</param>
+    </offer>
+    <offer id="2865271509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ukazatel-davleniya-masla-dvigatelya</url>
+      <name>Указатель давления масла двигателя W110009000</name>
+      <price>1178</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/ukazatel_davleniya_masla_dvigatelya_w110009000_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ukazatel_davleniya_masla_dvigatelya_w110009000_3.jpg</picture>
+      <description>Указатель давления масла двигателя, арт. W110009000. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта и ТО. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>W110009000</vendorCode>
+      <param name="Артикул">W110009000</param>
+    </offer>
+    <offer id="2865271709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ukazatel-davleniya-masla-kpp</url>
+      <name>Указатель давления масла КПП W110023651</name>
+      <price>1178</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/ukazatel_davleniya_masla_kpp_w110023651_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ukazatel_davleniya_masla_kpp_w110023651_2.jpg</picture>
+      <description>Указатель давления масла КПП, арт. W110023651. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта и ТО. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>W110023651</vendorCode>
+      <param name="Артикул">W110023651</param>
+    </offer>
+    <offer id="2865271909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/fara-levaya-zadnyaya-kombinirovannyj-fonar-sem655d</url>
+      <name>Фара левая задняя (комбинированный фонарь) SEM655D W370000700B</name>
+      <price>1182</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/fara_levaya_zadnyaya_kombinirovannyj_fonar_sem655d_w370000700b_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_levaya_zadnyaya_kombinirovannyj_fonar_sem655d_w370000700b_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_levaya_zadnyaya_kombinirovannyj_fonar_sem655d_w370000700b_4.jpg</picture>
+      <description>Фара левая задняя (комбинированный фонарь) SEM655D, арт. W370000700B. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта и ТО. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>W370000700B</vendorCode>
+      <param name="Артикул">W370000700B</param>
+    </offer>
+    <offer id="2865272109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/fara-perednyaya-levaya-sem655d</url>
+      <name>Фара передняя левая SEM655D NZ5250200100</name>
+      <price>3000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/fara_perednyaya_levaya_sem655d_nz5250200100_w46000177_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_perednyaya_levaya_sem655d_nz5250200100_w46000177_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_perednyaya_levaya_sem655d_nz5250200100_w46000177_5.jpg</picture>
+      <description>Фара передняя левая SEM655D, арт. NZ5250200100/W46000177. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена снижает риск простоя и дорогого ремонта. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>NZ5250200100/W46000177</vendorCode>
+      <param name="Артикул">NZ5250200100/W46000177</param>
+    </offer>
+    <offer id="2865272309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/fara-perednyaya-pravaya-sem655d</url>
+      <name>Фара передняя правая SEM655D NZ5250200200</name>
+      <price>3000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/fara_perednyaya_pravaya_sem655d_nz5250200200_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_perednyaya_pravaya_sem655d_nz5250200200_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_perednyaya_pravaya_sem655d_nz5250200200_3.jpg</picture>
+      <description>Фара передняя правая SEM655D, арт. NZ5250200200. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена снижает риск простоя и дорогого ремонта. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>NZ5250200200</vendorCode>
+      <param name="Артикул">NZ5250200200</param>
+    </offer>
+    <offer id="2865272509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/fara-pravaya-zadnyaya-kombinirovannaya-sem655d</url>
+      <name>Фара правая задняя комбинированная SEM655D W370000710B</name>
+      <price>1183</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/fara_pravaya_zadnyaya_kombinirovannaya_sem655d_w370000710b_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_pravaya_zadnyaya_kombinirovannaya_sem655d_w370000710b_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_pravaya_zadnyaya_kombinirovannaya_sem655d_w370000710b_4.jpg</picture>
+      <description>Фара правая задняя комбинированная SEM655D, арт. W370000710B. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена снижает риск простоя и дорогого ремонта. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W370000710B</vendorCode>
+      <param name="Артикул">W370000710B</param>
+    </offer>
+    <offer id="2865272709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-v-sbore-setka</url>
+      <name>Фильтр в сборе (сетка) 5238449 Z510210890</name>
+      <price>1348</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_v_sbore_setka_z510210890_5238449_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_v_sbore_setka_z510210890_5238449_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_v_sbore_setka_z510210890_5238449_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_v_sbore_setka_z510210890_5238449_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_v_sbore_setka_z510210890_5238449_4.jpg</picture>
+      <description>Фильтр в сборе (сетка) 5238449, арт. Z510210890. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>Z510210890</vendorCode>
+      <param name="Артикул">Z510210890</param>
+    </offer>
+    <offer id="2865272909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-gidravliki-gidrobaka-ylx-50-h-80-120-545-550</url>
+      <name>Фильтр гидравлики (гидробака) YLX-50-H 80*120*545/550 W110005640</name>
+      <price>2250</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_gidravliki_gidrobaka_ylx-50-h_80x120x545_550_w110005640_53c0005_zl50g2-06209_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravliki_gidrobaka_ylx-50-h_80x120x545_550_w110005640_53c0005_zl50g2-06209_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravliki_gidrobaka_ylx-50-h_80x120x545_550_w110005640_53c0005_zl50g2-06209_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_gidravliki_gidrobaka_ylx-50-h_80x120x545_550_w110005640_53c0005_zl50g2-06209_6.jpg</picture>
+      <description>Фильтр гидравлики (гидробака) YLX-50-H 80*120*545/550, арт. W110005640 53C0005 ZL50G2-06209. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W110005640 53C0005 ZL50G2-06209</vendorCode>
+      <param name="Артикул">W110005640 53C0005 ZL50G2-06209</param>
+    </offer>
+    <offer id="2865273109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-zalivnoj-gorloviny-toplivnogo-baka</url>
+      <name>Фильтр заливной горловины топливного бака W110001460</name>
+      <price>2917</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_zalivnoj_gorloviny_toplivnogo_baka_w110001460_5228465_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_zalivnoj_gorloviny_toplivnogo_baka_w110001460_5228465_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_zalivnoj_gorloviny_toplivnogo_baka_w110001460_5228465_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_zalivnoj_gorloviny_toplivnogo_baka_w110001460_5228465_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_zalivnoj_gorloviny_toplivnogo_baka_w110001460_5228465_7.jpg</picture>
+      <description>Фильтр заливной горловины топливного бака, арт. W110001460/5228465. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>W110001460/5228465</vendorCode>
+      <param name="Артикул">W110001460/5228465</param>
+    </offer>
+    <offer id="2865273509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-regulirovochnaya</url>
+      <name>Шайба регулировочная 269900195</name>
+      <price>220</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_regulirovochnaya_269900195_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_regulirovochnaya_269900195_1.jpg</picture>
+      <description>Шайба регулировочная, арт. 269900195. Прочный крепёж рассчитан на высокие нагрузки спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Замените изношенный или деформированный крепёж при ремонте, чтобы не рисковать узлом. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>269900195</vendorCode>
+      <param name="Артикул">269900195</param>
+    </offer>
+    <offer id="2865273909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shpilka-i-gajka-kolesnaya-m20-1-5-90-pravaya-rezba</url>
+      <name>Шпилька и гайка колесная M20*1.5*90 правая резьба W041400652</name>
+      <price>420</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/w041400652_75502318_shpilka_i_gajka_kolesnaya_m20x15x90_pravaya_rezba_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/w041400652_75502318_shpilka_i_gajka_kolesnaya_m20x15x90_pravaya_rezba_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/w041400652_75502318_shpilka_i_gajka_kolesnaya_m20x15x90_pravaya_rezba_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/w041400652_75502318_shpilka_i_gajka_kolesnaya_m20x15x90_pravaya_rezba_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/w041400652_75502318_shpilka_i_gajka_kolesnaya_m20x15x90_pravaya_rezba_6.jpg</picture>
+      <description>Шпилька и гайка колесная M20*1.5*90 правая резьба, арт. W041400652/75502318. Крепёжный элемент, от которого зависит надёжность соединения. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Мелочь, которую удобно заказать вместе с основной деталью. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>W041400652/75502318</vendorCode>
+      <param name="Артикул">W041400652/75502318</param>
+    </offer>
+    <offer id="2865274109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shpilka-i-gajka-kolesnaya-m22-1-5lh-levaya-rezba</url>
+      <name>Шпилька и гайка колесная M22*1.5LH левая резьба W041400651</name>
+      <price>420</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/shpilka_i_gajka_kolesnaya_m22x15lh_levaya_rezba_w041400651_80041003_z62059043000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shpilka_i_gajka_kolesnaya_m22x15lh_levaya_rezba_w041400651_80041003_z62059043000_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shpilka_i_gajka_kolesnaya_m22x15lh_levaya_rezba_w041400651_80041003_z62059043000_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shpilka_i_gajka_kolesnaya_m22x15lh_levaya_rezba_w041400651_80041003_z62059043000_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shpilka_i_gajka_kolesnaya_m22x15lh_levaya_rezba_w041400651_80041003_z62059043000_6.jpg</picture>
+      <description>Шпилька и гайка колесная M22*1.5LH левая резьба, арт. W041400651/80041003. Крепёжный элемент, от которого зависит надёжность соединения. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Правильный крепёж помогает избежать самораскручивания и поломок. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W041400651/80041003</vendorCode>
+      <param name="Артикул">W041400651/80041003</param>
+    </offer>
+    <offer id="2865274309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/voltmetr-ukazatel-napryazheniya</url>
+      <name>Вольтметр (Указатель напряжения) W370000080A</name>
+      <price>1500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/voltmetr_ukazatel_napryazheniya_w370000080a_5002713_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/voltmetr_ukazatel_napryazheniya_w370000080a_5002713_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/voltmetr_ukazatel_napryazheniya_w370000080a_5002713_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/voltmetr_ukazatel_napryazheniya_w370000080a_5002713_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/voltmetr_ukazatel_napryazheniya_w370000080a_5002713_3.jpg</picture>
+      <description>Вольтметр (Указатель напряжения), арт. W370000080A 5002713. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена снижает риск простоя и дорогого ремонта. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>W370000080A 5002713</vendorCode>
+      <param name="Артикул">W370000080A 5002713</param>
+    </offer>
+    <offer id="2865274509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/fara-perednyaya-levaya</url>
+      <name>Фара передняя (левая) 5241608</name>
+      <price>4410</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/fara_perednyaya_levaya_original_5241608_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_perednyaya_levaya_original_5241608_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_perednyaya_levaya_original_5241608_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_perednyaya_levaya_original_5241608_5.jpg</picture>
+      <description>Фара передняя (левая), арт. 5241608. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Своевременная замена снижает риск простоя и дорогого ремонта. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>5241608</vendorCode>
+      <param name="Артикул">5241608</param>
+    </offer>
+    <offer id="2865274709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/fara-perednyaya-pravaya</url>
+      <name>Фара передняя (правая) 5241609</name>
+      <price>4410</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/fara_perednyaya_pravaya_original_5241609_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_perednyaya_pravaya_original_5241609_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_perednyaya_pravaya_original_5241609_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_perednyaya_pravaya_original_5241609_6.jpg</picture>
+      <description>Фара передняя (правая), арт. 5241609. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хороший выбор для ремонта и ТО. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>5241609</vendorCode>
+      <param name="Артикул">5241609</param>
+    </offer>
+    <offer id="2865275109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/uplotnenie-maslyannoe-150-180-16</url>
+      <name>Уплотнение масляное 150*180*16 W046500010</name>
+      <price>450</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584909</categoryId>
+      <picture>https://stalbiznes.ru/d/uplotnenie_maslyannoe_150x180x16_w046500010_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/uplotnenie_maslyannoe_150x180x16_w046500010_1.jpg</picture>
+      <description>Уплотнение маслянное 150*180*16, арт. W046500010. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в узлы и агрегаты фронтального погрузчика SEM655D. Хорошо иметь в запасе для плановых ремонтов. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>W046500010</vendorCode>
+      <param name="Артикул">W046500010</param>
+    </offer>
+    <offer id="2865275309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/blok-satellitov-v-sbore-lw500f-3-satellita-assy</url>
+      <name>Блок сателлитов в сборе LW500F (3 сателлита) ASSY 250300369</name>
+      <price>29000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/afc_klapan_v_sbore_nt855_k19_k38_k50_m11_3031298_250300369_250300302_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/afc_klapan_v_sbore_nt855_k19_k38_k50_m11_3031298_250300369_250300302_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/afc_klapan_v_sbore_nt855_k19_k38_k50_m11_3031298_250300369_250300302_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/afc_klapan_v_sbore_nt855_k19_k38_k50_m11_3031298_250300369_250300302_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/afc_klapan_v_sbore_nt855_k19_k38_k50_m11_3031298_250300369_250300302_7.jpg</picture>
+      <description>Блок сателлитов в сборе LW500F (3 сателлита) ASSY, арт. 250300369/250300302. Точная сборка и качественные материалы рассчитаны на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Хороший выбор для ремонта с расчётом на долгий ресурс. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>250300369/250300302</vendorCode>
+      <param name="Артикул">250300369/250300302</param>
+    </offer>
+    <offer id="2865275509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-na-sochlenenie-lw500fn-m12-40</url>
+      <name>Болт на сочленение LW500FN (M12*40) 805000681</name>
+      <price>75</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/805000681_gb_t5782-2000_bolt_na_sochlenenie_lw500fn_m12x40_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/805000681_gb_t5782-2000_bolt_na_sochlenenie_lw500fn_m12x40_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/805000681_gb_t5782-2000_bolt_na_sochlenenie_lw500fn_m12x40_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/805000681_gb_t5782-2000_bolt_na_sochlenenie_lw500fn_m12x40_5.jpg</picture>
+      <description>Болт на сочленение LW500FN (M12*40), арт. 805000681/GB/T5782-2000. Крепёж надёжно фиксирует узлы и не ослабевает под вибрацией. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Замените изношенный или деформированный крепёж при ремонте, чтобы не рисковать узлом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>805000681/GB/T5782-2000</vendorCode>
+      <param name="Артикул">805000681/GB/T5782-2000</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

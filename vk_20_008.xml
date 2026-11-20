@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865040309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/fara</url>
+      <name>Фара (LED) D2401-07001</name>
+      <price>818</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/fara_d2401-07001led_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_d2401-07001led_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_d2401-07001led_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_d2401-07001led_1.jpg</picture>
+      <description>Фара (LED), арт. D2401-07001. Фара освещает рабочую зону и повышает безопасность работы в темноте. Применяется в кабине бульдозера Shantui SD32. Замена повреждённой фары возвращает освещение рабочей зоны. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>D2401-07001</vendorCode>
+      <param name="Артикул">D2401-07001</param>
+    </offer>
+    <offer id="2865040509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/voltmetr</url>
+      <name>Вольтметр VDO D2140-03200</name>
+      <price>1650</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/voltmetr_d2140-03200_vdo_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/voltmetr_d2140-03200_vdo_1.jpg</picture>
+      <description>Вольтметр VDO, арт. D2140-03200. Вольтметр показывает напряжение бортовой сети и помогает следить за зарядом. Применяется в кабине бульдозера Shantui SD32. Замена вышедшего из строя прибора возвращает контроль над электросистемой. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>D2140-03200</vendorCode>
+      <param name="Артикул">D2140-03200</param>
+    </offer>
+    <offer id="2865040709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/uplotnenie-stekla</url>
+      <name>Уплотнение стекла 161-00623</name>
+      <price>3315</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/uplotnenie_stekla_161-00623_1.jpg</picture>
+      <description>Уплотнение стекла, арт. 161-00623. Уплотнение герметизирует стекло в проёме и защищает кабину от воды и пыли. Применяется в кабине бульдозера Shantui SD32. Замена изношенного уплотнения сохраняет кабину сухой и тихой. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>161-00623</vendorCode>
+      <param name="Артикул">161-00623</param>
+    </offer>
+    <offer id="2865040909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/datchik-davleniya-masla-dva-kontakta</url>
+      <name>Датчик давления масла (два контакта) 23Y-07D-0009A</name>
+      <price>1205</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/datchik_davleniya_masla_dva_kontakta_murphy_23y-07d-0009a_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_davleniya_masla_dva_kontakta_murphy_23y-07d-0009a_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_davleniya_masla_dva_kontakta_murphy_23y-07d-0009a_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_davleniya_masla_dva_kontakta_murphy_23y-07d-0009a_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_davleniya_masla_dva_kontakta_murphy_23y-07d-0009a_6.jpg</picture>
+      <description>Датчик давления масла (два контакта), арт. 23Y-07D-0009A murphy. Датчик давления масла передаёт показания на указатель в кабине и предупреждает о падении давления. Исполнение: Murphy. Применяется в электрической системе бульдозера Shantui SD32. Исправный датчик вовремя предупредит оператора о неисправности и сбережёт двигатель. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>23Y-07D-0009A murphy</vendorCode>
+      <param name="Артикул">23Y-07D-0009A murphy</param>
+    </offer>
+    <offer id="2865041109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/datchik-davleniya-masla-odin-kontakt</url>
+      <name>Датчик давления масла (один контакт) murphy D2300-00700</name>
+      <price>1450</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/datchik_davleniya_masla_odin_kontakt_d2300-00700_murphy_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_davleniya_masla_odin_kontakt_d2300-00700_murphy_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_davleniya_masla_odin_kontakt_d2300-00700_murphy_1.jpg</picture>
+      <description>Датчик давления масла (один контакт) murphy, арт. D2300-00700. Датчик давления масла передаёт показания на указатель в кабине и предупреждает о падении давления. Применяется в электрической системе бульдозера Shantui SD32. Исправный датчик вовремя предупредит оператора о неисправности и сбережёт двигатель. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>D2300-00700</vendorCode>
+      <param name="Артикул">D2300-00700</param>
+    </offer>
+    <offer id="2865041309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/datchik-temperatury-vody</url>
+      <name>Датчик температуры воды D2310-00000</name>
+      <price>1400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/datchik_temperatury_vody_vdo_d2310-00000_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_temperatury_vody_vdo_d2310-00000_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_temperatury_vody_vdo_d2310-00000_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_temperatury_vody_vdo_d2310-00000_6.jpg</picture>
+      <description>Датчик температуры воды, арт. D2310-00000. Датчик температуры передаёт показания на указатель в кабине и предупреждает о перегреве. Применяется в электрической системе бульдозера Shantui SD32. Исправный датчик вовремя предупредит оператора и сбережёт двигатель. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>D2310-00000</vendorCode>
+      <param name="Артикул">D2310-00000</param>
+    </offer>
+    <offer id="2865041509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/datchik-temperatury-vody-murphy</url>
+      <name>Датчик температуры воды Murphy D2310-12020</name>
+      <price>1400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/datchik_temperatury_vody_murphy_d2310-12020_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_temperatury_vody_murphy_d2310-12020_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_temperatury_vody_murphy_d2310-12020_1.jpg</picture>
+      <description>Датчик температуры воды Murphy, арт. D2310-12020. Датчик температуры передаёт показания на указатель в кабине и предупреждает о перегреве. Применяется в электрической системе бульдозера Shantui SD32. Исправный датчик вовремя предупредит оператора и сбережёт двигатель. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>D2310-12020</vendorCode>
+      <param name="Артикул">D2310-12020</param>
+    </offer>
+    <offer id="2865041709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/datchik-temperatury-masla</url>
+      <name>Датчик температуры масла D2320-00000</name>
+      <price>1400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/datchik_temperatury_masla_d2320-00000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_temperatury_masla_d2320-00000_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_temperatury_masla_d2320-00000_1.jpg</picture>
+      <description>Датчик температуры масла, арт. D2320-00000. Датчик температуры передаёт показания на указатель в кабине и предупреждает о перегреве. Применяется в электрической системе бульдозера Shantui SD32. Исправный датчик вовремя предупредит оператора и сбережёт двигатель. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>D2320-00000</vendorCode>
+      <param name="Артикул">D2320-00000</param>
+    </offer>
+    <offer id="2865041909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/datchik-temperatury-masla-datchik-temperatury-vody</url>
+      <name>Датчик температуры масла/ Датчик температуры воды murphy D2320-15000</name>
+      <price>1400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/datchik_temperatury_masla_datchik_temperatury_vody_d2320-15000_murphy_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_temperatury_masla_datchik_temperatury_vody_d2320-15000_murphy_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_temperatury_masla_datchik_temperatury_vody_d2320-15000_murphy_4.jpg</picture>
+      <description>Датчик температуры масла/ Датчик температуры воды murphy, арт. D2320-15000. Датчик температуры передаёт показания на указатель в кабине и предупреждает о перегреве. Применяется в электрической системе бульдозера Shantui SD32. Исправный датчик вовремя предупредит оператора и сбережёт двигатель. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>D2320-15000</vendorCode>
+      <param name="Артикул">D2320-15000</param>
+    </offer>
+    <offer id="2865042109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/elektroprovodka-sd32-vdo</url>
+      <name>Электропроводка SD32 171-08-01000 VDO</name>
+      <price>27846</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/elektroprovodka_sd32_vdo_171-08-01000_171-07-00000b_2.jpg</picture>
+      <description>Электропроводка SD32, арт. 171-08-01000/171-07-00000B VDO. Электропроводка (жгут проводов) соединяет электрические узлы и приборы машины. Исполнение: VDO. Применяется в электрической системе бульдозера Shantui SD32. Новая проводка убирает пропадание контактов и перебои в цепях. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>171-08-01000/171-07-00000B VDO</vendorCode>
+      <param name="Артикул">171-08-01000/171-07-00000B VDO</param>
+    </offer>
+    <offer id="2865042309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/elektroprovodka-sd32-murphy</url>
+      <name>Электропроводка SD32 171-08-01000 Murphy</name>
+      <price>33443</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/elektroprovodka_sd32_murphy_171-08-01000_171-07-00000b_1.jpg</picture>
+      <description>Электропроводка SD32, арт. 171-08-01000/171-07-00000B. Электропроводка (жгут проводов) соединяет электрические узлы и приборы машины. Исполнение: Murphy. Применяется в электрической системе бульдозера Shantui SD32. Новая проводка убирает пропадание контактов и перебои в цепях. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>171-08-01000/171-07-00000B Murphy</vendorCode>
+      <param name="Артикул">171-08-01000/171-07-00000B Murphy</param>
+    </offer>
+    <offer id="2865042709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-gajka-krepleniya-bugelya-235-21-5</url>
+      <name>Болт крепления бугеля (235*21,5) 175-71-11491+175-71-11520</name>
+      <price>398</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/175-71-11491_bolt_krepleniya_bugelya_235h215_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-71-11491_bolt_krepleniya_bugelya_235h215_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-71-11491_bolt_krepleniya_bugelya_235h215_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-71-11491_bolt_krepleniya_bugelya_235h215_1.jpg</picture>
+      <description>Болт крепления бугеля (235*21,5), арт. 175-71-11491+175-71-11520. Болт крепит бугель и воспринимает нагрузку отвала. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Ослабший болт лучше заменить сразу, чтобы не разбить посадку. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-71-11491+175-71-11520</vendorCode>
+      <param name="Артикул">175-71-11491+175-71-11520</param>
+    </offer>
+    <offer id="2865042909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bugel</url>
+      <name>Бугель 175-30-31530</name>
+      <price>8009</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/bugel_175-30-31530_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bugel_175-30-31530_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bugel_175-30-31530_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bugel_175-30-31530_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bugel_175-30-31530_1.jpg</picture>
+      <description>Бугель, арт. 175-30-31530. Бугель удерживает толкающий брус и воспринимает усилие отвала при работе. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Замена изношенного бугеля убирает люфт отвала. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-30-31530</vendorCode>
+      <param name="Артикул">175-30-31530</param>
+    </offer>
+    <offer id="2865043109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bugel-otvala-levyj</url>
+      <name>Бугель отвала левый 175-71-11272+175-71-11482</name>
+      <price>20152</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/bugel_otvala_levyj_175-71-11272175-71-11482.jpg</picture>
+      <description>Бугель отвала левый, арт. 175-71-11272+175-71-11482. Бугель удерживает толкающий брус и воспринимает усилие отвала при работе. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Замена изношенного бугеля убирает люфт отвала. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>175-71-11272+175-71-11482</vendorCode>
+      <param name="Артикул">175-71-11272+175-71-11482</param>
+    </offer>
+    <offer id="2865043309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bugel-otvala-pravyj</url>
+      <name>Бугель отвала правый 175-71-31311+175-71-11482</name>
+      <price>38585</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/bugel_otvala_pravyj_175-71-31311175-71-11482.jpg</picture>
+      <description>Бугель отвала правый, арт. 175-71-31311+175-71-11482. Бугель удерживает толкающий брус и воспринимает усилие отвала при работе. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Замена изношенного бугеля убирает люфт отвала. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-71-31311+175-71-11482</vendorCode>
+      <param name="Артикул">175-71-31311+175-71-11482</param>
+    </offer>
+    <offer id="2865043509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-ryhlitelya</url>
+      <name>Втулка рыхлителя 175-78-61261</name>
+      <price>7280</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_ryhlitelya_175-78-61261_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_ryhlitelya_175-78-61261_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_ryhlitelya_175-78-61261_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_ryhlitelya_175-78-61261_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_ryhlitelya_175-78-61261_4.jpg</picture>
+      <description>Втулка рыхлителя, арт. 175-78-61261. Втулка в узлах отвала и рыхлителя принимает на себя трение и снижает износ соединения. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Замена изношенной втулки убирает люфт и продлевает ресурс соседних деталей. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-78-61261</vendorCode>
+      <param name="Артикул">175-78-61261</param>
+    </offer>
+    <offer id="2865043709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco</url>
+      <name>Кольцо 02892-03148</name>
+      <price>110</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/02892-03148_kolco_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/02892-03148_kolco_1.jpg</picture>
+      <description>Кольцо, арт. 02892-03148. Уплотнительное кольцо в системе управления поворотом и бортовом редукторе герметизирует соединение и удерживает давление масла. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD22. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>02892-03148</vendorCode>
+      <param name="Артикул">02892-03148</param>
+    </offer>
+    <offer id="2865043909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kronshtejn-zacep</url>
+      <name>Кронштейн 175-71-21182</name>
+      <price>17666</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kronshtejn_zacep_175-71-21182_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kronshtejn_zacep_175-71-21182_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kronshtejn_zacep_175-71-21182_3.jpg</picture>
+      <description>Кронштейн 175-71-21182, арт. 175-71-21182. Кронштейн надёжно удерживает узел и выдерживает вибрации и нагрузку. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Замена деформированного кронштейна сохраняет правильное положение узла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-71-21182</vendorCode>
+      <param name="Артикул">175-71-21182</param>
+    </offer>
+    <offer id="2865044109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kryshka</url>
+      <name>Крышка 154-15-23360</name>
+      <price>2917</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kryshka_154-15-23360_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_154-15-23360_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_154-15-23360_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_154-15-23360_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_154-15-23360_1.jpg</picture>
+      <description>Крышка, арт. 154-15-23360. Крышка в гидротрансформаторе и коробке передач закрывает узел и защищает его от грязи и влаги. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Замена повреждённой крышки сохраняет герметичность узла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-15-23360</vendorCode>
+      <param name="Артикул">154-15-23360</param>
+    </offer>
+    <offer id="2865044309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nakladka</url>
+      <name>Накладка 195-78-21580</name>
+      <price>7301</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/nakladka_195-78-21580_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nakladka_195-78-21580_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nakladka_195-78-21580_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nakladka_195-78-21580_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nakladka_195-78-21580_1.jpg</picture>
+      <description>Накладка, арт. 195-78-21580. Накладка защищает деталь рыхлителя от износа. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD32. Замена изношенной накладки сохраняет основную деталь. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>195-78-21580</vendorCode>
+      <param name="Артикул">195-78-21580</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

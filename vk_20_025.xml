@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865126509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-katka-sd16</url>
+      <name>Болт катка SD16 01010-51865</name>
+      <price>85</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/bolt_katka_sd16_01010-51865_01010-81865_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_katka_sd16_01010-51865_01010-81865_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_katka_sd16_01010-51865_01010-81865_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_katka_sd16_01010-51865_01010-81865_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_katka_sd16_01010-51865_01010-81865_1.jpg</picture>
+      <description>Болт катка SD16, арт. 01010-51865/01010-81865. Болт надёжно крепит каток к раме ходовой части. Применяется в ходовой части бульдозера Shantui SD16. Слабый или изношенный болт лучше заменить сразу, чтобы не повредить посадочное место. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>01010-51865/01010-81865</vendorCode>
+      <param name="Артикул">01010-51865/01010-81865</param>
+    </offer>
+    <offer id="2865126709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-gajka-bashmaka-20-65-70-16l-41-00002-216ra-00062-216ra-00061-154-32-21321-154-32-31220</url>
+      <name>Болт+гайка башмака 154-32-11230+01803-02026</name>
+      <price>100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/boltgajka_bashmaka_20x65-70_16l-41-00002_216ra-00062216ra-00061_154-32-21321154-32-31220_154-32-1123001803-02026_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_bashmaka_20x65-70_16l-41-00002_216ra-00062216ra-00061_154-32-21321154-32-31220_154-32-1123001803-02026_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_bashmaka_20x65-70_16l-41-00002_216ra-00062216ra-00061_154-32-21321154-32-31220_154-32-1123001803-02026_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_bashmaka_20x65-70_16l-41-00002_216ra-00062216ra-00061_154-32-21321154-32-31220_154-32-1123001803-02026_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_bashmaka_20x65-70_16l-41-00002_216ra-00062216ra-00061_154-32-21321154-32-31220_154-32-1123001803-02026_5.jpg</picture>
+      <description>Болт+гайка башмака (20*65-70) 16L-41-00002/216RA-00062+216RA-00061/154-32-21321+154-32-31220, арт. 154-32-11230+01803-02026. Болт с гайкой крепят башмак к звену гусеничной цепи и выдерживают ударные нагрузки. Применяется в ходовой части бульдозера Shantui SD16. Меняйте крепёж комплектом при замене башмаков: ослабшие болты разбивают отверстия звеньев. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-32-11230+01803-02026</vendorCode>
+      <param name="Артикул">154-32-11230+01803-02026</param>
+    </offer>
+    <offer id="2865126909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-gajka-bashmaka-sd16-m20-68-203ma-00026</url>
+      <name>Болт+гайка башмака SD16 (М20*68) 203MA-00026 154-32-31211+154-32-31220</name>
+      <price>105</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/boltgajka_bashmaka_sd16_m20x68_203ma-00026_154-32-31211154-32-31220_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_bashmaka_sd16_m20x68_203ma-00026_154-32-31211154-32-31220_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_bashmaka_sd16_m20x68_203ma-00026_154-32-31211154-32-31220_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_bashmaka_sd16_m20x68_203ma-00026_154-32-31211154-32-31220_5.jpg</picture>
+      <description>Болт+гайка башмака SD16 (М20*68) 203MA-00026, арт. 154-32-31211+154-32-31220. Болт с гайкой крепят башмак к звену гусеничной цепи и выдерживают ударные нагрузки. Размер М20х68. Применяется в ходовой части бульдозера Shantui SD16. Меняйте крепёж комплектом при замене башмаков: ослабшие болты разбивают отверстия звеньев. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>154-32-31211+154-32-31220</vendorCode>
+      <param name="Артикул">154-32-31211+154-32-31220</param>
+    </offer>
+    <offer id="2865127109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-natyazhitelya-sd16l</url>
+      <name>Вал натяжителя SD16L 16L-40-62000</name>
+      <price>7700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_natyazhitelya_sd16l_16l-40-62000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_natyazhitelya_sd16l_16l-40-62000_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/val_natyazhitelya_sd16l_16l-40-62000_1.jpg</picture>
+      <description>Вал натяжителя SD16L, арт. 16L-40-62000. Вал натяжителя передаёт усилие на направляющее колесо и поддерживает натяжение гусеницы. Применяется в ходовой части бульдозера Shantui SD16. Износ вала даёт провисание гусеницы, замена возвращает правильное натяжение. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16L-40-62000</vendorCode>
+      <param name="Артикул">16L-40-62000</param>
+    </offer>
+    <offer id="2865127309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/val-natyazhitelya-gusenicy</url>
+      <name>Вал натяжителя гусеницы 16Y-40-11200</name>
+      <price>6695</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/val_natyazhitelya_gusenicy_16y-40-11200.jpg</picture>
+      <description>Вал натяжителя гусеницы, арт. 16Y-40-11200. Вал натяжителя передаёт усилие на направляющее колесо и поддерживает натяжение гусеницы. Применяется в ходовой части бульдозера Shantui SD16. Износ вала даёт провисание гусеницы, замена возвращает правильное натяжение. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-40-11200</vendorCode>
+      <param name="Артикул">16Y-40-11200</param>
+    </offer>
+    <offer id="2865127509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vilka-napravlyayushchego-kolesa</url>
+      <name>Вилка направляющего колеса 16Y-40-11100</name>
+      <price>7498</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vilka_napravlyayushchego_kolesa_16y-40-11100_16y-40-19100_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vilka_napravlyayushchego_kolesa_16y-40-11100_16y-40-19100_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vilka_napravlyayushchego_kolesa_16y-40-11100_16y-40-19100_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vilka_napravlyayushchego_kolesa_16y-40-11100_16y-40-19100_11.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vilka_napravlyayushchego_kolesa_16y-40-11100_16y-40-19100_12.jpg</picture>
+      <description>Вилка направляющего колеса, арт. 16Y-40-11100/16Y-40-19100. Вилка удерживает направляющее колесо и передаёт на него усилие натяжителя. Применяется в ходовой части бульдозера Shantui SD16. Замена изношенной вилки возвращает колесу правильное положение. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-40-11100/16Y-40-19100</vendorCode>
+      <param name="Артикул">16Y-40-11100/16Y-40-19100</param>
+    </offer>
+    <offer id="2865127909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/zveno-gusenichnoj-cepi-sd16-d65-203ma-00011t</url>
+      <name>Звено гусеничной цепи SD16/D65 (203MA-00011T) 203MJ-00021+203MJ-00011</name>
+      <price>6159</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/203ma-00011t_zveno_gusenic_sd16_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/203ma-00011t_zveno_gusenic_sd16_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/203ma-00011t_zveno_gusenic_sd16_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/203ma-00011t_zveno_gusenic_sd16_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/203ma-00011t_zveno_gusenic_sd16_5.jpg</picture>
+      <description>Звено гусеничной цепи SD16/D65 (203MA-00011T), арт. 203MJ-00021+203MJ-00011/14X-32-00010. Деталь в ходовой части рассчитана на тяжёлые условия работы бульдозера. Применяется в ходовой части бульдозера Shantui SD16. Своевременная замена снижает риск простоя и дорогого ремонта. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>203MJ-00021+203MJ-00011/14X-32-00010</vendorCode>
+      <param name="Артикул">203MJ-00021+203MJ-00011/14X-32-00010</param>
+    </offer>
+    <offer id="2865130109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/master-bolt-cepi-d85-d65</url>
+      <name>Мастер болт цепи D85 D65 14X-32-11350</name>
+      <price>200</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/14x-32-11350_master_bolt_cepi_d85_d65_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/14x-32-11350_master_bolt_cepi_d85_d65_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/14x-32-11350_master_bolt_cepi_d85_d65_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/14x-32-11350_master_bolt_cepi_d85_d65_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/14x-32-11350_master_bolt_cepi_d85_d65_6.jpg</picture>
+      <description>Мастер болт цепи D85 D65, арт. 14X-32-11350/14X-32-15310. Мастер-болт соединяет звенья гусеничной цепи и принимает нагрузку при движении. Применяется в ходовой части бульдозера Shantui SD16. Заменяйте изношенный или деформированный болт, чтобы цепь не разошлась в работе. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>14X-32-11350/14X-32-15310</vendorCode>
+      <param name="Артикул">14X-32-11350/14X-32-15310</param>
+    </offer>
+    <offer id="2865130509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-natyazhitelya-gusenic</url>
+      <name>Ремкомплект натяжителя гусениц 16Y-40-11110</name>
+      <price>950</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_natyazhitelya_gusenic_16y-40-11110_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_natyazhitelya_gusenic_16y-40-11110_1.jpg</picture>
+      <description>Ремкомплект натяжителя гусениц, арт. 16Y-40-11110. Ремкомплект содержит уплотнения и детали для ремонта натяжителя гусениц. Применяется в ходовой части бульдозера Shantui SD16. Нужные детали собраны в одном заказе, ремонт натяжителя идёт быстрее. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-40-11110</vendorCode>
+      <param name="Артикул">16Y-40-11110</param>
+    </offer>
+    <offer id="2865130709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/baraban-vneshnij</url>
+      <name>Барабан внешний 16Y-16-00001</name>
+      <price>10898</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/baraban_vneshnij_16y-16-00001_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/baraban_vneshnij_16y-16-00001_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/baraban_vneshnij_16y-16-00001_7.jpg</picture>
+      <description>Барабан внешний, арт. 16Y-16-00001. Барабан муфты поворота охватывает пакет дисков и воспринимает нагрузку при включении. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Замена изношенного барабана предотвращает проскальзывание дисков и перегрев. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-16-00001</vendorCode>
+      <param name="Артикул">16Y-16-00001</param>
+    </offer>
+    <offer id="2865130909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/baraban-vnutrennij</url>
+      <name>Барабан внутренний 16Y-16-00009</name>
+      <price>6630</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/baraban_vnutrennij_16y-16-00009_1.jpg</picture>
+      <description>Барабан внутренний, арт. 16Y-16-00009. Барабан муфты поворота охватывает пакет дисков и воспринимает нагрузку при включении. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Замена изношенного барабана предотвращает проскальзывание дисков и перегрев. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-16-00009</vendorCode>
+      <param name="Артикул">16Y-16-00009</param>
+    </offer>
+    <offer id="2865131109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gajka-kryshki</url>
+      <name>Гайка крышки 16Y-16-00024</name>
+      <price>1356</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/gajka_kryshki_16y-16-00024_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_kryshki_16y-16-00024_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gajka_kryshki_16y-16-00024_5.jpg</picture>
+      <description>Гайка крышки, арт. 16Y-16-00024. Крепёж в системе управления поворотом и бортовом редукторе надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. При ремонте заменяйте изношенный или деформированный крепёж. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-16-00024</vendorCode>
+      <param name="Артикул">16Y-16-00024</param>
+    </offer>
+    <offer id="2865131309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gnezdo-obojma-podshipnika-levyj</url>
+      <name>Гнездо/обойма подшипника левый 16Y-16-06000</name>
+      <price>4820</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/gnezdo_obojma_podshipnika_levyj_16y-16-06000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gnezdo_obojma_podshipnika_levyj_16y-16-06000_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gnezdo_obojma_podshipnika_levyj_16y-16-06000_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gnezdo_obojma_podshipnika_levyj_16y-16-06000_6.jpg</picture>
+      <description>Гнездо/обойма подшипника левый, арт. 16Y-16-06000. Деталь в системе управления поворотом и бортовом редукторе задаёт посадку подшипника и держит его в нужном положении. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Износ посадочного места даёт люфт и разрушает подшипник, замена возвращает узлу точность. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-16-06000</vendorCode>
+      <param name="Артикул">16Y-16-06000</param>
+    </offer>
+    <offer id="2865131509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gnezdo-obojma-podshipnika-pravyj</url>
+      <name>Гнездо/обойма подшипника правый 16Y-16-05000</name>
+      <price>4820</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/gnezdo_obojma_podshipnika_pravyj_16y-16-05000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gnezdo_obojma_podshipnika_pravyj_16y-16-05000_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gnezdo_obojma_podshipnika_pravyj_16y-16-05000_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gnezdo_obojma_podshipnika_pravyj_16y-16-05000_5.jpg</picture>
+      <description>Гнездо/обойма подшипника правый, арт. 16Y-16-05000. Деталь в системе управления поворотом и бортовом редукторе задаёт посадку подшипника и держит его в нужном положении. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Износ посадочного места даёт люфт и разрушает подшипник, замена возвращает узлу точность. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-16-05000</vendorCode>
+      <param name="Артикул">16Y-16-05000</param>
+    </offer>
+    <offer id="2865131709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-predohranyayushchij</url>
+      <name>Клапан предохраняющий 16Y-76-23000</name>
+      <price>8442</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/klapan_predohranyayushchij_16y-76-23000_144-49-16101_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_predohranyayushchij_16y-76-23000_144-49-16101_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_predohranyayushchij_16y-76-23000_144-49-16101_1.jpg</picture>
+      <description>Клапан предохраняющий, арт. 16Y-76-23000/144-49-16101. Клапан регулирует давление и распределяет масло в системе управления поворотом. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Замена изношенного клапана возвращает системе стабильное давление. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-76-23000/144-49-16101</vendorCode>
+      <param name="Артикул">16Y-76-23000/144-49-16101</param>
+    </offer>
+    <offer id="2865131909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-upravleniya-v-sbore</url>
+      <name>Клапан управления в сборе 16Y-76-22000</name>
+      <price>35350</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/klapan_upravleniya_v_sbore_16y-76-22000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_upravleniya_v_sbore_16y-76-22000_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_upravleniya_v_sbore_16y-76-22000_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_upravleniya_v_sbore_16y-76-22000_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_upravleniya_v_sbore_16y-76-22000_6.jpg</picture>
+      <description>Клапан управления в сборе, арт. 16Y-76-22000. Клапан регулирует давление и распределяет масло в системе управления поворотом. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Замена изношенного клапана возвращает системе стабильное давление. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-76-22000</vendorCode>
+      <param name="Артикул">16Y-76-22000</param>
+    </offer>
+    <offer id="2865132309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-uplotnitelnoe-tekstolit</url>
+      <name>Кольцо уплотнительное (текстолит) 16Y-16-00012</name>
+      <price>350</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/16y-16-00012_kolco_uplotnitelnoe_tekstolit_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-16-00012_kolco_uplotnitelnoe_tekstolit_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-16-00012_kolco_uplotnitelnoe_tekstolit_4.jpg</picture>
+      <description>Кольцо уплотнительное (текстолит), арт. 16Y-16-00012. Текстолитовое кольцо герметизирует узел и удерживает масло под давлением. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Заменяйте при подтёках или износе уплотнения. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-16-00012</vendorCode>
+      <param name="Артикул">16Y-16-00012</param>
+    </offer>
+    <offer id="2865132509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-uplotnitelnoe-cvet-met</url>
+      <name>Кольцо уплотнительное (цвет. мет.) 16Y-15-00079</name>
+      <price>1384</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_cvet_met_16y-15-00079_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_cvet_met_16y-15-00079_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_cvet_met_16y-15-00079_1.jpg</picture>
+      <description>Кольцо уплотнительное (цвет. мет.), арт. 16Y-15-00079. Уплотнительное кольцо в гидротрансформаторе и коробке передач герметизирует соединение и удерживает давление масла. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-15-00079</vendorCode>
+      <param name="Артикул">16Y-15-00079</param>
+    </offer>
+    <offer id="2865132709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-maslyannoe-uplotnenie-porshnya</url>
+      <name>Кольцо/ Маслянное уплотнение (поршня ) 16Y-16-00008</name>
+      <price>667</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/16y-16-00008_kolco_maslyannoe_uplotnenie_porshnya_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-16-00008_kolco_maslyannoe_uplotnenie_porshnya_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-16-00008_kolco_maslyannoe_uplotnenie_porshnya_1.jpg</picture>
+      <description>Кольцо/ Маслянное уплотнение (поршня ), арт. 16Y-16-00008. Уплотнение поршня удерживает давление масла в приводе муфты поворота. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Износ уплотнения даёт пробуксовку, замена возвращает муфте нормальную работу. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-16-00008</vendorCode>
+      <param name="Артикул">16Y-16-00008</param>
+    </offer>
+    <offer id="2865133309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/mufta-povorota-v-sbore-frikcion</url>
+      <name>Муфта поворота в сборе (фрикцион) 16Y-16-00000</name>
+      <price>43420</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/mufta_povorota_v_sbore_frikcion_16y-16-00000_3.png</picture>
+      <description>Муфта поворота в сборе (фрикцион), арт. 16Y-16-00000. Муфта поворота (фрикцион) включает и выключает передачу момента на гусеницу и позволяет бульдозеру поворачивать. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Износ фрикциона даёт пробуксовку и увод машины, замена возвращает чёткий поворот. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-16-00000</vendorCode>
+      <param name="Артикул">16Y-16-00000</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582709">Фильтры для спецтехники</category>
+      <category id="346585109" parentId="346582709">Фильтры воздушные</category>
+      <category id="346585309" parentId="346582709">Фильтры масляные</category>
+      <category id="346585909" parentId="346582709">Фильтры салонные</category>
+    </categories>
+    <offers>
+    <offer id="2865233509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-maslyanyj-dlya-rulevoj-gidrosistemy</url>
+      <name>Фильтр масляный для рулевой гидросистемы 16Y-76-09200</name>
+      <price>1165</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585309</categoryId>
+      <picture>https://stalbiznes.ru/d/16y-76-09200_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-76-09200_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-76-09200_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-76-09200_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-76-09200_6.jpg</picture>
+      <description>Фильтр масляный для рулевой гидросистемы, арт. 16Y-76-09200. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в гидравлические агрегаты и двигательные установки. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-76-09200</vendorCode>
+      <param name="Артикул">16Y-76-09200</param>
+    </offer>
+    <offer id="2865233709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-pechki-kondicionera</url>
+      <name>Фильтр салонный 211-2660</name>
+      <price>1443</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585909</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_pechki_kondicionera_211-2660_st86866_stal_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_pechki_kondicionera_211-2660_st86866_stal_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_pechki_kondicionera_211-2660_st86866_stal_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_pechki_kondicionera_211-2660_st86866_stal_1.jpg</picture>
+      <description>Фильтр салонный, арт. 211-2660/ST86866 Stal. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические агрегаты и двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>211-2660/ST86866 Stal</vendorCode>
+      <param name="Артикул">211-2660/ST86866 Stal</param>
+    </offer>
+    <offer id="2865233909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-poddona-kpp</url>
+      <name>Фильтр поддона КПП 250200342</name>
+      <price>613</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585309</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_poddona_kpp_250200342_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_poddona_kpp_250200342_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_poddona_kpp_250200342_5.jpg</picture>
+      <description>Фильтр поддона КПП, арт. 250200342. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические агрегаты и двигательные установки. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>250200342</vendorCode>
+      <param name="Артикул">250200342</param>
+    </offer>
+    <offer id="2865234109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-transmissii</url>
+      <name>Фильтр трансмиссии 4110003167001</name>
+      <price>435</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585309</categoryId>
+      <picture>https://stalbiznes.ru/d/4110003167001_filtr_transmissii_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/4110003167001_filtr_transmissii_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/4110003167001_filtr_transmissii_3.jpg</picture>
+      <description>Фильтр трансмиссии, арт. 4110003167001. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические агрегаты и двигательные установки. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Доставим до терминала любой удобной вам транспортной компании в Благовещенске. Подскажем по совместимости.</description>
+      <vendorCode>4110003167001/</vendorCode>
+      <param name="Артикул">4110003167001/</param>
+    </offer>
+    <offer id="2865234309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-transmissii-sem655d</url>
+      <name>Фильтр трансмиссии SEM655D 5272018</name>
+      <price>700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585309</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_transmissii_sem655d_5272018_w154200010_sfm360a-100_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_transmissii_sem655d_5272018_w154200010_sfm360a-100_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_transmissii_sem655d_5272018_w154200010_sfm360a-100_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_transmissii_sem655d_5272018_w154200010_sfm360a-100_5.jpg</picture>
+      <description>Фильтр трансмиссии SEM655D, арт. 5272018/W154200010/SFM360A-100/250200144. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в гидравлические агрегаты и двигательные установки. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>5272018/W154200010/SFM360A-100/250200144</vendorCode>
+      <param name="Артикул">5272018/W154200010/SFM360A-100/250200144</param>
+    </offer>
+    <offer id="2865234509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-transmissii-xu-b80-100</url>
+      <name>Фильтр трансмиссии XU-B80*100 W-15-00057</name>
+      <price>1290</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585309</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_transmissii_xu-b_80x100_w-15-00057_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_transmissii_xu-b_80x100_w-15-00057_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_transmissii_xu-b_80x100_w-15-00057_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_transmissii_xu-b_80x100_w-15-00057_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_transmissii_xu-b_80x100_w-15-00057_6.jpg</picture>
+      <description>Фильтр трансмиссии XU-B80*100, арт. W-15-00057. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические агрегаты и двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W-15-00057</vendorCode>
+      <param name="Артикул">W-15-00057</param>
+    </offer>
+    <offer id="2865234709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-transmissionnyj-changlin-956gt</url>
+      <name>Фильтр трансмиссионный Changlin 956GT P-Z05-020-0001</name>
+      <price>1100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585309</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_transmissionnyj_changlin_956gt_p-z05-020-0001_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_transmissionnyj_changlin_956gt_p-z05-020-0001_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_transmissionnyj_changlin_956gt_p-z05-020-0001_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_transmissionnyj_changlin_956gt_p-z05-020-0001_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_transmissionnyj_changlin_956gt_p-z05-020-0001_6.jpg</picture>
+      <description>Фильтр трансмиссионный Changlin 956GT, арт. P-Z05-020-0001. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические агрегаты и двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>P-Z05-020-0001</vendorCode>
+      <param name="Артикул">P-Z05-020-0001</param>
+    </offer>
+    <offer id="2865234909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-upravleniya-pilot</url>
+      <name>Фильтр управления (пилот) ST31813</name>
+      <price>522</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585309</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_upravleniya_pilot_st31813_400504-00241_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_upravleniya_pilot_st31813_400504-00241_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_upravleniya_pilot_st31813_400504-00241_4.jpg</picture>
+      <description>Фильтр управления (пилот), арт. ST31813/400504-00241. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические агрегаты и двигательные установки. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>ST31813/400504-00241</vendorCode>
+      <param name="Артикул">ST31813/400504-00241</param>
+    </offer>
+    <offer id="2865235109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtroelement-transmissii</url>
+      <name>Фильтроэлемент трансмиссии ZL40A.3.200A</name>
+      <price>430</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585309</categoryId>
+      <picture>https://stalbiznes.ru/d/filtroelement_transmissii_zl40a3200a_sfm360_250200144_4110000508_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtroelement_transmissii_zl40a3200a_sfm360_250200144_4110000508_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtroelement_transmissii_zl40a3200a_sfm360_250200144_4110000508_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtroelement_transmissii_zl40a3200a_sfm360_250200144_4110000508_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtroelement_transmissii_zl40a3200a_sfm360_250200144_4110000508_5.jpg</picture>
+      <description>Фильтроэлемент трансмиссии, арт. ZL40A.3.200A/SFM360/250200144/4110000508. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические агрегаты и двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ZL40A.3.200A/SFM360/250200144/4110000508</vendorCode>
+      <param name="Артикул">ZL40A.3.200A/SFM360/250200144/4110000508</param>
+    </offer>
+    <offer id="2865235309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj</url>
+      <name>Фильтр воздушный 142-1340</name>
+      <price>3214</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/142-1340_1403_a8579_pu3151_474-00037474-00038_filtr_vozdushnyj_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/142-1340_1403_a8579_pu3151_474-00037474-00038_filtr_vozdushnyj_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/142-1340_1403_a8579_pu3151_474-00037474-00038_filtr_vozdushnyj_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/142-1340_1403_a8579_pu3151_474-00037474-00038_filtr_vozdushnyj_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/142-1340_1403_a8579_pu3151_474-00037474-00038_filtr_vozdushnyj_7.jpg</picture>
+      <description>Фильтр воздушный, арт. 142-1340/1403/A8579/PU3151/474-00037+474-00038. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в двигательные установки. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>142-1340/1403/A8579/PU3151/474-00037+474-00038</vendorCode>
+      <param name="Артикул">142-1340/1403/A8579/PU3151/474-00037+474-00038</param>
+    </offer>
+    <offer id="2865235509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-6i2504-6i2503-a5558s</url>
+      <name>Фильтр воздушный ST40659AB</name>
+      <price>3046</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_6i2504_6i2503_a5558s_st40659_ab_st659ab_600-185-5110_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_6i2504_6i2503_a5558s_st40659_ab_st659ab_600-185-5110_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_6i2504_6i2503_a5558s_st40659_ab_st659ab_600-185-5110_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_6i2504_6i2503_a5558s_st40659_ab_st659ab_600-185-5110_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_6i2504_6i2503_a5558s_st40659_ab_st659ab_600-185-5110_1.jpg</picture>
+      <description>Фильтр воздушный, арт. ST40659AB/ST659AB/600-185-5110/6I2504/6I2503/A5558S. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в двигательные установки. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST40659AB/ST659AB/600-185-5110/6I2504/6I2503/A5558S</vendorCode>
+      <param name="Артикул">ST40659AB/ST659AB/600-185-5110/6I2504/6I2503/A5558S</param>
+    </offer>
+    <offer id="2865235709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-vnutr-vnesh-cat-330-336</url>
+      <name>Фильтр воздушный (внутр+внеш) CAT 330-336 ST40166AB</name>
+      <price>5356</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/st40166ab_filtr_vozdushnyj_vnutrvnesh_cat_330-336_1.jpg</picture>
+      <description>Фильтр воздушный (внутр+внеш) CAT 330-336, арт. ST40166AB. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в двигательные установки. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST40166AB</vendorCode>
+      <param name="Артикул">ST40166AB</param>
+    </offer>
+    <offer id="2865235909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-142-1340-1339-a8579s-474-00037-474-00038</url>
+      <name>Фильтр воздушный 142-1340/1339/A8579S/474-00037+474-00038 ST1340</name>
+      <price>4943</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/142-1340_1403_a8579_pu3151_474-00037474-00038_filtr_vozdushnyj_1.jpg</picture>
+      <description>Фильтр воздушный 142-1340/1339/A8579S/474-00037+474-00038, арт. ST1340/ST41340AB/600-185-6110/600-185-6100/stal. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в двигательные установки. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST1340/ST41340AB/600-185-6110/600-185-6100/stal</vendorCode>
+      <param name="Артикул">ST1340/ST41340AB/600-185-6110/600-185-6100/stal</param>
+    </offer>
+    <offer id="2865236109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-142-1340-1339-a8579-s-474-00037-474-00038</url>
+      <name>Фильтр воздушный 142-1340/1339/A8579-S/474-00037+474-00038 ST41340AB</name>
+      <price>2642</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/142-1340_1403_a8579_pu3151_474-00037474-00038_filtr_vozdushnyj_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/142-1340_1403_a8579_pu3151_474-00037474-00038_filtr_vozdushnyj_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/142-1340_1403_a8579_pu3151_474-00037474-00038_filtr_vozdushnyj_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/142-1340_1403_a8579_pu3151_474-00037474-00038_filtr_vozdushnyj_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/142-1340_1403_a8579_pu3151_474-00037474-00038_filtr_vozdushnyj_5.jpg</picture>
+      <description>Фильтр воздушный 142-1340/1339/A8579-S/474-00037+474-00038, арт. ST41340AB/600-185-6110/600-185-6100/ST1340. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST41340AB/600-185-6110/600-185-6100/ST1340</vendorCode>
+      <param name="Артикул">ST41340AB/600-185-6110/600-185-6100/ST1340</param>
+    </offer>
+    <offer id="2865236309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-4459549-4459548-1421339-1421404-a5102-1-fa5113-difa4390</url>
+      <name>Фильтр воздушный 4459549+4459548/1421339/1421404/A5102-1,FA5113/DIFA4390 ST40629AB</name>
+      <price>3520</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_44595494459548_1421339_1421404_a5102-1_fa5113_difa4390_st40629ab_st629ab_a8652-s_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_44595494459548_1421339_1421404_a5102-1_fa5113_difa4390_st40629ab_st629ab_a8652-s_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_44595494459548_1421339_1421404_a5102-1_fa5113_difa4390_st40629ab_st629ab_a8652-s_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_44595494459548_1421339_1421404_a5102-1_fa5113_difa4390_st40629ab_st629ab_a8652-s_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_44595494459548_1421339_1421404_a5102-1_fa5113_difa4390_st40629ab_st629ab_a8652-s_3.jpg</picture>
+      <description>Фильтр воздушный 4459549+4459548/1421339/1421404/A5102-1,FA5113/DIFA4390, арт. ST40629AB/ST629AB/A8652-S. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST40629AB/ST629AB/A8652-S</vendorCode>
+      <param name="Артикул">ST40629AB/ST629AB/A8652-S</param>
+    </offer>
+    <offer id="2865236509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-474-00039-474-00040</url>
+      <name>Фильтр воздушный 474-00039+474-00040 ST40640A</name>
+      <price>2917</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_474-00039474-00040_st40640a_600-185-4110_11211149_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_474-00039474-00040_st40640a_600-185-4110_11211149_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_474-00039474-00040_st40640a_600-185-4110_11211149_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_474-00039474-00040_st40640a_600-185-4110_11211149_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_474-00039474-00040_st40640a_600-185-4110_11211149_5.jpg</picture>
+      <description>Фильтр воздушный 474-00039+474-00040, арт. ST40640A/600-185-4110/11211149. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в двигательные установки. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST40640A/600-185-4110/11211149</vendorCode>
+      <param name="Артикул">ST40640A/600-185-4110/11211149</param>
+    </offer>
+    <offer id="2865236709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-6127-81-7412-7413-af4504m-af1791-600-181-4501</url>
+      <name>Фильтр воздушный ST729AB</name>
+      <price>3500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_6127-81-7412_7413_af4504m_af1791_600-181-4501_st729ab_st40729ab_r145702_stal_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_6127-81-7412_7413_af4504m_af1791_600-181-4501_st729ab_st40729ab_r145702_stal_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_6127-81-7412_7413_af4504m_af1791_600-181-4501_st729ab_st40729ab_r145702_stal_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_6127-81-7412_7413_af4504m_af1791_600-181-4501_st729ab_st40729ab_r145702_stal_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_6127-81-7412_7413_af4504m_af1791_600-181-4501_st729ab_st40729ab_r145702_stal_9.jpg</picture>
+      <description>Фильтр воздушный, арт. ST729AB/ST40729AB/Р145702/6127-81-7412/7413/AF4504M/AF1791/600-181-4501Stal. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в двигательные установки. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST729AB/ST40729AB/Р145702/6127-81-7412/7413/AF4504M/AF1791/600-181-4501Stal</vendorCode>
+      <param name="Артикул">ST729AB/ST40729AB/Р145702/6127-81-7412/7413/AF4504M/AF1791/600-181-4501Stal</param>
+    </offer>
+    <offer id="2865236909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-a5572-s-7w5313-6n6444</url>
+      <name>Фильтр воздушный A5572-S/7W5313+6N6444 ST40627AB</name>
+      <price>4111</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_a5572-s_7w53136n6444_st40627ab_af873maf874m_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_a5572-s_7w53136n6444_st40627ab_af873maf874m_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_a5572-s_7w53136n6444_st40627ab_af873maf874m_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_a5572-s_7w53136n6444_st40627ab_af873maf874m_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_a5572-s_7w53136n6444_st40627ab_af873maf874m_5.jpg</picture>
+      <description>Фильтр воздушный A5572-S/7W5313+6N6444, арт. ST40627AB/AF873M+AF874M. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в двигательные установки. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST40627AB/AF873M+AF874M</vendorCode>
+      <param name="Артикул">ST40627AB/AF873M+AF874M</param>
+    </offer>
+    <offer id="2865237309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-af1905m-600-181-3800-114215-0341-114215-0461-6125-81-7032</url>
+      <name>Фильтр воздушный AF1905M/600-181-3800/114215-0341+114215-0461/6125-81-7032 ST40616AB</name>
+      <price>3035</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_af1905m_600-181-3800_114215-0341114215-0461_6125-81-7032_st40616ab_af424_af820m_a5_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_af1905m_600-181-3800_114215-0341114215-0461_6125-81-7032_st40616ab_af424_af820m_a5_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_af1905m_600-181-3800_114215-0341114215-0461_6125-81-7032_st40616ab_af424_af820m_a5_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_af1905m_600-181-3800_114215-0341114215-0461_6125-81-7032_st40616ab_af424_af820m_a5_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_af1905m_600-181-3800_114215-0341114215-0461_6125-81-7032_st40616ab_af424_af820m_a5_9.jpg</picture>
+      <description>Фильтр воздушный AF1905M/600-181-3800/114215-0341+114215-0461/6125-81-7032, арт. ST40616AB/AF424/AF820M/A5653-S. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в двигательные установки. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST40616AB/AF424/AF820M/A5653-S</vendorCode>
+      <param name="Артикул">ST40616AB/AF424/AF820M/A5653-S</param>
+    </offer>
+    <offer id="2865237509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-af25135m-af25136m-6i-2505-6i-2506</url>
+      <name>Фильтр воздушный AF25135M+AF25136M/6I-2505+6I-2506 ST40303AB</name>
+      <price>4243</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_af25135maf25136m_6i-25056i-2506_st40303ab_p532505p532506_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_af25135maf25136m_6i-25056i-2506_st40303ab_p532505p532506_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_af25135maf25136m_6i-25056i-2506_st40303ab_p532505p532506_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_af25135maf25136m_6i-25056i-2506_st40303ab_p532505p532506_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_af25135maf25136m_6i-25056i-2506_st40303ab_p532505p532506_5.jpg</picture>
+      <description>Фильтр воздушный AF25135M+AF25136M/6I-2505+6I-2506, арт. ST40303AB/P532505+P532506. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в двигательные установки. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST40303AB/P532505+P532506</vendorCode>
+      <param name="Артикул">ST40303AB/P532505+P532506</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

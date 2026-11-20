@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346586709" parentId="346582909">Weichai WD10, WD615, TD226, WP6G</category>
+    </categories>
+    <offers>
+    <offer id="2865172109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/generator-wd10-wd615</url>
+      <name>Генератор WD10/WD615 612600090206D</name>
+      <price>8700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/generator_wd10_wd615_612600090206d_28v_70a_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_wd10_wd615_612600090206d_28v_70a_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_wd10_wd615_612600090206d_28v_70a_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_wd10_wd615_612600090206d_28v_70a_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/generator_wd10_wd615_612600090206d_28v_70a_6.jpg</picture>
+      <description>Генератор WD10/WD615, арт. 612600090206D. Точная сборка и качественные материалы рассчитаны на тяжёлые условия эксплуатации. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена возвращает технике мощность и надёжность. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>612600090206D</vendorCode>
+      <param name="Артикул">612600090206D</param>
+    </offer>
+    <offer id="2865172309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gilza-e3-wd615-wd10-wp10-612630010015-ck8011-61500010344</url>
+      <name>Гильза E3 WD615 WD10 WP10 612630010015/CK8011/61500010344 VG1540010006</name>
+      <price>1600</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/gilza_e3_wd615_wd10_wp10_612630010015_ck8011_61500010344_vg1540010006_vg1500010344_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gilza_e3_wd615_wd10_wp10_612630010015_ck8011_61500010344_vg1540010006_vg1500010344_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gilza_e3_wd615_wd10_wp10_612630010015_ck8011_61500010344_vg1540010006_vg1500010344_1.jpg</picture>
+      <description>Гильза E3 WD615 WD10 WP10 612630010015/CK8011/61500010344, арт. VG1540010006/VG1500010344. Агрегат или деталь двигателя и силовой установки обеспечивает стабильную работу машины. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена возвращает технике мощность и надёжность. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>VG1540010006/VG1500010344</vendorCode>
+      <param name="Артикул">VG1540010006/VG1500010344</param>
+    </offer>
+    <offer id="2865172509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/golovka-bloka-cilindrov-v-sbore-gbc-wd615-wd10</url>
+      <name>Головка блока цилиндров в сборе (ГБЦ) WD615/WD10 61560040040A</name>
+      <price>13700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/golovka_bloka_cilindrov_v_sbore_gbc_wd615_wd10_61560040040a_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/golovka_bloka_cilindrov_v_sbore_gbc_wd615_wd10_61560040040a_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/golovka_bloka_cilindrov_v_sbore_gbc_wd615_wd10_61560040040a_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/golovka_bloka_cilindrov_v_sbore_gbc_wd615_wd10_61560040040a_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/golovka_bloka_cilindrov_v_sbore_gbc_wd615_wd10_61560040040a_10.jpg</picture>
+      <description>Головка блока цилиндров в сборе (ГБЦ) WD615/WD10, арт. 61560040040A. Надёжный узел для замены или ремонта. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена возвращает технике мощность и надёжность. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>61560040040A</vendorCode>
+      <param name="Артикул">61560040040A</param>
+    </offer>
+    <offer id="2865172709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/datchik-temperatury</url>
+      <name>Датчик температуры 612600061653</name>
+      <price>1495</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/datchik_temperatury_612600061653_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_temperatury_612600061653_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/datchik_temperatury_612600061653_1.jpg</picture>
+      <description>Датчик температуры, арт. 612600061653. Стабильные показания помогают оператору вовремя заметить неисправность. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Недорогой способ вернуть технике работоспособность. Доставка до терминала любой удобной транспортной компании в Благовещенске. Поможем подобрать деталь по артикулу.</description>
+      <vendorCode>612600061653/</vendorCode>
+      <param name="Артикул">612600061653/</param>
+    </offer>
+    <offer id="2865172909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/klapan-ostanovki-dvigatelya-glushilka-solenoid</url>
+      <name>Клапан остановки двигателя (глушилка/соленоид) 612600180175</name>
+      <price>3700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/klapan_ostanovki_dvigatelya_glushilka_solenoid_612600180175_612600091086_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/klapan_ostanovki_dvigatelya_glushilka_solenoid_612600180175_612600091086_1.jpg</picture>
+      <description>Клапан остановки двигателя (глушилка/соленоид), арт. 612600180175/612600091086. Выдерживает частые циклы срабатывания и высокое давление. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Правильная работа клапана защищает насосы и цилиндры. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>612600180175/612600091086</vendorCode>
+      <param name="Артикул">612600180175/612600091086</param>
+    </offer>
+    <offer id="2865173109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolpachok-maslosemnyj</url>
+      <name>Колпачок маслосьемный 612600040114</name>
+      <price>89</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/kolpachok_maslosemnyj_612600040114_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kolpachok_maslosemnyj_612600040114_1.jpg</picture>
+      <description>Колпачок маслосьемный, арт. 612600040114. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Хороший выбор для ремонта и ТО. Организуем доставку до терминала любой удобной ТК в Благовещенске. Оформите заказ или позвоните менеджеру.</description>
+      <vendorCode>612600040114/</vendorCode>
+      <param name="Артикул">612600040114/</param>
+    </offer>
+    <offer id="2865173309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolca-porshnevye-wd10-komplekt-18-sht</url>
+      <name>Кольца поршневые WD10 (комплект 18 шт.) 61560030047</name>
+      <price>3450</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/61560030047_612600030051_kolca_porshnevye_wd10_komplekt_18_sht_1.jpg</picture>
+      <description>Кольца поршневые WD10 (комплект 18 шт.), арт. 61560030047 (612600030051). Небольшая деталь, от которой зависит герметичность всей системы. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Правильное уплотнение предотвращает дорогостоящие простои. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>61560030047 (612600030051)</vendorCode>
+      <param name="Артикул">61560030047 (612600030051)</param>
+    </offer>
+    <offer id="2865173709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-uplotnitelnoe-forsunki-wd-24h30h3</url>
+      <name>Кольцо уплотнительное форсунки WD 24*30*3 406060010</name>
+      <price>90</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/kolco_uplotnitelnoe_forsunki_wd_24h30h3_406060010_1.jpg</picture>
+      <description>Кольцо уплотнительное форсунки WD 24*30*3, арт. 406060010. Кольцо герметизирует соединение и удерживает рабочее давление в узле. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>406060010</vendorCode>
+      <param name="Артикул">406060010</param>
+    </offer>
+    <offer id="2865173909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kompressor</url>
+      <name>Компрессор 612600130623</name>
+      <price>13523</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/kompressor_612600130623_612600130496_612600130524_612600130531_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kompressor_612600130623_612600130496_612600130524_612600130531_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kompressor_612600130623_612600130496_612600130524_612600130531_12.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kompressor_612600130623_612600130496_612600130524_612600130531_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kompressor_612600130623_612600130496_612600130524_612600130531_8.jpg</picture>
+      <description>Компрессор, арт. 612600130623/612600130496/612600130524/612600130531. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Хороший выбор для ремонта и ТО. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>612600130623/612600130496/612600130524/612600130531</vendorCode>
+      <param name="Артикул">612600130623/612600130496/612600130524/612600130531</param>
+    </offer>
+    <offer id="2865174109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kryshka-maslyanogo-ohladitelya</url>
+      <name>Крышка масляного охладителя 614010083B</name>
+      <price>4150</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/kryshka_maslyanogo_ohladitelya_614010083b_vg14010083_612600012909_1.jpg</picture>
+      <description>Крышка масляного охладителя, арт. 614010083B/VG14010083/612600012909. Прочная крышка надёжно удерживает смазку и обеспечивает герметичность. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Замените при трещинах и деформации, чтобы сохранить герметичность узла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>614010083B/VG14010083/612600012909</vendorCode>
+      <param name="Артикул">614010083B/VG14010083/612600012909</param>
+    </offer>
+    <offer id="2865174509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-vodyanoj-klinovoj-wd615-sd16</url>
+      <name>Насос водяной клиновой WD615 SD16 612600060131</name>
+      <price>5039</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_klinovoj_wd615_sd16_612600060131_1.jpg</picture>
+      <description>Насос водяной клиновой WD615 SD16, арт. 612600060131. Насос обеспечивает стабильную подачу рабочей среды в системе. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Хороший способ вернуть технике производительность. Организуем доставку до терминала любой удобной ТК в Благовещенске. Оформите заказ или позвоните менеджеру.</description>
+      <vendorCode>612600060131/</vendorCode>
+      <param name="Артикул">612600060131/</param>
+    </offer>
+    <offer id="2865174709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-vodyanoj</url>
+      <name>Насос водяной 3051408</name>
+      <price>6649</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_3051408_3022474_3045163_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_3051408_3022474_3045163_13.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_3051408_3022474_3045163_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_3051408_3022474_3045163_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_vodyanoj_3051408_3022474_3045163_3.jpg</picture>
+      <description>Насос водяной, арт. 3051408/3022474/3045163. Насос обеспечивает стабильную подачу рабочей среды в системе. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Хороший способ вернуть технике производительность. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>3051408/3022474/3045163</vendorCode>
+      <param name="Артикул">3051408/3022474/3045163</param>
+    </offer>
+    <offer id="2865175109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-maslyanyj-wd10-az1500070021a-4110000556003-vg1500070021</url>
+      <name>Насос масляный WD10 AZ1500070021A/4110000556003/VG1500070021 612600070021A</name>
+      <price>9800</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_wd10_az1500070021a_4110000556003_vg1500070021_612600070021a_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_wd10_az1500070021a_4110000556003_vg1500070021_612600070021a_1.jpg</picture>
+      <description>Насос масляный WD10 AZ1500070021A/4110000556003/VG1500070021, арт. 612600070021A. Надёжный агрегат рассчитан на длительную работу под нагрузкой. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена защищает двигатель и гидравлику от сбоев. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>612600070021A</vendorCode>
+      <param name="Артикул">612600070021A</param>
+    </offer>
+    <offer id="2865175309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-maslyanyj-wd10-sd16</url>
+      <name>Насос масляный WD10 SD16 61500070033</name>
+      <price>19874</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_wd10_sd16_61500070033_61500070030_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_wd10_sd16_61500070033_61500070030_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_maslyanyj_wd10_sd16_61500070033_61500070030_1.jpg</picture>
+      <description>Насос масляный WD10 SD16, арт. 61500070033/61500070030. Насос обеспечивает стабильную подачу рабочей среды в системе. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена защищает двигатель и гидравлику от сбоев. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>61500070033/61500070030</vendorCode>
+      <param name="Артикул">61500070033/61500070030</param>
+    </offer>
+    <offer id="2865175509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-ruchnoj-podkachki-topliva-wd10-tnnd</url>
+      <name>Насос ручной подкачки топлива WD10 ТННД 612600080799</name>
+      <price>2100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/wd10_tnnd_612600080799_vyhody_m14h15_posadochnoe_35h55mm_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/wd10_tnnd_612600080799_vyhody_m14h15_posadochnoe_35h55mm_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/wd10_tnnd_612600080799_vyhody_m14h15_posadochnoe_35h55mm_1.jpg</picture>
+      <description>Насос ручной подкачки топлива WD10 ТННД, арт. 612600080799. Точная сборка гарантирует нужную производительность. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Хороший способ вернуть технике производительность. Организуем доставку до терминала любой удобной ТК в Благовещенске. Оформите заказ или позвоните менеджеру.</description>
+      <vendorCode>612600080799/</vendorCode>
+      <param name="Артикул">612600080799/</param>
+    </offer>
+    <offer id="2865175709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/patrubok-vodyanoj-nizhnij-45-900</url>
+      <name>Патрубок водяной нижний 45*900 612600160006</name>
+      <price>1063</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/patrubok_vodyanoj_nizhnij_45x900_612600160006_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_vodyanoj_nizhnij_45x900_612600160006_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_vodyanoj_nizhnij_45x900_612600160006_1.jpg</picture>
+      <description>Патрубок водяной нижний 45*900, арт. 612600160006. Прочная конструкция выдерживает давление и вибрации. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Замените при трещинах и течи, чтобы избежать потери масла или охлаждающей жидкости. Доставим до терминала любой удобной вам транспортной компании в Благовещенске. Подскажем по совместимости.</description>
+      <vendorCode>612600160006/</vendorCode>
+      <param name="Артикул">612600160006/</param>
+    </offer>
+    <offer id="2865175909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/patrubok-termostata</url>
+      <name>Патрубок термостата 880530007</name>
+      <price>450</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/patrubok_termostata_45h45_880530007_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_termostata_45h45_880530007_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_termostata_45h45_880530007_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/patrubok_termostata_45h45_880530007_4.jpg</picture>
+      <description>Патрубок термостата, арт. (45х45) 880530007. Деталь обеспечивает надёжную подачу рабочих сред в системе. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Замените при трещинах и течи, чтобы избежать потери масла или охлаждающей жидкости. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>(45х45) 880530007</vendorCode>
+      <param name="Артикул">(45х45) 880530007</param>
+    </offer>
+    <offer id="2865176109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/plastina-mufty-tnvd-evro-2-n</url>
+      <name>Пластина муфты ТНВД Евро 2 (Н) VG1560080219</name>
+      <price>250</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/plastina_mufty_tnvd_evro_2_n_vg1560080219_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_mufty_tnvd_evro_2_n_vg1560080219_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/plastina_mufty_tnvd_evro_2_n_vg1560080219_6.jpg</picture>
+      <description>Пластина муфты ТНВД Евро 2 (Н), арт. VG1560080219. Конструктивная деталь надёжно удерживает узлы и воспринимает нагрузки при работе. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Небольшая деталь, которая защищает весь агрегат. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>VG1560080219</vendorCode>
+      <param name="Артикул">VG1560080219</param>
+    </offer>
+    <offer id="2865176309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/polukolco-kolenvala-upornoe-wd10-4sht-612600013358-vg1500010125</url>
+      <name>Полукольцо коленвала упорное WD10 (4шт.) 612600013358/VG1500010125 612600013917</name>
+      <price>475</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/polukolco_kolenvala_upornoe_wd10_4sht_612600013358_vg1500010125_612600013917_612600013918_1.jpg</picture>
+      <description>Полукольцо коленвала упорное WD10 (4шт.) 612600013358/VG1500010125, арт. 612600013917/612600013918. Надёжный узел для замены или ремонта. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена возвращает технике мощность и надёжность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>612600013917/612600013918</vendorCode>
+      <param name="Артикул">612600013917/612600013918</param>
+    </offer>
+    <offer id="2865176509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/porshnevaya-gruppa-wd10g178e25-v-sbore</url>
+      <name>Поршневая группа WD10G178E25 в сборе 612600900072</name>
+      <price>36900</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/porshnevaya_gruppa_wd10g178e25_v_sbore_612600900072.jpg</picture>
+      <description>Поршневая группа WD10G178E25 в сборе, арт. 612600900072. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Хороший выбор для ремонта и ТО. Организуем доставку до терминала любой удобной ТК в Благовещенске. Оформите заказ или позвоните менеджеру.</description>
+      <vendorCode>612600900072/</vendorCode>
+      <param name="Артикул">612600900072/</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

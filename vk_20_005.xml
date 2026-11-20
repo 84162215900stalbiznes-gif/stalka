@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346582509">Адаптеры, коронки, зубья</category>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346584709" parentId="346582109">XCMG LW500 и ZL50</category>
+      <category id="346586309" parentId="346582909">Cummins NTA855C280, NTA855C360</category>
+      <category id="346586709" parentId="346582909">Weichai WD10, WD615, TD226, WP6G</category>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="917561313" available="true">
+      <url>https://stalbiznes.ru/magazin/product/o-kolco-33</url>
+      <name>О-кольцо 07000-12095</name>
+      <price>50</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/07000-02095_o-kolco_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/07000-02095_o-kolco_1.jpg</picture>
+      <description>О-кольцо, арт. 07000-12095/07000-42095/07000-52095/07000-02095. Уплотнительное кольцо в гидротрансформаторе и коробке передач герметизирует соединение и удерживает давление масла. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD32. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>07000-12095/07000-42095/07000-52095/07000-02095</vendorCode>
+      <param name="Артикул">07000-12095/07000-42095/07000-52095/07000-02095</param>
+    </offer>
+    <offer id="917582113" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kolco-uplotnitelnoe-forsunki-rezinovoe-18x23x3</url>
+      <name>Кольцо уплотнительное форсунки резиновое (18x23x3) 609070080</name>
+      <price>26</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/609070080_vg609070080_kolco_uplotnitelnoe_forsunki_rezinovoe_18x23x3_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/609070080_vg609070080_kolco_uplotnitelnoe_forsunki_rezinovoe_18x23x3_1.jpg</picture>
+      <description>Кольцо уплотнительное форсунки резиновое (18x23x3), арт. 609070080/VG609070080. Кольцо герметизирует соединение и удерживает рабочее давление в узле. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>609070080/VG609070080</vendorCode>
+      <param name="Артикул">609070080/VG609070080</param>
+    </offer>
+    <offer id="917585913" available="true">
+      <url>https://stalbiznes.ru/magazin/product/o-kolco-34</url>
+      <name>О-кольцо 07000-03042</name>
+      <price>100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/07000-03042_07000-13042_07000-73042_o-kolco_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/07000-03042_07000-13042_07000-73042_o-kolco_1.jpg</picture>
+      <description>О-кольцо, арт. 07000-03042/07000-13042/07000-73042. Уплотнительное кольцо в двигательной установке герметизирует соединение и удерживает давление масла. Применяется в двигательной установке бульдозера Shantui SD32. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>07000-03042/07000-13042/07000-73042</vendorCode>
+      <param name="Артикул">07000-03042/07000-13042/07000-73042</param>
+    </offer>
+    <offer id="917586913" available="true">
+      <url>https://stalbiznes.ru/magazin/product/o-kolco-35</url>
+      <name>О-кольцо 07000-02080</name>
+      <price>40</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/07000-02080_o-kolco_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/07000-02080_o-kolco_1.jpg</picture>
+      <description>О-кольцо, арт. 07000-02080 07000-42080 07000-52080 07000-A2080. Уплотнительное кольцо в двигательной установке герметизирует соединение и удерживает давление масла. Применяется в двигательной установке бульдозера Shantui SD32. Меняйте при каждой разборке узла, чтобы не возвращаться к ремонту. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>07000-02080 07000-42080 07000-52080 07000-A2080</vendorCode>
+      <param name="Артикул">07000-02080 07000-42080 07000-52080 07000-A2080</param>
+    </offer>
+    <offer id="940530713" available="true">
+      <url>https://stalbiznes.ru/magazin/product/stopornoe-kolco-vala-kpp</url>
+      <name>Стопорное кольцо вала КПП LW500</name>
+      <price>390</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/stopornoe_kolco_vala_kpp_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/stopornoe_kolco_vala_kpp_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/stopornoe_kolco_vala_kpp_4.jpg</picture>
+      <description>Стопорное кольцо вала КПП, арт. КПП LW500. Точная геометрия обеспечивает правильную сборку и посадку. Небольшая деталь, которая защищает весь агрегат. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>КПП LW500</vendorCode>
+      <param name="Артикул">КПП LW500</param>
+    </offer>
+    <offer id="940543113" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-obrezinennaya</url>
+      <name>Шайба обрезиненная 612600080688</name>
+      <price>5</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/612600080688_shajba_obrezinennaya_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/612600080688_shajba_obrezinennaya_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/612600080688_shajba_obrezinennaya_4.jpg</picture>
+      <description>Шайба обрезиненная, арт. 612600080688. Прочный крепёж рассчитан на высокие нагрузки спецтехники. Правильный крепёж помогает избежать самораскручивания и поломок. Доставка до терминала любой удобной транспортной компании в Благовещенске. Поможем подобрать деталь по артикулу.</description>
+      <vendorCode>612600080688/</vendorCode>
+      <param name="Артикул">612600080688/</param>
+    </offer>
+    <offer id="940548713" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-vypusknogo-kollektora-dvigatelya-cummins-7-16-14h3-7-16-11h85</url>
+      <name>Болт выпускного коллектора двигателя Cummins 7-16 -14х3 7-16 - 11х85 3043647</name>
+      <price>550</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/3043647_bolt_vypusknogo_kollektora_dvigatelya_cummins_7-16_14h3_7-16_11h85_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3043647_bolt_vypusknogo_kollektora_dvigatelya_cummins_7-16_14h3_7-16_11h85_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3043647_bolt_vypusknogo_kollektora_dvigatelya_cummins_7-16_14h3_7-16_11h85_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3043647_bolt_vypusknogo_kollektora_dvigatelya_cummins_7-16_14h3_7-16_11h85_1.jpg</picture>
+      <description>Болт выпускного коллектора двигателя Cummins 7-16 -14х3 7-16 - 11х85, арт. 3043647. Крепёж надёжно фиксирует узлы и не ослабевает под вибрацией. Правильный крепёж помогает избежать самораскручивания и поломок. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>3043647</vendorCode>
+      <param name="Артикул">3043647</param>
+    </offer>
+    <offer id="940720713" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-krepleniya-mahovika-1</url>
+      <name>Болт крепления маховика 90003800579</name>
+      <price>185</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/90003800579_bolt_krepleniya_mahovika_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/90003800579_bolt_krepleniya_mahovika_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/90003800579_bolt_krepleniya_mahovika_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/90003800579_bolt_krepleniya_mahovika_5.jpg</picture>
+      <description>Болт крепления маховика, арт. 90003800579. Крепёж надёжно фиксирует узлы и не ослабевает под вибрацией. Правильный крепёж помогает избежать самораскручивания и поломок. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>90003800579</vendorCode>
+      <param name="Артикул">90003800579</param>
+    </offer>
+    <offer id="940722713" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-shatuna-wd10-wd615</url>
+      <name>Болт шатуна WD10 WD615 81500030023</name>
+      <price>270</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/81500030023_bolt_shatuna_wd10_wd615_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/81500030023_bolt_shatuna_wd10_wd615_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/81500030023_bolt_shatuna_wd10_wd615_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/81500030023_bolt_shatuna_wd10_wd615_1.jpg</picture>
+      <description>Болт шатуна WD10 WD615, арт. 81500030023. Крепёжный элемент, от которого зависит надёжность соединения. Замените изношенный или деформированный крепёж при ремонте, чтобы не рисковать узлом. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>81500030023</vendorCode>
+      <param name="Артикул">81500030023</param>
+    </offer>
+    <offer id="940723713" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kryshka-19</url>
+      <name>Крышка 3655943</name>
+      <price>3883</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/3655943_kryshka_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/3655943_kryshka_3.jpg</picture>
+      <description>Крышка, арт. 3655943. Крышка закрывает и защищает узел от грязи, пыли и влаги. Новая крышка вернёт узлу защиту и аккуратный вид. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>3655943</vendorCode>
+      <param name="Артикул">3655943</param>
+    </offer>
+    <offer id="941805513" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-16</url>
+      <name>Палец 170-27-12250</name>
+      <price>270</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/170-27-12250_palec_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/170-27-12250_palec_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/170-27-12250_palec_4.jpg</picture>
+      <description>Палец, арт. 170-27-12250. Палец в системе управления поворотом и бортовом редукторе образует шарнирное соединение и воспринимает ударные нагрузки. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Замена изношенного пальца убирает люфт. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>170-27-12250</vendorCode>
+      <param name="Артикул">170-27-12250</param>
+    </offer>
+    <offer id="2697673313" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-39</url>
+      <name>Втулка 16Y-80-30005</name>
+      <price>1388</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-80-30005_14y-82-00001_14x-71-12240_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-80-30005_14y-82-00001_14x-71-12240_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-80-30005_14y-82-00001_14x-71-12240_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-80-30005_14y-82-00001_14x-71-12240_3.jpg</picture>
+      <description>Втулка, арт. 16Y-80-30005/14Y-82-00001/14X-71-12240. Втулка в системе управления рабочим оборудованием принимает на себя трение и снижает износ соединения. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD16. Замена изношенной втулки убирает люфт и продлевает ресурс соседних деталей. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-80-30005/14Y-82-00001/14X-71-12240</vendorCode>
+      <param name="Артикул">16Y-80-30005/14Y-82-00001/14X-71-12240</param>
+    </offer>
+    <offer id="2697674313" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-16y-15-00068</url>
+      <name>Втулка 16Y-15-00068</name>
+      <price>1627</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-15-00068_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-15-00068_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-15-00068_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-15-00068_5.jpg</picture>
+      <description>Втулка 16Y-15-00068, арт. 16Y-15-00068. Втулка в гидротрансформаторе и коробке передач принимает на себя трение и снижает износ соединения. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD16. Замена изношенной втулки убирает люфт и продлевает ресурс соседних деталей. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-15-00068</vendorCode>
+      <param name="Артикул">16Y-15-00068</param>
+    </offer>
+    <offer id="2697756313" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-90x35x29</url>
+      <name>Подшипник 90x35x29 NUP2307EM</name>
+      <price>2480</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_90x35x29_nup2307em_b-g002830-00004_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_90x35x29_nup2307em_b-g002830-00004_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_90x35x29_nup2307em_b-g002830-00004_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_90x35x29_nup2307em_b-g002830-00004_1.jpg</picture>
+      <description>Подшипник 90x35x29, арт. NUP2307EM/B-G002830-00004. Надёжный подшипник выдерживает радиальные и осевые нагрузки. Качественный подшипник продлевает ресурс редукторов, мостов и ступиц. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>NUP2307EM/B-G002830-00004</vendorCode>
+      <param name="Артикул">NUP2307EM/B-G002830-00004</param>
+    </offer>
+    <offer id="2697757313" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-stupichnyj-vtulka</url>
+      <name>Подшипник ступичный втулка 32026</name>
+      <price>6890</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_stupichnyj_vtulka_32026_2007126_800511283_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_stupichnyj_vtulka_32026_2007126_800511283_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_stupichnyj_vtulka_32026_2007126_800511283_4.jpg</picture>
+      <description>Подшипник ступичный втулка, арт. 32026/2007126/800511283. Точная геометрия обеспечивает тихий и ровный ход. Своевременная замена обходится дешевле ремонта узла целиком. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>32026/2007126/800511283</vendorCode>
+      <param name="Артикул">32026/2007126/800511283</param>
+    </offer>
+    <offer id="2697758913" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-gajka-segmentnyj-sem822-5183793-5189727</url>
+      <name>Болт+гайка сегментный SEM822 5183793+5189727</name>
+      <price>220</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/boltgajka_segmentnyj_sem822_51837935189727_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_segmentnyj_sem822_51837935189727_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_segmentnyj_sem822_51837935189727_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_segmentnyj_sem822_51837935189727_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_segmentnyj_sem822_51837935189727_3.jpg</picture>
+      <description>Болт+гайка сегментный SEM822 5183793+5189727. Крепёж надёжно фиксирует узлы и не ослабевает под вибрацией. Мелочь, которую удобно заказать вместе с основной деталью. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>5183793+5189727</vendorCode>
+      <param name="Артикул">5183793+5189727</param>
+    </offer>
+    <offer id="2697764913" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-stopor-j300-14x92</url>
+      <name>Палец+стопор J300 14x92 8E6308+8E6259</name>
+      <price>133</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/palecstopor_j300_14x92_8e63088e6259_13247668e6259_8e62588e6259_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palecstopor_j300_14x92_8e63088e6259_13247668e6259_8e62588e6259_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palecstopor_j300_14x92_8e63088e6259_13247668e6259_8e62588e6259_1.jpg</picture>
+      <description>Палец+стопор J300 14x92, арт. 8E6308+8E6259 1324766+8E6259 8E6258+8E6259. Палец соединяет подвижные элементы и воспринимает ударные и знакопеременные нагрузки. Свежий палец возвращает узлу чёткий ход и надёжность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>8E6308+8E6259 1324766+8E6259 8E6258+8E6259</vendorCode>
+      <param name="Артикул">8E6308+8E6259 1324766+8E6259 8E6258+8E6259</param>
+    </offer>
+    <offer id="2697765513" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-gajka-krepleniya-nozha-dlya-sem826d</url>
+      <name>Болт+гайка крепления ножа для SEM826D 5211350+5211355</name>
+      <price>488</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/boltgajka_krepleniya_nozha_dlya_sem826d_52113505211355_4j92082j3507_195-71-1145202290-11625_17a-71-1245117m-71-21530_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_krepleniya_nozha_dlya_sem826d_52113505211355_4j92082j3507_195-71-1145202290-11625_17a-71-1245117m-71-21530_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_krepleniya_nozha_dlya_sem826d_52113505211355_4j92082j3507_195-71-1145202290-11625_17a-71-1245117m-71-21530_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_krepleniya_nozha_dlya_sem826d_52113505211355_4j92082j3507_195-71-1145202290-11625_17a-71-1245117m-71-21530_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltgajka_krepleniya_nozha_dlya_sem826d_52113505211355_4j92082j3507_195-71-1145202290-11625_17a-71-1245117m-71-21530_1.jpg</picture>
+      <description>Болт+гайка крепления ножа для SEM826D, арт. 5211350+5211355 4J9208+2J3507 195-71-11452+02290-11625 17A-71-12451+17M-71-21530. Крепёж надёжно фиксирует узлы и не ослабевает под вибрацией. Правильный крепёж помогает избежать самораскручивания и поломок. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>5211350+5211355 4J9208+2J3507 195-71-11452+02290-11625 17A-71-12451+17M-71-21530</vendorCode>
+      <param name="Артикул">5211350+5211355 4J9208+2J3507 195-71-11452+02290-11625 17A-71-12451+17M-71-21530</param>
+    </offer>
+    <offer id="2697767313" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-01643-31645</url>
+      <name>Шайба 01643-31645</name>
+      <price>21</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_01643-31645_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_01643-31645_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_01643-31645_4.jpg</picture>
+      <description>Шайба 01643-31645. Прочный крепёж рассчитан на высокие нагрузки спецтехники. Правильный крепёж помогает избежать самораскручивания и поломок. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>01643-31645</vendorCode>
+      <param name="Артикул">01643-31645</param>
+    </offer>
+    <offer id="2697776313" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-krepleniya-napravlyayushchego-kolesa</url>
+      <name>Болт крепления направляющего колеса 01010-52475</name>
+      <price>135</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/bolt_krepleniya_napravlyayushchego_kolesa_01010-52475_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_krepleniya_napravlyayushchego_kolesa_01010-52475_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_krepleniya_napravlyayushchego_kolesa_01010-52475_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_krepleniya_napravlyayushchego_kolesa_01010-52475_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_krepleniya_napravlyayushchego_kolesa_01010-52475_6.jpg</picture>
+      <description>Болт крепления направляющего колеса, арт. 01010-52475. Болт надёжно крепит каток или направляющее колесо к раме ходовой части. Применяется в ходовой части бульдозера Shantui SD16. Слабый или изношенный болт лучше заменить сразу, чтобы не повредить посадочное место. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>01010-52475</vendorCode>
+      <param name="Артикул">01010-52475</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

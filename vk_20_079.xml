@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865490909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-17</url>
+      <name>Болт 16Y-80-00005</name>
+      <price>5590</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/bolt_16y-80-00005_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_16y-80-00005_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_16y-80-00005_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/bolt_16y-80-00005_1.jpg</picture>
+      <description>Болт, арт. 16Y-80-00005. Крепёж в узлах отвала надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в узлах отвала бульдозера Shantui SD16. При ремонте заменяйте изношенный или деформированный крепёж. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-80-00005</vendorCode>
+      <param name="Артикул">16Y-80-00005</param>
+    </offer>
+    <offer id="2865491309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-27</url>
+      <name>Втулка 16Y-80-30006</name>
+      <price>1700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-80-30006_14y-82-00016_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-80-30006_14y-82-00016_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-80-30006_14y-82-00016_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-80-30006_14y-82-00016_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-80-30006_14y-82-00016_1.jpg</picture>
+      <description>Втулка, арт. 16Y-80-30006/14Y-82-00016. Втулка в узлах отвала принимает на себя трение и снижает износ соединения. Применяется в узлах отвала бульдозера Shantui SD16. Замена изношенной втулки убирает люфт и продлевает ресурс соседних деталей. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-80-30006/14Y-82-00016</vendorCode>
+      <param name="Артикул">16Y-80-30006/14Y-82-00016</param>
+    </offer>
+    <offer id="2865491709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/kryshka-12</url>
+      <name>Крышка 16Y-80-00007</name>
+      <price>4000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/kryshka_16y-80-00007_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kryshka_16y-80-00007_1.jpg</picture>
+      <description>Крышка, арт. 16Y-80-00007/16L-80-00023. Крышка в узлах отвала закрывает узел и защищает его от грязи и влаги. Применяется в узлах отвала бульдозера Shantui SD16. Замена повреждённой крышки сохраняет герметичность узла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-80-00007/16L-80-00023</vendorCode>
+      <param name="Артикул">16Y-80-00007/16L-80-00023</param>
+    </offer>
+    <offer id="2865492509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-11</url>
+      <name>Палец 16Y-80-00020</name>
+      <price>1240</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_16y-80-00020_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_16y-80-00020_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_16y-80-00020_1.jpg</picture>
+      <description>Палец, арт. 16Y-80-00020. Палец в узлах отвала образует шарнирное соединение и воспринимает ударные нагрузки. Применяется в узлах отвала бульдозера Shantui SD16. Замена изношенного пальца убирает люфт. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-80-00020</vendorCode>
+      <param name="Артикул">16Y-80-00020</param>
+    </offer>
+    <offer id="2865492709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-12</url>
+      <name>Палец 16Y-40-00005</name>
+      <price>3348</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_16y-40-00005_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_16y-40-00005_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_16y-40-00005_4.jpg</picture>
+      <description>Палец, арт. 16Y-40-00005. Палец в узлах отвала образует шарнирное соединение и воспринимает ударные нагрузки. Применяется в узлах отвала бульдозера Shantui SD16. Замена изношенного пальца убирает люфт. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-40-00005</vendorCode>
+      <param name="Артикул">16Y-40-00005</param>
+    </offer>
+    <offer id="2865492909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/capfa-1</url>
+      <name>Цапфа 16Y-80-20000</name>
+      <price>14300</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/16y-80-20000_capfa_pravaya_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-80-20000_capfa_pravaya_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-80-20000_capfa_pravaya_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-80-20000_capfa_pravaya_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-80-20000_capfa_pravaya_6.jpg</picture>
+      <description>Цапфа, арт. 16Y-80-20000. Цапфа — шарнирная ось, на которой качается отвал. Применяется в узлах отвала бульдозера Shantui SD16. Износ цапфы даёт люфт отвала, замена возвращает точность работы. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-80-20000</vendorCode>
+      <param name="Артикул">16Y-80-20000</param>
+    </offer>
+    <offer id="2865493109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-19</url>
+      <name>Шайба 01643-21845</name>
+      <price>40</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_01643-21845_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_01643-21845_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_01643-21845_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_01643-21845_1.jpg</picture>
+      <description>Шайба, арт. 01643-21845. Крепёж в узлах отвала надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в узлах отвала бульдозера Shantui SD16. При ремонте заменяйте изношенный или деформированный крепёж. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>01643-21845</vendorCode>
+      <param name="Артикул">01643-21845</param>
+    </offer>
+    <offer id="2865493309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-18</url>
+      <name>Болт 01011-52025</name>
+      <price>118</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/01011-52025_bolt_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01011-52025_bolt_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01011-52025_bolt_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01011-52025_bolt_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01011-52025_bolt_6.jpg</picture>
+      <description>Болт, арт. 01011-52025. Крепёж в системе управления рабочим оборудованием надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD16. При ремонте заменяйте изношенный или деформированный крепёж. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>01011-52025</vendorCode>
+      <param name="Артикул">01011-52025</param>
+    </offer>
+    <offer id="2865493509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-19</url>
+      <name>Болт 01010-51240</name>
+      <price>75</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/01010-51240_bolt_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-51240_bolt_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-51240_bolt_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-51240_bolt_1.jpg</picture>
+      <description>Болт, арт. 01010-51240. Крепёж в системе управления рабочим оборудованием надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD16. При ремонте заменяйте изношенный или деформированный крепёж. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>01010-51240</vendorCode>
+      <param name="Артикул">01010-51240</param>
+    </offer>
+    <offer id="2865493709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-gajka-3</url>
+      <name>Болт+гайка 01011-52465+16Y-80-00008</name>
+      <price>379</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/01011-5246516y-80-00008_boltgajka_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01011-5246516y-80-00008_boltgajka_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01011-5246516y-80-00008_boltgajka_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01011-5246516y-80-00008_boltgajka_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01011-5246516y-80-00008_boltgajka_7.jpg</picture>
+      <description>Болт+гайка, арт. 01011-52465+16Y-80-00008. Крепёж в системе управления рабочим оборудованием надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD16. При ремонте заменяйте изношенный или деформированный крепёж. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>01011-52465+16Y-80-00008</vendorCode>
+      <param name="Артикул">01011-52465+16Y-80-00008</param>
+    </offer>
+    <offer id="2865494109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-29</url>
+      <name>Втулка 16Y-62-50002+16Y-62-50500</name>
+      <price>1745</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-62-5000216y-62-50500_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-62-5000216y-62-50500_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-62-5000216y-62-50500_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-62-5000216y-62-50500_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-62-5000216y-62-50500_6.jpg</picture>
+      <description>Втулка, арт. 16Y-62-50002+16Y-62-50500. Втулка в системе управления рабочим оборудованием принимает на себя трение и снижает износ соединения. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD16. Замена изношенной втулки убирает люфт и продлевает ресурс соседних деталей. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-62-50002+16Y-62-50500</vendorCode>
+      <param name="Артикул">16Y-62-50002+16Y-62-50500</param>
+    </offer>
+    <offer id="2865494509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/podshipnik-4</url>
+      <name>Подшипник 195-61-34130</name>
+      <price>495</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/podshipnik_195-61-34130_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_195-61-34130_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_195-61-34130_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/podshipnik_195-61-34130_5.jpg</picture>
+      <description>Подшипник, арт. 195-61-34130. Подшипник обеспечивает плавное вращение узла и снижает трение. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD16. Заменяйте при шуме и люфте, чтобы не повредить вал и корпус. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>195-61-34130</vendorCode>
+      <param name="Артикул">195-61-34130</param>
+    </offer>
+    <offer id="2865494709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rvd-9</url>
+      <name>РВД 07119-40611 07119-00611 Фланец(Диаметр 38мм)-Фланец(Диаметр 38мм)</name>
+      <price>1661</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/rvd_07119-40611_07119-00611_flanecdiametr_38mm-flanecdiametr_38mm_3.jpg</picture>
+      <description>РВД 07119-40611 07119-00611 Фланец(Диаметр 38мм)-Фланец(Диаметр 38мм), арт. 07119-40611/07119-00611. РВД передаёт рабочую жидкость под высоким давлением и устойчив к вибрациям. Фланцы диаметром 38 мм на обоих концах. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD16. Заменяйте при потливости и трещинах, чтобы не допустить прорыва и потери масла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>07119-40611/07119-00611</vendorCode>
+      <param name="Артикул">07119-40611/07119-00611</param>
+    </offer>
+    <offer id="2865494909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rvd-10</url>
+      <name>РВД 07113-00306 Фитинг(М18)-Фитинг(М18)</name>
+      <price>920</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/rvd_07113-00306_fitingm18-fitingm18_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rvd_07113-00306_fitingm18-fitingm18_3.jpg</picture>
+      <description>РВД 07113-00306 Фитинг(М18)-Фитинг(М18), арт. 07113-00306. РВД передаёт рабочую жидкость под высоким давлением и устойчив к вибрациям. Фитинги М18 на обоих концах. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD16. Заменяйте при потливости и трещинах, чтобы не допустить прорыва и потери масла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>07113-00306</vendorCode>
+      <param name="Артикул">07113-00306</param>
+    </offer>
+    <offer id="2865495109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/rvd-11</url>
+      <name>РВД 07114-31012 Фланец(Диаметр 44мм)-Фланец(Диаметр 44мм)</name>
+      <price>1989</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/rvd_07114-31012_flanecdiametr_44mm-flanecdiametr_44mm_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/rvd_07114-31012_flanecdiametr_44mm-flanecdiametr_44mm_3.jpg</picture>
+      <description>РВД 07114-31012 Фланец(Диаметр 44мм)-Фланец(Диаметр 44мм), арт. 07114-31012. РВД передаёт рабочую жидкость под высоким давлением и устойчив к вибрациям. Фланцы диаметром 44 мм на обоих концах. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD16. Заменяйте при потливости и трещинах, чтобы не допустить прорыва и потери масла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>07114-31012</vendorCode>
+      <param name="Артикул">07114-31012</param>
+    </offer>
+    <offer id="2865495709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-gidrocilindra-pod-ema-otvala-2</url>
+      <name>Ремкомплект гидроцилиндра подъема отвала 16Y-62-51000T</name>
+      <price>943</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_gidrocilindra_podema_otvala_16y-62-51000t_1.jpg</picture>
+      <description>Ремкомплект гидроцилиндра подъема отвала, арт. 16Y-62-51000T. Комплект уплотнений для ремонта гидроцилиндра подъёма устраняет подтёки масла и потерю усилия. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD16. Меняйте комплектом, чтобы цилиндр держал давление и рабочее оборудование не опускалось само. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-62-51000T</vendorCode>
+      <param name="Артикул">16Y-62-51000T</param>
+    </offer>
+    <offer id="2865496109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/uplotnenie-9</url>
+      <name>Уплотнение 16Y-85-10000</name>
+      <price>212</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/16y-85-10000_uplotnenie_salnik_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-85-10000_uplotnenie_salnik_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-85-10000_uplotnenie_salnik_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-85-10000_uplotnenie_salnik_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-85-10000_uplotnenie_salnik_6.jpg</picture>
+      <description>Уплотнение, арт. 16Y-85-10000. Уплотнение защищает узел от пыли и влаги и поддерживает герметичность. Применяется в кабине бульдозера Shantui SD16. Замена изношенного уплотнения сохраняет защиту узла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>16Y-85-10000</vendorCode>
+      <param name="Артикул">16Y-85-10000</param>
+    </offer>
+    <offer id="2865496309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-31</url>
+      <name>Шестерня 16Y-18-00018</name>
+      <price>23950</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_16y-18-00018_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_16y-18-00018_1.jpg</picture>
+      <description>Шестерня, арт. 16Y-18-00018. Шестерня в системе управления поворотом и бортовом редукторе передаёт крутящий момент и рассчитана на высокие нагрузки. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD16. Износ зубьев даёт шум и потерю момента, замена вовремя защищает смежные детали. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-18-00018</vendorCode>
+      <param name="Артикул">16Y-18-00018</param>
+    </offer>
+    <offer id="2865496509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-20</url>
+      <name>Болт 01010-51650</name>
+      <price>80</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/01010-51650_bolt_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-51650_bolt_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-51650_bolt_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/01010-51650_bolt_1.jpg</picture>
+      <description>Болт, арт. 01010-51650. Крепёж в ходовой части надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в ходовой части бульдозера Shantui SD16. При ремонте заменяйте изношенный или деформированный крепёж. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>01010-51650</vendorCode>
+      <param name="Артикул">01010-51650</param>
+    </offer>
+    <offer id="2865496709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vtulka-30</url>
+      <name>Втулка 16Y-40-00006</name>
+      <price>1915</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-40-00006_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-40-00006_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-40-00006_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-40-00006_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vtulka_16y-40-00006_6.jpg</picture>
+      <description>Втулка, арт. 16Y-40-00006. Втулка в ходовой части принимает на себя трение и снижает износ соединения. Применяется в ходовой части бульдозера Shantui SD16. Замена изношенной втулки убирает люфт и продлевает ресурс соседних деталей. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>16Y-40-00006</vendorCode>
+      <param name="Артикул">16Y-40-00006</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

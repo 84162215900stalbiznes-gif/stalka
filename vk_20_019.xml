@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865095309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/uplotnenie-radiatora-sd16-23-32-komplekt</url>
+      <name>Уплотнение радиатора (комплект) SD16</name>
+      <price>100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/uplotnenie_radiatora_sd16_sd23_sd32_komplekt_175-03-c1333_175-03-c1334_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/uplotnenie_radiatora_sd16_sd23_sd32_komplekt_175-03-c1333_175-03-c1334_1.jpg</picture>
+      <description>Уплотнение радиатора (комплект), арт. SD16/23/32. Уплотнение радиатора закрывает зазоры и направляет воздух через соты радиатора. Применяется в двигательной установке бульдозера Shantui SD32. Замена обветшавшего уплотнения возвращает радиатору эффективность охлаждения. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>SD16/23/32</vendorCode>
+      <param name="Артикул">SD16/23/32</param>
+    </offer>
+    <offer id="2865095709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/homut</url>
+      <name>Хомут 6657-11-5590</name>
+      <price>105</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/07289-00095_homut_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/homut_6657-11-5590_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/homut_6657-11-5590_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/homut_6657-11-5590_3.jpg</picture>
+      <description>Хомут, арт. 6657-11-5590. Прочный крепёж рассчитан на высокие нагрузки спецтехники. Является частью системы двигательной установки бульдозера Shantui SD32. Замените изношенный или деформированный крепёж при ремонте, чтобы не рисковать узлом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>6657-11-5590</vendorCode>
+      <param name="Артикул">6657-11-5590</param>
+    </offer>
+    <offer id="2865095909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-rpn-sd22-32</url>
+      <name>Шайба РПН SD22/32 6623-21-4340</name>
+      <price>380</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_rpn_sd22_32_6623-21-4340_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_rpn_sd22_32_6623-21-4340_1.jpg</picture>
+      <description>Шайба РПН SD22/32, арт. 6623-21-4340. Крепёж в двигательной установке надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в двигательной установке бульдозера Shantui SD22 / SD32. При ремонте заменяйте изношенный или деформированный крепёж. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>6623-21-4340</vendorCode>
+      <param name="Артикул">6623-21-4340</param>
+    </offer>
+    <offer id="2865096109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shlang-obratki-topliva-sd32</url>
+      <name>Шланг обратки топлива SD32 24Y-04-30000 Фитинг(М22х1,5)-Фитинг(М22х1,5)</name>
+      <price>2387</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shlang_obratki_topliva_sd32_24y-04-30000_fitingm22h15-fitingm22h15_3.jpg</picture>
+      <description>Шланг обратки топлива SD32 24Y-04-30000 Фитинг(М22х1,5)-Фитинг(М22х1,5), арт. 24Y-04-30000. Топливный шланг подаёт топливо и устойчив к вибрациям. Фитинги М22х1,5 на обоих концах. Применяется в двигательной установке бульдозера Shantui SD32. Заменяйте при трещинах и подтёках, чтобы не потерять топливо. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>24Y-04-30000</vendorCode>
+      <param name="Артикул">24Y-04-30000</param>
+    </offer>
+    <offer id="2865096309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shlang-podachi-topliva-iz-baka-sd32</url>
+      <name>Шланг подачи топлива из бака SD32 24Y-04-40000 Фитинг(М22)-Фитинг(М22)</name>
+      <price>2376</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shlang_podachi_topliva_iz_baka_sd32_24y-04-40000_fitingm22-fitingm22_3.jpg</picture>
+      <description>Шланг подачи топлива из бака SD32 24Y-04-40000 Фитинг(М22)-Фитинг(М22), арт. 24Y-04-40000. Топливный шланг подаёт топливо и устойчив к вибрациям. Фитинги М22 на обоих концах. Применяется в двигательной установке бульдозера Shantui SD32. Заменяйте при трещинах и подтёках, чтобы не потерять топливо. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>24Y-04-40000</vendorCode>
+      <param name="Артикул">24Y-04-40000</param>
+    </offer>
+    <offer id="2865096509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/maslenka</url>
+      <name>Масленка 07020-00000</name>
+      <price>50</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/maslenka_07020-00000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/maslenka_07020-00000_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/maslenka_07020-00000_4.jpg</picture>
+      <description>Масленка, арт. 07020-00000. Пресс-масленка позволяет подать смазку в узел без разборки. Применяется в двигательной установке бульдозера Shantui SD32. Целая масленка — это своевременная смазка и меньший износ. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>07020-00000</vendorCode>
+      <param name="Артикул">07020-00000</param>
+    </offer>
+    <offer id="2865096709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/stekloochistitel-zadnij-v-sbore-sd22-23</url>
+      <name>Стеклоочиститель сборе задний в сборе SD22 SD23 23Y-56B-09000</name>
+      <price>6825</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/stekloochistitel_zadnij_v_sbore_sd22_23_23y-56b-09000_d2801-09520_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/stekloochistitel_zadnij_v_sbore_sd22_23_23y-56b-09000_d2801-09520_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/stekloochistitel_zadnij_v_sbore_sd22_23_23y-56b-09000_d2801-09520_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/stekloochistitel_zadnij_v_sbore_sd22_23_23y-56b-09000_d2801-09520_5.jpg</picture>
+      <description>Стеклоочиститель сборе задний в сборе SD22 SD23, арт. 23Y-56B-09000/D2801-09520. Задний стеклоочиститель в сборе очищает заднее стекло от воды и грязи. Применяется в кабине бульдозера Shantui SD22 / SD23. Исправный стеклоочиститель — обзор назад в дождь и снег. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>23Y-56B-09000/D2801-09520</vendorCode>
+      <param name="Артикул">23Y-56B-09000/D2801-09520</param>
+    </offer>
+    <offer id="2865096909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/stekloochistitel-perednij-v-sbore-sd22</url>
+      <name>Стеклоочиститель передний в сборе SD22 D2801-05010</name>
+      <price>6686</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/stekloochistitel_perednij_v_sbore_sd22_d2801-05010_d2801-09530_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/stekloochistitel_perednij_v_sbore_sd22_d2801-05010_d2801-09530_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/stekloochistitel_perednij_v_sbore_sd22_d2801-05010_d2801-09530_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/stekloochistitel_perednij_v_sbore_sd22_d2801-05010_d2801-09530_5.jpg</picture>
+      <description>Стеклоочиститель передний в сборе SD22, арт. D2801-05010/D2801-09530. Стеклоочиститель в сборе очищает переднее стекло от воды и грязи. Применяется в кабине бульдозера Shantui SD22. Исправный стеклоочиститель — безопасность в дождь и снег. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>D2801-05010/D2801-09530</vendorCode>
+      <param name="Артикул">D2801-05010/D2801-09530</param>
+    </offer>
+    <offer id="2865097309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/elektroprovodka-sd22-vdo</url>
+      <name>Электропроводка SD22 VDO 23Y-07B-00000</name>
+      <price>27446</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/elektroprovodka_sd22_vdo_23y-07b-00000_2.jpg</picture>
+      <description>Электропроводка SD22 VDO, арт. 23Y-07B-00000. Электропроводка (жгут проводов) соединяет электрические узлы и приборы машины. Применяется в электрической системе бульдозера Shantui SD22. Новая проводка убирает пропадание контактов и перебои в цепях. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>23Y-07B-00000</vendorCode>
+      <param name="Артикул">23Y-07B-00000</param>
+    </offer>
+    <offer id="2865097509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/elektroprovodka-sd22-murphy</url>
+      <name>Электропроводка SD22 Murphy 23Y-07C-00000</name>
+      <price>29570</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/elektroprovodka_sd22_murphy_23y-07c-00000_2.jpg</picture>
+      <description>Электропроводка SD22 Murphy, арт. 23Y-07C-00000. Электропроводка (жгут проводов) соединяет электрические узлы и приборы машины. Применяется в электрической системе бульдозера Shantui SD22. Новая проводка убирает пропадание контактов и перебои в цепях. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>23Y-07C-00000</vendorCode>
+      <param name="Артикул">23Y-07C-00000</param>
+    </offer>
+    <offer id="2865097709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/zashchita-stojki-ryhlitelya</url>
+      <name>Защита стойки рыхлителя 154-78-31330</name>
+      <price>3800</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/zashchita_stojki_ryhlitelya_154-78-31330_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zashchita_stojki_ryhlitelya_154-78-31330_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zashchita_stojki_ryhlitelya_154-78-31330_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zashchita_stojki_ryhlitelya_154-78-31330_1.jpg</picture>
+      <description>Защита стойки рыхлителя, арт. 154-78-31330. Защита закрывает стойку рыхлителя от износа и ударов. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD22. Своевременная замена сохраняет саму стойку. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-78-31330</vendorCode>
+      <param name="Артикул">154-78-31330</param>
+    </offer>
+    <offer id="2865098109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nozh-uglovoj-levyj-premium-stal</url>
+      <name>Нож угловой левый 150-70-21356 премиум сталь</name>
+      <price>6045</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/nozh_uglovoj_levyj_sd22_premium_stal_150-70-21356_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nozh_uglovoj_levyj_sd22_premium_stal_150-70-21356_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nozh_uglovoj_levyj_sd22_premium_stal_150-70-21356_3.jpg</picture>
+      <description>Нож угловой левый, арт. 150-70-21356. Угловой нож отвала принимает нагрузку при работе с грунтом и защищает угол отвала от износа. Исполнение: премиум сталь. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD22. Вовремя замените изношенный нож, чтобы не повредить отвал. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>150-70-21356 премиум сталь</vendorCode>
+      <param name="Артикул">150-70-21356 премиум сталь</param>
+    </offer>
+    <offer id="2865098309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nozh-uglovoj-pravyj-premium-stal</url>
+      <name>Нож угловой правый 150-70-21346 премиум сталь</name>
+      <price>6045</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/nozh_uglovoj_pravyj_sd22_premium_stal_150-70-21346_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nozh_uglovoj_pravyj_sd22_premium_stal_150-70-21346_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nozh_uglovoj_pravyj_sd22_premium_stal_150-70-21346_3.jpg</picture>
+      <description>Нож угловой правый, арт. 150-70-21346. Угловой нож отвала принимает нагрузку при работе с грунтом и защищает угол отвала от износа. Исполнение: премиум сталь. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD22. Вовремя замените изношенный нож, чтобы не повредить отвал. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>150-70-21346 премиум сталь</vendorCode>
+      <param name="Артикул">150-70-21346 премиум сталь</param>
+    </offer>
+    <offer id="2865098509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nozh-uglovoj-levyj</url>
+      <name>Нож угловой левый 150-70-21356</name>
+      <price>5250</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/nozh_uglovoj_levyj_sd22_150-70-21356_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nozh_uglovoj_levyj_sd22_150-70-21356_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nozh_uglovoj_levyj_sd22_150-70-21356_1.jpg</picture>
+      <description>Нож угловой левый, арт. 150-70-21356. Угловой нож отвала принимает нагрузку при работе с грунтом и защищает угол отвала от износа. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD22. Вовремя замените изношенный нож, чтобы не повредить отвал. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>150-70-21356</vendorCode>
+      <param name="Артикул">150-70-21356</param>
+    </offer>
+    <offer id="2865098709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nozh-uglovoj-pravyj</url>
+      <name>Нож угловой правый 150-70-21346</name>
+      <price>5070</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/nozh_uglovoj_pravyj_sd22_150-70-21346_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nozh_uglovoj_pravyj_sd22_150-70-21346_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nozh_uglovoj_pravyj_sd22_150-70-21346_3.jpg</picture>
+      <description>Нож угловой правый, арт. 150-70-21346. Угловой нож отвала принимает нагрузку при работе с грунтом и защищает угол отвала от износа. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD22. Вовремя замените изношенный нож, чтобы не повредить отвал. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>150-70-21346</vendorCode>
+      <param name="Артикул">150-70-21346</param>
+    </offer>
+    <offer id="2865099309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/palec-ryhlitelya</url>
+      <name>Палец рыхлителя 154-78-14173</name>
+      <price>5892</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/palec_ryhlitelya_154-78-14173_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/palec_ryhlitelya_154-78-14173_1.jpg</picture>
+      <description>Палец рыхлителя, арт. 154-78-14173. Палец рыхлителя образует шарнирное соединение и воспринимает ударные нагрузки. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD22. Замена изношенного пальца убирает люфт рыхлителя. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-78-14173</vendorCode>
+      <param name="Артикул">154-78-14173</param>
+    </offer>
+    <offer id="2865099909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/capfa-opora-krepleniya-brusa-otvala</url>
+      <name>Цапфа/опора крепления бруса отвала 154-70-13214</name>
+      <price>10478</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/capfa_154-70-13214_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/capfa_154-70-13214_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/capfa_154-70-13214_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/capfa_154-70-13214_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/capfa_154-70-13214_1.jpg</picture>
+      <description>Цапфа/опора крепления бруса отвала, арт. 154-70-13214. Цапфа — шарнирная ось, на которой качается отвал. Применяется в узлах отвала и рыхлителя бульдозера Shantui SD22. Износ цапфы даёт люфт отвала, замена возвращает точность работы. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>154-70-13214</vendorCode>
+      <param name="Артикул">154-70-13214</param>
+    </offer>
+    <offer id="2865100109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/bolt-vtulka-gajka-shajba</url>
+      <name>Болт+втулка+гайка+шайба 150-30-15563</name>
+      <price>1260</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/boltvtulkagajkashajba_150-30-15563_150-30-15553_01580-12410_01643-32460_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltvtulkagajkashajba_150-30-15563150-30-1555301580-1241001643-32460_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltvtulkagajkashajba_150-30-15563_150-30-15553_01580-12410_01643-32460_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltvtulkagajkashajba_150-30-15563_150-30-15553_01580-12410_01643-32460_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/boltvtulkagajkashajba_150-30-15563_150-30-15553_01580-12410_01643-32460_4.jpg</picture>
+      <description>Болт+втулка+гайка+шайба, арт. 150-30-15563/150-30-15553/01580-12410/01643-32460. Крепёж в ходовой части надёжно фиксирует детали и не ослабевает при вибрациях. Применяется в ходовой части бульдозера Shantui SD22. При ремонте заменяйте изношенный или деформированный крепёж. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>150-30-15563/150-30-15553/01580-12410/01643-32460</vendorCode>
+      <param name="Артикул">150-30-15563/150-30-15553/01580-12410/01643-32460</param>
+    </offer>
+    <offer id="2865100509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/mufta-soedenitelnaya-vtulka</url>
+      <name>Муфта соеденительная (втулка) 07332-01200</name>
+      <price>1150</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/mufta_soedenitelnaya_vtulka_07332-01200_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/mufta_soedenitelnaya_vtulka_07332-01200_1.jpg</picture>
+      <description>Муфта соеденительная (втулка), арт. 07332-01200. Соединительная муфта герметично соединяет гидравлические линии. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD22. Замена изношенной муфты исключает течи масла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>07332-01200</vendorCode>
+      <param name="Артикул">07332-01200</param>
+    </offer>
+    <offer id="2865100709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/mufta-soedineniya</url>
+      <name>Муфта соединения 07332-01400</name>
+      <price>870</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/mufta_soedineniya_07332-01400_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/mufta_soedineniya_07332-01400_1.jpg</picture>
+      <description>Муфта соединения, арт. 07332-01400. Соединительная муфта герметично соединяет гидравлические линии. Применяется в системе управления рабочим оборудованием бульдозера Shantui SD22. Замена изношенной муфты исключает течи масла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>07332-01400</vendorCode>
+      <param name="Артикул">07332-01400</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582909">Запчасти для двигателей</category>
+      <category id="346586309" parentId="346582909">Cummins NTA855C280, NTA855C360</category>
+      <category id="346586709" parentId="346582909">Weichai WD10, WD615, TD226, WP6G</category>
+    </categories>
+    <offers>
+    <offer id="2865181709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-kolenvala-zadnij-dvigatelya-deutz-td226b-6g-wp6g125e22-110-130-14-5</url>
+      <name>Сальник коленвала задний двигателя Deutz TD226B-6G/WP6G125E22 (110*130*14,5) 13022800</name>
+      <price>600</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_kolenvala_zadnij_dvigatelya_deutz_td226b-6g_wp6g125e22_110x130x145_13022800_12189888_13022805_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_kolenvala_zadnij_dvigatelya_deutz_td226b-6g_wp6g125e22_110x130x145_13022800_12189888_13022805_1.jpg</picture>
+      <description>Сальник коленвала задний двигателя Deutz TD226B-6G/WP6G125E22 (110*130*14,5), арт. 13022800/12189888/13022805. Уплотнение удерживает смазку внутри узла и защищает от грязи и влаги. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Хорошо иметь в запасе для плановых ремонтов. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>13022800/12189888/13022805</vendorCode>
+      <param name="Артикул">13022800/12189888/13022805</param>
+    </offer>
+    <offer id="2865181909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-perednij-kolenvala-wd10-wd615-95-115-12</url>
+      <name>Сальник передний коленвала WD10/WD615 (95*115*12) 61500010046</name>
+      <price>400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_perednij_kolenvala_wd10_wd615_95x115x12_61500010046_61500010037_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_perednij_kolenvala_wd10_wd615_95x115x12_61500010046_61500010037_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_perednij_kolenvala_wd10_wd615_95x115x12_61500010046_61500010037_1.jpg</picture>
+      <description>Сальник передний коленвала WD10/WD615 (95*115*12), арт. 61500010046/61500010037. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>61500010046/61500010037</vendorCode>
+      <param name="Артикул">61500010046/61500010037</param>
+    </offer>
+    <offer id="2865182109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/stakan-tolkatelya-wd10</url>
+      <name>Стакан толкателя WD10 61500050032</name>
+      <price>720</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/stakan_tolkatelya_wd10_61500050032_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/stakan_tolkatelya_wd10_61500050032_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/stakan_tolkatelya_wd10_61500050032_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/stakan_tolkatelya_wd10_61500050032_1.jpg</picture>
+      <description>Стакан толкателя WD10, арт. 61500050032. Конструктивная деталь надёжно удерживает узлы и воспринимает нагрузки при работе. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Небольшая деталь, которая защищает весь агрегат. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>61500050032</vendorCode>
+      <param name="Артикул">61500050032</param>
+    </offer>
+    <offer id="2865182309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/starter-sd16-wd10</url>
+      <name>Стартер SD16 WD10 612600090293</name>
+      <price>12678</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/starter_sd16_wd10_612600090293_wd61509qd_612600090561_612600090828_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_sd16_wd10_612600090293_wd61509qd_612600090561_612600090828_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_sd16_wd10_612600090293_wd61509qd_612600090561_612600090828_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_sd16_wd10_612600090293_wd61509qd_612600090561_612600090828_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_sd16_wd10_612600090293_wd61509qd_612600090561_612600090828_7.jpg</picture>
+      <description>Стартер SD16 WD10, арт. 612600090293/612600090561/612600090828. Точная сборка и качественные материалы рассчитаны на тяжёлые условия эксплуатации. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена возвращает технике мощность и надёжность. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>612600090293/612600090561/612600090828</vendorCode>
+      <param name="Артикул">612600090293/612600090561/612600090828</param>
+    </offer>
+    <offer id="2865182509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/starter-wd615-wd10-bendiks-zakrytyj-qd2827df-10-zub</url>
+      <name>Стартер WD615/WD10 612600090340 закрытый QD2827DF 10</name>
+      <price>22800</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/starter_wd615_wd10_bendiks_zakrytyj_qd2827df_10_zub_612600090340_612600090479_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_wd615_wd10_bendiks_zakrytyj_qd2827df_10_zub_612600090340_612600090479_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_wd615_wd10_bendiks_zakrytyj_qd2827df_10_zub_612600090340_612600090479_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_wd615_wd10_bendiks_zakrytyj_qd2827df_10_zub_612600090340_612600090479_5.jpg</picture>
+      <description>Стартер WD615/WD10, арт. 612600090340/612600090479 (бендикс закрытый QD2827DF 10 зуб). Точная сборка и качественные материалы рассчитаны на тяжёлые условия эксплуатации. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена возвращает технике мощность и надёжность. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>612600090340/612600090479 (бендикс закрытый QD2827DF 10 зуб)</vendorCode>
+      <param name="Артикул">612600090340/612600090479 (бендикс закрытый QD2827DF 10 зуб)</param>
+    </offer>
+    <offer id="2865182709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/starter-wd615-wd10-bendiks-otkrytyj-qd2827df-10-zub</url>
+      <name>Стартер WD615/WD10 612600090340 открытый QD2827DF 10</name>
+      <price>17050</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/starter_wd615_wd10_bendiks_otkrytyj_qd2827df_10_zub_612600090340_612600090479_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_wd615_wd10_bendiks_otkrytyj_qd2827df_10_zub_612600090340_612600090479_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_wd615_wd10_bendiks_otkrytyj_qd2827df_10_zub_612600090340_612600090479_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_wd615_wd10_bendiks_otkrytyj_qd2827df_10_zub_612600090340_612600090479_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/starter_wd615_wd10_bendiks_otkrytyj_qd2827df_10_zub_612600090340_612600090479_5.jpg</picture>
+      <description>Стартер WD615/WD10, арт. 612600090340/612600090479 (бендикс открытый QD2827DF 10 зуб). Надёжный узел для замены или ремонта. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена возвращает технике мощность и надёжность. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>612600090340/612600090479 (бендикс открытый QD2827DF 10 зуб)</vendorCode>
+      <param name="Артикул">612600090340/612600090479 (бендикс открытый QD2827DF 10 зуб)</param>
+    </offer>
+    <offer id="2865182909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/teploobmennik-maslyanyj-wd10-615</url>
+      <name>Теплообменник масляный WD10/615 VG1500010334</name>
+      <price>5215</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/teploobmennik_maslyanyj_wd10_615_vg1500010334_61500010334_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/teploobmennik_maslyanyj_wd10_615_vg1500010334_61500010334_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/teploobmennik_maslyanyj_wd10_615_vg1500010334_61500010334_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/teploobmennik_maslyanyj_wd10_615_vg1500010334_61500010334_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/teploobmennik_maslyanyj_wd10_615_vg1500010334_61500010334_6.jpg</picture>
+      <description>Теплообменник масляный WD10/615, арт. VG1500010334/61500010334. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена снижает риск простоя и дорогого ремонта. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>VG1500010334/61500010334</vendorCode>
+      <param name="Артикул">VG1500010334/61500010334</param>
+    </offer>
+    <offer id="2865183109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/termostat</url>
+      <name>Термостат 1118010</name>
+      <price>2717</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586309</categoryId>
+      <picture>https://stalbiznes.ru/d/termostat_1118010_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/termostat_1118010_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/termostat_1118010_1.jpg</picture>
+      <description>Термостат, арт. 1118010. Точная геометрия обеспечивает герметичность и стабильную работу системы. Устанавливается в двигательные установки CUMMINS NTA855C280 NTA855C360. Недорогая деталь, от которой зависит ресурс двигателя. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>1118010</vendorCode>
+      <param name="Артикул">1118010</param>
+    </offer>
+    <offer id="2865183309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/termostat-70-s-dvigatelya-yc6108-c6b125</url>
+      <name>Термостат (70 С) двигателя YC6108/C6B125 648-1306010A</name>
+      <price>700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/termostat_70_s_dvigatelya_yc6108_c6b125_648-1306010a_648-1306004_4110000561166_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/termostat_70_s_dvigatelya_yc6108_c6b125_648-1306010a_648-1306004_4110000561166_1.jpg</picture>
+      <description>Термостат (70 С) двигателя YC6108/C6B125, арт. 648-1306010A/648-1306004/4110000561166. Точная геометрия обеспечивает герметичность и стабильную работу системы. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Замена исправной детали защищает двигатель от перегрева и переохлаждения. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>648-1306010A/648-1306004/4110000561166</vendorCode>
+      <param name="Артикул">648-1306010A/648-1306004/4110000561166</param>
+    </offer>
+    <offer id="2865183509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/tnvd</url>
+      <name>ТНВД 612601080880</name>
+      <price>55009</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/tnvd_612601080880_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tnvd_612601080880_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tnvd_612601080880_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tnvd_612601080880_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tnvd_612601080880_1.jpg</picture>
+      <description>Тнвд, арт. 612601080880. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена снижает риск простоя и дорогого ремонта. Доставляем в Благовещенске до терминала любой удобной вам транспортной компании. Подбор по артикулу.</description>
+      <vendorCode>612601080880/</vendorCode>
+      <param name="Артикул">612601080880/</param>
+    </offer>
+    <offer id="2865183709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/tnvd-sd16</url>
+      <name>ТНВД SD16 612601080591</name>
+      <price>62400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/tnvd_sd16_612601080591_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tnvd_sd16_612601080591_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tnvd_sd16_612601080591_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tnvd_sd16_612601080591_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/tnvd_sd16_612601080591_1.jpg</picture>
+      <description>Тнвд SD16, арт. 612601080591. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Хороший выбор для ремонта и ТО. Организуем доставку до терминала любой удобной ТК в Благовещенске. Оформите заказ или позвоните менеджеру.</description>
+      <vendorCode>612601080591/</vendorCode>
+      <param name="Артикул">612601080591/</param>
+    </offer>
+    <offer id="2865184309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/trubka-maslyannogo-filtra</url>
+      <name>Трубка масляного фильтра 612600081333</name>
+      <price>1550</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/trubka_maslyannogo_filtra_612600081333_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trubka_maslyannogo_filtra_612600081333_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trubka_maslyannogo_filtra_612600081333_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trubka_maslyannogo_filtra_612600081333_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trubka_maslyannogo_filtra_612600081333_5.jpg</picture>
+      <description>Трубка маслянного фильтра, арт. 612600081333. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Организуем доставку до терминала любой удобной ТК в Благовещенске. Оформите заказ или позвоните менеджеру.</description>
+      <vendorCode>612600081333/</vendorCode>
+      <param name="Артикул">612600081333/</param>
+    </offer>
+    <offer id="2865184509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/trubka-obratki-topliva-plastik</url>
+      <name>Трубка обратки топлива пластик VG1500080095</name>
+      <price>850</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/trubka_obratki_topliva_plastik_vg1500080095_17m_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trubka_obratki_topliva_plastik_vg1500080095_17m_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trubka_obratki_topliva_plastik_vg1500080095_17m_6.jpg</picture>
+      <description>Трубка обратки топлива пластик, арт. VG1500080095. Деталь обеспечивает надёжную подачу рабочих сред в системе. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Подходит для ремонта и плановой замены. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>VG1500080095</vendorCode>
+      <param name="Артикул">VG1500080095</param>
+    </offer>
+    <offer id="2865184709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/trubka-toplivnaya-obratka</url>
+      <name>Трубка топливная (обратка) 612600081329</name>
+      <price>1200</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/trubka_toplivnaya_obratka_612600081329_612600080597_14m_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trubka_toplivnaya_obratka_612600081329_612600080597_14m_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/trubka_toplivnaya_obratka_612600081329_612600080597_14m_5.jpg</picture>
+      <description>Трубка топливная (обратка), арт. 612600081329/612600080597. Точная геометрия упрощает монтаж и гарантирует герметичность соединений. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Подходит для ремонта и плановой замены. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>612600081329/612600080597</vendorCode>
+      <param name="Артикул">612600081329/612600080597</param>
+    </offer>
+    <offer id="2865185109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/truboprovod-maslyanyj-turbokompressora-weichai-wd10g</url>
+      <name>Трубопровод масляный турбокомпрессора WD10G Патрубок-Фланец 612600070110</name>
+      <price>1130</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/truboprovod_maslyanyj_turbokompressora_weichai_wd10g_612600070110_patrubok_diametr_22mm-flanec_50mm_posadochnoe_3.jpg</picture>
+      <description>Трубопровод масляный турбокомпрессора Weichai WD10G 612600070110 Патрубок (Диаметр 22мм)-Фланец (50мм посадочное). Точная геометрия упрощает монтаж и гарантирует герметичность соединений. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Подходит для ремонта и плановой замены. Доставляем в Благовещенске до терминала любой удобной вам транспортной компании. Подбор по артикулу.</description>
+      <vendorCode>612600070110/</vendorCode>
+      <param name="Артикул">612600070110/</param>
+    </offer>
+    <offer id="2865185309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/turbina</url>
+      <name>Турбина 612601111010</name>
+      <price>22230</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/turbina_612601111010_61560113223_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbina_612601111010_61560113223_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbina_612601111010_61560113223_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbina_612601111010_61560113223_11.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbina_612601111010_61560113223_3.jpg</picture>
+      <description>Турбина, арт. 612601111010/61560113223. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена снижает риск простоя и дорогого ремонта. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>612601111010/61560113223</vendorCode>
+      <param name="Артикул">612601111010/61560113223</param>
+    </offer>
+    <offer id="2865185509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/turbokompressor-turbina-weichai-wd615-shantui-sd16-zoomlion-zd160-3</url>
+      <name>Турбокомпрессор (турбина) WD615 SD16 ZD160-3 612601111081</name>
+      <price>16500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/turbokompressor_turbina_wd615_sd16_zd160-3_612601111081_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_turbina_wd615_sd16_zd160-3_612601111081_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_turbina_wd615_sd16_zd160-3_612601111081_11.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_turbina_wd615_sd16_zd160-3_612601111081_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_turbina_wd615_sd16_zd160-3_612601111081_8.jpg</picture>
+      <description>Турбокомпрессор (турбина) WD615 SD16 ZD160-3, арт. 612601111081. Надёжный узел для замены или ремонта. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена возвращает технике мощность и надёжность. Доставка до терминала любой удобной транспортной компании в Благовещенске. Поможем подобрать деталь по артикулу.</description>
+      <vendorCode>612601111081/</vendorCode>
+      <param name="Артикул">612601111081/</param>
+    </offer>
+    <offer id="2865185909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/turbokompressor-wd10g</url>
+      <name>Турбокомпрессор WD10G 612601111069</name>
+      <price>16604</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/turbokompressor_wd10g_612601111069_612601110433_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_wd10g_612601111069_612601110433_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_wd10g_612601111069_612601110433_11.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_wd10g_612601111069_612601110433_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_wd10g_612601111069_612601110433_12.jpg</picture>
+      <description>Турбокомпрессор WD10G, арт. 612601111069/612601110433. Агрегат или деталь двигателя и силовой установки обеспечивает стабильную работу машины. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Хороший выбор для ремонта с расчётом на долгий ресурс. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>612601111069/612601110433</vendorCode>
+      <param name="Артикул">612601111069/612601110433</param>
+    </offer>
+    <offer id="2865186109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/forsunka-kbel</url>
+      <name>Форсунка KBEL 132P31</name>
+      <price>2650</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/forsunka_kbel_132p31_61560080178_612600080324_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/forsunka_kbel_132p31_61560080178_612600080324_1.jpg</picture>
+      <description>Форсунка KBEL, арт. 132P31/61560080178/612600080324. Точная сборка и качественные материалы рассчитаны на тяжёлые условия эксплуатации. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена возвращает технике мощность и надёжность. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>132P31/61560080178/612600080324</vendorCode>
+      <param name="Артикул">132P31/61560080178/612600080324</param>
+    </offer>
+    <offer id="2865186309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/forsunka-wd10g-wd615</url>
+      <name>Форсунка WD10G/WD615 KBEL132P110</name>
+      <price>1916</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346586709</categoryId>
+      <picture>https://stalbiznes.ru/d/forsunka_wd10g_wd615_kbel132p110_61560080305_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/forsunka_wd10g_wd615_kbel132p110_61560080305_1.jpg</picture>
+      <description>Форсунка WD10G/WD615, арт. KBEL132P110/61560080305. Надёжный узел для замены или ремонта. Устанавливается в двигательные установки WEICHAI WD10 WD615 TD226 WP6G. Своевременная замена возвращает технике мощность и надёжность. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>KBEL132P110/61560080305</vendorCode>
+      <param name="Артикул">KBEL132P110/61560080305</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

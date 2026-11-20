@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582709">Фильтры для спецтехники</category>
+      <category id="346585109" parentId="346582709">Фильтры воздушные</category>
+      <category id="346585509" parentId="346582709">Фильтры топливные</category>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="3538938909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-28</url>
+      <name>Фильтр топливный 4650996</name>
+      <price>3400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/4650996_filtr_toplivnyj_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/4650996_filtr_toplivnyj_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/4650996_filtr_toplivnyj_5.jpg</picture>
+      <description>Фильтр топливный, арт. 4650996. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>4650996</vendorCode>
+      <param name="Артикул">4650996</param>
+    </offer>
+    <offer id="3538956309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-toplivnyj-29</url>
+      <name>Фильтр топливный 4587259</name>
+      <price>4840</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585509</categoryId>
+      <picture>https://stalbiznes.ru/d/4587259_filtr_toplivnyj_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/4587259_filtr_toplivnyj_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/4587259_filtr_toplivnyj_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/4587259_filtr_toplivnyj_1.jpg</picture>
+      <description>Фильтр топливный, арт. 4587259. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>4587259</vendorCode>
+      <param name="Артикул">4587259</param>
+    </offer>
+    <offer id="3539067109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/trubka-5</url>
+      <name>Трубка 175-49-2259</name>
+      <price>2640</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/175-49-2259_trubka_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-49-2259_trubka_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-49-2259_trubka_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-49-2259_trubka_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-49-2259_trubka_1.jpg</picture>
+      <description>Трубка, арт. 175-49-2259. Трубка в системе управления поворотом и бортовом редукторе обеспечивает герметичную подачу рабочей жидкости. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Замена трубки с трещинами или течью исключает потерю масла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Деталь есть в наличии, отгрузка без ожидания. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>175-49-2259</vendorCode>
+      <param name="Артикул">175-49-2259</param>
+    </offer>
+    <offer id="3539161709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/homut-1</url>
+      <name>Хомут 07289-00095</name>
+      <price>105</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/07289-00095_homut_1.jpg</picture>
+      <description>Хомут, арт. 07289-00095. Прочный крепёж рассчитан на высокие нагрузки спецтехники. Мелочь, которую удобно заказать вместе с основной деталью. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>07289-00095</vendorCode>
+      <param name="Артикул">07289-00095</param>
+    </offer>
+    <offer id="3539209909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/trubka-6</url>
+      <name>Трубка 175-49-21112</name>
+      <price>8305</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/175-49-21112_trubka_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-49-21112_trubka_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-49-21112_trubka_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/175-49-21112_trubka_1.jpg</picture>
+      <description>Трубка, арт. 175-49-21112. Трубка в системе управления поворотом и бортовом редукторе обеспечивает герметичную подачу рабочей жидкости. Применяется в системе управления поворотом и бортовом редукторе бульдозера Shantui SD32. Замена трубки с трещинами или течью исключает потерю масла. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Запчасть из наличия, поэтому не придётся ждать поставки. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>175-49-21112</vendorCode>
+      <param name="Артикул">175-49-21112</param>
+    </offer>
+    <offer id="3862866709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gidrotransformator-v-sbore-sd22-yj409a-154-13-41002-23y-11b-0000</url>
+      <name>Гидротрансформатор в сборе SD22 (YJ409A) 154-13-41002/23Y-11B-0000</name>
+      <price>145000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/yj409a_154-13-41002_23y-11b-0000_gidrotransformator_v_sbore_sd22_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/yj409a_154-13-41002_23y-11b-0000_gidrotransformator_v_sbore_sd22_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/yj409a_154-13-41002_23y-11b-0000_gidrotransformator_v_sbore_sd22_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/yj409a_154-13-41002_23y-11b-0000_gidrotransformator_v_sbore_sd22_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/yj409a_154-13-41002_23y-11b-0000_gidrotransformator_v_sbore_sd22_5.jpg</picture>
+      <description>Гидротрансформатор в сборе SD22 (YJ409A) 154-13-41002/23Y-11B-0000, арт. (YJ409A) 154-13-41002/23Y-11B-0000. Гидротрансформатор в сборе плавно передаёт и преобразует крутящий момент от двигателя на коробку передач. Применяется в гидротрансформаторе и коробке передач бульдозера Shantui SD22. Исправный гидротрансформатор — это уверенная тяга, плавный старт и нормальная температура масла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>(YJ409A) 154-13-41002/23Y-11B-0000</vendorCode>
+      <param name="Артикул">(YJ409A) 154-13-41002/23Y-11B-0000</param>
+    </offer>
+    <offer id="3889210709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/doukon-malyj-3</url>
+      <name>Доукон малый 0A21022+0A21023</name>
+      <price>2600</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/doukon_malyj_0a21022_0a21023_1.jpg</picture>
+      <description>Доукон малый, арт. 0A21022+0A21023. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Хороший выбор для ремонта и ТО. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>0A21022+0A21023</vendorCode>
+      <param name="Артикул">0A21022+0A21023</param>
+    </offer>
+    <offer id="3889211909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/master-zveno-sd32-d155-228ra-000t1b-228ma-000t1b</url>
+      <name>Мастер звено SD32 D155 228RA-000T1B 228MA-000T1B</name>
+      <price>46000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/master_zveno_sd32_d155_228ra-000t1b_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/master_zveno_sd32_d155_228ra-000t1b_1.jpg</picture>
+      <description>Мастер звено SD32 D155 228RA-000T1B 228MA-000T1B, арт. 228RA-000T1B 228MA-000T1B. Мастер-звено позволяет разъединить и соединить гусеничную цепь при ремонте или замене. Применяется в ходовой части бульдозера Shantui SD32. Упрощает обслуживание ходовой и сокращает простой машины. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Работаем с запчастями из наличия. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>228RA-000T1B 228MA-000T1B</vendorCode>
+      <param name="Артикул">228RA-000T1B 228MA-000T1B</param>
+    </offer>
+    <offer id="3889898509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-11k9-21310-11k9-21320-60c1561-60c1562-st40137ab-p627763-p628203</url>
+      <name>Фильтр воздушный 11K9-21310</name>
+      <price>4890</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_11k9-21310_11k9-21320_60c1561_60c1562_st40137ab_p627763_p628203_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_11k9-21310_11k9-21320_60c1561_60c1562_st40137ab_p627763_p628203_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_11k9-21310_11k9-21320_60c1561_60c1562_st40137ab_p627763_p628203_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_11k9-21310_11k9-21320_60c1561_60c1562_st40137ab_p627763_p628203_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_11k9-21310_11k9-21320_60c1561_60c1562_st40137ab_p627763_p628203_1.jpg</picture>
+      <description>Фильтр воздушный, арт. 11K9-21310/11K9-21320/60C1561/60C1562/ST40137AB/P627763/P628203/11K9-21310/11K9-21320/60C1561/60C156. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>11K9-21310/11K9-21320/60C1561/60C1562/ST40137AB/P627763/P628203/11K9-21310/11K9-21320/60C1561/60C156</vendorCode>
+      <param name="Артикул">11K9-21310/11K9-21320/60C1561/60C1562/ST40137AB/P627763/P628203/11K9-21310/11K9-21320/60C1561/60C156</param>
+    </offer>
+    <offer id="3890069309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-18</url>
+      <name>Фильтр воздушный KL3046</name>
+      <price>4300</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_kl3046_h01192023014a0_h01192023018a0_h4119218014_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_kl3046_h01192023014a0_h01192023018a0_h4119218014_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_kl3046_h01192023014a0_h01192023018a0_h4119218014_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_kl3046_h01192023014a0_h01192023018a0_h4119218014_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_kl3046_h01192023014a0_h01192023018a0_h4119218014_7.jpg</picture>
+      <description>Фильтр воздушный, арт. KL3046/H01192023014A0/H01192023018A0/H4119218014. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>KL3046/H01192023014A0/H01192023018A0/H4119218014</vendorCode>
+      <param name="Артикул">KL3046/H01192023014A0/H01192023018A0/H4119218014</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582709">Фильтры для спецтехники</category>
+      <category id="346585109" parentId="346582709">Фильтры воздушные</category>
+      <category id="346585309" parentId="346582709">Фильтры масляные</category>
+    </categories>
+    <offers>
+    <offer id="2865534709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-maslyanyj-3</url>
+      <name>Фильтр масляный ST10712</name>
+      <price>482</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585309</categoryId>
+      <picture>https://stalbiznes.ru/d/st10712_jx1012_640-1012210-937_yc6108_stal_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st10712_jx1012_640-1012210-937_yc6108_stal_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st10712_jx1012_640-1012210-937_yc6108_stal_4.jpg</picture>
+      <description>Фильтр масляный, арт. ST10712/JX1012/640-1012210-937/ YC6108 Stal. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические агрегаты и двигательные установки. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST10712/JX1012/640-1012210-937/ YC6108 Stal</vendorCode>
+      <param name="Артикул">ST10712/JX1012/640-1012210-937/ YC6108 Stal</param>
+    </offer>
+    <offer id="2865535109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-maslyanyj-5</url>
+      <name>Фильтр масляный LF777</name>
+      <price>730</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585309</categoryId>
+      <picture>https://stalbiznes.ru/d/lf777_3313283_3889311_st10805_c5702_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/lf777_3313283_3889311_st10805_c5702_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/lf777_3313283_3889311_st10805_c5702_3.jpg</picture>
+      <description>Фильтр масляный, арт. LF777/3313283/3889311/ST10805/C5702. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические агрегаты и двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>LF777/3313283/3889311/ST10805/C5702</vendorCode>
+      <param name="Артикул">LF777/3313283/3889311/ST10805/C5702</param>
+    </offer>
+    <offer id="2865535309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-maslyanyj-6</url>
+      <name>Фильтр масляный ST10502</name>
+      <price>744</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585309</categoryId>
+      <picture>https://stalbiznes.ru/d/st10502_21707132_jx502_p550425_c-5717_lf3654_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st10502_21707132_jx502_p550425_c-5717_lf3654_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st10502_21707132_jx502_p550425_c-5717_lf3654_3.jpg</picture>
+      <description>Фильтр масляный, арт. ST10502/21707132/JX502/P550425/C-5717/LF3654. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в гидравлические агрегаты и двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>ST10502/21707132/JX502/P550425/C-5717/LF3654</vendorCode>
+      <param name="Артикул">ST10502/21707132/JX502/P550425/C-5717/LF3654</param>
+    </offer>
+    <offer id="2865535509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-maslyanyj-7</url>
+      <name>Фильтр масляный ST10019</name>
+      <price>1133</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585309</categoryId>
+      <picture>https://stalbiznes.ru/d/st10019_322-3154_322-3155_stal_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st10019_322-3154_322-3155_stal_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st10019_322-3154_322-3155_stal_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st10019_322-3154_322-3155_stal_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st10019_322-3154_322-3155_stal_3.jpg</picture>
+      <description>Фильтр масляный, арт. ST10019/322-3154/322-3155 Stal. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в гидравлические агрегаты и двигательные установки. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST10019/322-3154/322-3155 Stal</vendorCode>
+      <param name="Артикул">ST10019/322-3154/322-3155 Stal</param>
+    </offer>
+    <offer id="2865535709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-maslyanyj-8</url>
+      <name>Фильтр масляный ST39525</name>
+      <price>1547</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585309</categoryId>
+      <picture>https://stalbiznes.ru/d/st39525_4630525_jx9525_hc2709_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st39525_4630525_jx9525_hc2709_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st39525_4630525_jx9525_hc2709_3.jpg</picture>
+      <description>Фильтр масляный, арт. ST39525/4630525/JX9525/HC2709. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в гидравлические агрегаты и двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST39525/4630525/JX9525/HC2709</vendorCode>
+      <param name="Артикул">ST39525/4630525/JX9525/HC2709</param>
+    </offer>
+    <offer id="2865535909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-maslyanyj-9</url>
+      <name>Фильтр масляный ST10018</name>
+      <price>348</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585309</categoryId>
+      <picture>https://stalbiznes.ru/d/st10018_jx85100d_jx0810b_wb202_stal_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st10018_jx85100d_jx0810b_wb202_stal_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st10018_jx85100d_jx0810b_wb202_stal_4.jpg</picture>
+      <description>Фильтр масляный, арт. ST10018/JX85100D (JX0810B/WB202)/STAL. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические агрегаты и двигательные установки. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>ST10018/JX85100D (JX0810B/WB202)/STAL</vendorCode>
+      <param name="Артикул">ST10018/JX85100D (JX0810B/WB202)/STAL</param>
+    </offer>
+    <offer id="2865536109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-maslyanyj-10</url>
+      <name>Фильтр масляный ST10805</name>
+      <price>717</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585309</categoryId>
+      <picture>https://stalbiznes.ru/d/st10805_lf777_c5702_stal_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st10805_lf777_c5702_stal_3.jpg</picture>
+      <description>Фильтр масляный, арт. ST10805/LF777/C5702/Stal. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические агрегаты и двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>ST10805/LF777/C5702/Stal</vendorCode>
+      <param name="Артикул">ST10805/LF777/C5702/Stal</param>
+    </offer>
+    <offer id="2865536509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-maslyanyj-12</url>
+      <name>Фильтр масляный SFO6650</name>
+      <price>700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585309</categoryId>
+      <picture>https://stalbiznes.ru/d/sfo6650_4897898_st13261_lf16015_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/sfo6650_4897898_st13261_lf16015_3.jpg</picture>
+      <description>Фильтр масляный, арт. SFO6650/4897898/ST13261/LF16015. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в гидравлические агрегаты и двигательные установки. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>SFO6650/4897898/ST13261/LF16015</vendorCode>
+      <param name="Артикул">SFO6650/4897898/ST13261/LF16015</param>
+    </offer>
+    <offer id="2865536709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-maslyanyj-13</url>
+      <name>Фильтр масляный ST11356</name>
+      <price>1135</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585309</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_maslyanyj_st11356_jx1343_jx1356_26312-83c10_c2811_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_maslyanyj_st11356_jx1343_jx1356_26312-83c10_c2811_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_maslyanyj_st11356_jx1343_jx1356_26312-83c10_c2811_4.jpg</picture>
+      <description>Фильтр масляный, арт. ST11356/JX1343/JX1356/26312-83C10/C2811. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические агрегаты и двигательные установки. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST11356/JX1343/JX1356/26312-83C10/C2811</vendorCode>
+      <param name="Артикул">ST11356/JX1343/JX1356/26312-83C10/C2811</param>
+    </offer>
+    <offer id="2865536909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-maslyanyj-14</url>
+      <name>Фильтр масляный JX0818</name>
+      <price>365</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585309</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_maslyanyj_jx0818_61000070005_1000424655_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_maslyanyj_jx0818_61000070005_1000424655_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_maslyanyj_jx0818_61000070005_1000424655_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_maslyanyj_jx0818_61000070005_1000424655_2.jpg</picture>
+      <description>Фильтр масляный, арт. JX0818/61000070005/1000424655. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в гидравлические агрегаты и двигательные установки. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>JX0818/61000070005/1000424655</vendorCode>
+      <param name="Артикул">JX0818/61000070005/1000424655</param>
+    </offer>
+    <offer id="2865537109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-transmissii-1</url>
+      <name>Фильтр трансмиссии 16Y-75-23200</name>
+      <price>435</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585309</categoryId>
+      <picture>https://stalbiznes.ru/d/16y-75-23200_175-49-11580_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-75-23200_175-49-11580_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-75-23200_175-49-11580_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/16y-75-23200_175-49-11580_3.jpg</picture>
+      <description>Фильтр трансмиссии, арт. 16Y-75-23200/175-49-11580. Качественная фильтрация сохраняет чистоту рабочих сред и ресурс агрегатов. Устанавливается в гидравлические агрегаты и двигательные установки. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>16Y-75-23200/175-49-11580</vendorCode>
+      <param name="Артикул">16Y-75-23200/175-49-11580</param>
+    </offer>
+    <offer id="2865537309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-1</url>
+      <name>Фильтр воздушный S740506AB</name>
+      <price>3211</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_s740506ab_st506ab_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_s740506ab_st506ab_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_s740506ab_st506ab_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_s740506ab_st506ab_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_s740506ab_st506ab_5.jpg</picture>
+      <description>Фильтр воздушный, арт. S740506AB/ST506AB. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в двигательные установки. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>S740506AB/ST506AB</vendorCode>
+      <param name="Артикул">S740506AB/ST506AB</param>
+    </offer>
+    <offer id="2865537909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-4</url>
+      <name>Фильтр воздушный ST40639AB</name>
+      <price>2229</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/st40639ab_af2558925624_a8604-s_filtr_vozdushnyj_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st40639ab_af2558925624_a8604-s_filtr_vozdushnyj_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st40639ab_af2558925624_a8604-s_filtr_vozdushnyj_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st40639ab_af2558925624_a8604-s_filtr_vozdushnyj_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st40639ab_af2558925624_a8604-s_filtr_vozdushnyj_1.jpg</picture>
+      <description>Фильтр воздушный, арт. ST40639AB/P536492+P536457/AF25624+AF25589/131-8821. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>ST40639AB/P536492+P536457/AF25624+AF25589/131-8821</vendorCode>
+      <param name="Артикул">ST40639AB/P536492+P536457/AF25624+AF25589/131-8821</param>
+    </offer>
+    <offer id="2865538109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-5</url>
+      <name>Фильтр воздушный ST40154AB</name>
+      <price>2868</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/st40154ab_k2440_612600114993_stal_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st40154ab_k2440_612600114993_stal_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st40154ab_k2440_612600114993_stal_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st40154ab_k2440_612600114993_stal_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/st40154ab_k2440_612600114993_stal_8.jpg</picture>
+      <description>Фильтр воздушный, арт. ST40154AB/К2440/612600114993 stal. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в двигательные установки. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ST40154AB/К2440/612600114993 stal</vendorCode>
+      <param name="Артикул">ST40154AB/К2440/612600114993 stal</param>
+    </offer>
+    <offer id="2865538509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-7</url>
+      <name>Фильтр воздушный AF4504</name>
+      <price>3100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_6127-81-7412_6127-81-7413_af4504m_af1791_600-181-4501_st729ab_st40729ab_r145702_stal_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_6127-81-7412_6127-81-7413_af4504m_af1791_600-181-4501_st729ab_st40729ab_r145702_stal_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_6127-81-7412_6127-81-7413_af4504m_af1791_600-181-4501_st729ab_st40729ab_r145702_stal_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_6127-81-7412_6127-81-7413_af4504m_af1791_600-181-4501_st729ab_st40729ab_r145702_stal_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_6127-81-7412_6127-81-7413_af4504m_af1791_600-181-4501_st729ab_st40729ab_r145702_stal_3.jpg</picture>
+      <description>Фильтр воздушный, арт. AF4504/AF1791/6127-81-7412+6128-81-7320. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в двигательные установки. Держите запас на складе, чтобы плановое ТО не превращалось в простой. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>AF4504/AF1791/6127-81-7412+6128-81-7320</vendorCode>
+      <param name="Артикул">AF4504/AF1791/6127-81-7412+6128-81-7320</param>
+    </offer>
+    <offer id="2865539109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-10</url>
+      <name>Фильтр воздушный KW2139</name>
+      <price>1284</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/kw2139_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kw2139_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kw2139_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kw2139_6.jpg</picture>
+      <description>Фильтр воздушный, арт. KW2139. Расходный элемент, который работает на каждой смене и защищает технику изнутри. Устанавливается в двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>KW2139</vendorCode>
+      <param name="Артикул">KW2139</param>
+    </offer>
+    <offer id="2865539309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-11</url>
+      <name>Фильтр воздушный K3038</name>
+      <price>2142</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_k3038_860126531_af928m_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_k3038_860126531_af928m_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_k3038_860126531_af928m_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_k3038_860126531_af928m_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/filtr_vozdushnyj_k3038_860126531_af928m_1.jpg</picture>
+      <description>Фильтр воздушный, арт. K3038/ 860126531/AF928M. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>K3038/ 860126531/AF928M</vendorCode>
+      <param name="Артикул">K3038/ 860126531/AF928M</param>
+    </offer>
+    <offer id="2865539509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-12</url>
+      <name>Фильтр воздушный KW2640 ОРИГИНАЛ</name>
+      <price>2021</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/kw2640_612600110540_4110000589016_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kw2640_612600110540_4110000589016_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kw2640_612600110540_4110000589016_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kw2640_612600110540_4110000589016_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kw2640_612600110540_4110000589016_5.jpg</picture>
+      <description>Фильтр воздушный, арт. KW2640/612600110540/4110000589016 ОРИГИНАЛ. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>KW2640/612600110540/4110000589016 ОРИГИНАЛ</vendorCode>
+      <param name="Артикул">KW2640/612600110540/4110000589016 ОРИГИНАЛ</param>
+    </offer>
+    <offer id="2865539709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-13</url>
+      <name>Фильтр воздушный KW2640</name>
+      <price>1352</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/kw2640_612600110540_4110000589016_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kw2640_612600110540_4110000589016_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kw2640_612600110540_4110000589016_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kw2640_612600110540_4110000589016_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kw2640_612600110540_4110000589016_7.jpg</picture>
+      <description>Фильтр воздушный, арт. KW2640/612600110540/4110000589016. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в двигательные установки. Своевременная замена обходится в разы дешевле ремонта из-за загрязнённого масла или топлива. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>KW2640/612600110540/4110000589016</vendorCode>
+      <param name="Артикул">KW2640/612600110540/4110000589016</param>
+    </offer>
+    <offer id="2865539909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/filtr-vozdushnyj-14</url>
+      <name>Фильтр воздушный KW2833</name>
+      <price>1352</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346585109</categoryId>
+      <picture>https://stalbiznes.ru/d/kw2833_a-5549_a-5550_860117355_k2833_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kw2833_a-5549_a-5550_860117355_k2833_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kw2833_a-5549_a-5550_860117355_k2833_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kw2833_a-5549_a-5550_860117355_k2833_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/kw2833_a-5549_a-5550_860117355_k2833_4.jpg</picture>
+      <description>Фильтр воздушный, арт. KW2833/A-5549/A-5550/860117355/K2833. Фильтр задерживает загрязнения и защищает дорогие узлы от абразивного износа. Устанавливается в двигательные установки. Меняйте по регламенту ТО, и двигатель с гидравликой скажут спасибо долгим ресурсом. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>KW2833/A-5549/A-5550/860117355/K2833</vendorCode>
+      <param name="Артикул">KW2833/A-5549/A-5550/860117355/K2833</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

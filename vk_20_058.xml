@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346584509" parentId="346582109">XCMG LW300 и ZL30</category>
+      <category id="346584709" parentId="346582109">XCMG LW500 и ZL50</category>
+    </categories>
+    <offers>
+    <offer id="2865293509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-sochleneniya-ramy-xcmg-zl50gn</url>
+      <name>Ремкомплект сочленения рамы XCMG ZL50GN ZL50GNJJXLB</name>
+      <price>23515</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_sochleneniya_ramy_xcmg_zl50gn_zl50gnjjxlb_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_sochleneniya_ramy_xcmg_zl50gn_zl50gnjjxlb_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_sochleneniya_ramy_xcmg_zl50gn_zl50gnjjxlb_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_sochleneniya_ramy_xcmg_zl50gn_zl50gnjjxlb_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_sochleneniya_ramy_xcmg_zl50gn_zl50gnjjxlb_8.jpg</picture>
+      <description>Ремкомплект сочленения рамы XCMG ZL50GN, арт. ZL50GNJJXLB. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Хорошо иметь в запасе для плановых ремонтов. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>ZL50GNJJXLB</vendorCode>
+      <param name="Артикул">ZL50GNJJXLB</param>
+    </offer>
+    <offer id="2865293709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-supporta-kolodka-kvadrat-11-21-4120001739052-4120001739053</url>
+      <name>Ремкомплект суппорта (колодка квадрат 11*21) 4120001739052/4120001739053 250200143XLB</name>
+      <price>390</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_supporta_kolodka_kvadrat_11x21_4120001739052_4120001739053_250200143xlb_4120001739055_1.jpg</picture>
+      <description>Ремкомплект суппорта (колодка квадрат 11*21) 4120001739052/4120001739053, арт. 250200143XLB/4120001739055. Уплотнение удерживает смазку внутри узла и защищает от грязи и влаги. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>250200143XLB/4120001739055</vendorCode>
+      <param name="Артикул">250200143XLB/4120001739055</param>
+    </offer>
+    <offer id="2865293909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-tormoznogo-supporta-kolodka-polumesyac-655d-xcmg-zl30g-zl50g-l-w041200040-w041200050</url>
+      <name>Ремкомплект тормозного суппорта 655D/XCMG ZL30G/ZL50G/L 75700432A-1</name>
+      <price>300</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/w041200040w041200050_75700432a-1757004387570043953000010_1.jpg</picture>
+      <description>Ремкомплект тормозного суппорта (колодка полумесяц) 655D/XCMG ZL30G/ZL50G/L (W041200040+W041200050), арт. 75700432A-1(75700438+75700439+53000010). Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Хорошо иметь в запасе для плановых ремонтов. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>75700432A-1(75700438+75700439+53000010)</vendorCode>
+      <param name="Артикул">75700432A-1(75700438+75700439+53000010)</param>
+    </offer>
+    <offer id="2865294109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-85-120-12</url>
+      <name>Сальник 85*120*12 803164082</name>
+      <price>260</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_85x120x12_803164082_803169000_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_85x120x12_803164082_803169000_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_85x120x12_803164082_803169000_3.jpg</picture>
+      <description>Сальник 85*120*12, арт. 803164082/803169248. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>803164082/803169248</vendorCode>
+      <param name="Артикул">803164082/803169248</param>
+    </offer>
+    <offer id="2865294309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-bloka-upravleniya-jb2600-pd18h30h10</url>
+      <name>Сальник блока управления JB2600-PD 18*30*10 4030000635</name>
+      <price>69</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/4030000635_4120000064026_salnik_bloka_upravleniya_jb2600-pd18h30h10_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/4030000635_4120000064026_salnik_bloka_upravleniya_jb2600-pd18h30h10_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/4030000635_4120000064026_salnik_bloka_upravleniya_jb2600-pd18h30h10_1.jpg</picture>
+      <description>Сальник блока управления JB2600-PD 18*30*10, арт. 4030000635/4120000064026. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Хорошо иметь в запасе для плановых ремонтов. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>4030000635/4120000064026</vendorCode>
+      <param name="Артикул">4030000635/4120000064026</param>
+    </offer>
+    <offer id="2865294509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/salnik-kovsha-lw500f-80-100-10</url>
+      <name>Сальник ковша LW500F (80*100*10) 803164070</name>
+      <price>250</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/salnik_kovsha_lw500f_80x100x10_803164070_gb9877_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_kovsha_lw500f_80x100x10_803164070_gb9877_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/salnik_kovsha_lw500f_80x100x10_803164070_gb9877_3.jpg</picture>
+      <description>Сальник ковша LW500F (80*100*10), арт. 803164070/GB9877.1-88. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Недорогая позиция, которая спасает дорогостоящие агрегаты. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>803164070/GB9877.1-88</vendorCode>
+      <param name="Артикул">803164070/GB9877.1-88</param>
+    </offer>
+    <offer id="2865294709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/sidene-operatora-lw500f</url>
+      <name>Сиденье оператора LW500F 801968889 XGZY01-V (посадочное 20х26см)</name>
+      <price>25200</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/sidene_operatora_lw500f_801968889_xgzy01-v_posadochnoe_20h26sm_2.jpg</picture>
+      <description>Сиденье оператора LW500F 801968889 XGZY01-V (посадочное 20х26см), арт. 801968889/XGZY01-V. Точные размеры упрощают установку, а прочность рассчитана на работу на площадке. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Меньше усталости оператора и выше безопасность. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>801968889/XGZY01-V</vendorCode>
+      <param name="Артикул">801968889/XGZY01-V</param>
+    </offer>
+    <offer id="2865294909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/support-tormoznoj-kolodka-polumesyac-lw300f-zl40-12-4-3c-jf-a-sm-01</url>
+      <name>Суппорт тормозной выход 12мм LW300F ZL40.12.4-3C JF.A.SM.01 75700432A-1</name>
+      <price>11400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_kolodka_polumesyac_6_otv_pod_rezbu_otv_12mm_lw300f_zl40124-3c_jfasm01_75700432a-1_72006035_275100243_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_kolodka_polumesyac_6_otv_pod_rezbu_otv_12mm_lw300f_zl40124-3c_jfasm01_75700432a-1_72006035_275100243_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_kolodka_polumesyac_6_otv_pod_rezbu_otv_12mm_lw300f_zl40124-3c_jfasm01_75700432a-1_72006035_275100243_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_kolodka_polumesyac_6_otv_pod_rezbu_otv_12mm_lw300f_zl40124-3c_jfasm01_75700432a-1_72006035_275100243_3.jpg</picture>
+      <description>Суппорт тормозной (колодка полумесяц 6 отв. под резьбу) выход 12мм LW300F ZL40.12.4-3C JF.A.SM.01, арт. 75700432A-1/72006035/275100243. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Хороший выбор для ремонта и ТО. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>75700432A-1/72006035/275100243</vendorCode>
+      <param name="Артикул">75700432A-1/72006035/275100243</param>
+    </offer>
+    <offer id="2865295109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/support-tormoznoj-changlin</url>
+      <name>Суппорт тормозной (колодка полумесяц, 6 отв. под резьбу) выход 12мм W-18-00059</name>
+      <price>11400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582109</categoryId>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_kolodka_polumesyac_6_otv_pod_rezbu_otv_12mm_w-18-00059_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_kolodka_polumesyac_6_otv_pod_rezbu_otv_12mm_w-18-00059_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_kolodka_polumesyac_6_otv_pod_rezbu_otv_12mm_w-18-00059_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_kolodka_polumesyac_6_otv_pod_rezbu_otv_12mm_w-18-00059_5.jpg</picture>
+      <description>Суппорт тормозной (колодка полумесяц, 6 отв. под резьбу) выход 12мм, арт. W-18-00059. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Хороший выбор для ремонта и ТО. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>W-18-00059</vendorCode>
+      <param name="Артикул">W-18-00059</param>
+    </offer>
+    <offer id="2865295309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/support-tormoznoj-lw500f-sdlg-pryamougolnaya-kolodka-otvertie-vhoda-masla-12mm</url>
+      <name>Суппорт тормозной LW500F SDLG (колодка прямоугольник, 4 отв.) выход 12мм W44000146</name>
+      <price>8900</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_lw500f_sdlg_kolodka_pryamougolnik_4_otv_vhod_masla_12mm_w44000146_5400706_250200143_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_lw500f_sdlg_kolodka_pryamougolnik_4_otv_vhod_masla_12mm_w44000146_5400706_250200143_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_lw500f_sdlg_kolodka_pryamougolnik_4_otv_vhod_masla_12mm_w44000146_5400706_250200143_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_lw500f_sdlg_kolodka_pryamougolnik_4_otv_vhod_masla_12mm_w44000146_5400706_250200143_5.jpg</picture>
+      <description>Суппорт тормозной LW500F SDLG (колодка прямоугольник, 4 отв.) выход 12мм, арт. W44000146/5400706/250200143. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Своевременная замена снижает риск простоя и дорогого ремонта. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>W44000146/5400706/250200143</vendorCode>
+      <param name="Артикул">W44000146/5400706/250200143</param>
+    </offer>
+    <offer id="2865295509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/support-tormoznoj-sdlg-pryamougolnaya-kolodka-otvertie-vhoda-masla-14mm</url>
+      <name>Суппорт тормозной SDLG (колодка прямоугольник, 4отв.) выход 14мм 4110000012</name>
+      <price>9000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582109</categoryId>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_sdlg_kolodka_pryamougolnik_4otv_vhod_masla_14mm_4110000012_4120001739_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_sdlg_kolodka_pryamougolnik_4otv_vhod_masla_14mm_4110000012_4120001739_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_sdlg_kolodka_pryamougolnik_4otv_vhod_masla_14mm_4110000012_4120001739_1.jpg</picture>
+      <description>Суппорт тормозной SDLG (колодка прямоугольник, 4отв.) выход 14мм, арт. 4110000012/4120001739. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Своевременная замена снижает риск простоя и дорогого ремонта. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>4110000012/4120001739</vendorCode>
+      <param name="Артикул">4110000012/4120001739</param>
+    </offer>
+    <offer id="2865295709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/support-tormoznoj-zl50gn</url>
+      <name>Суппорт тормозной (колодка прямоугольник, 6 отв. под резьбу) выход 14мм 275101705</name>
+      <price>9000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_zl50gn_956gt_kolodka_pryamougolnik_6_otv_pod_rezbu_otv14mm_275101705_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_zl50gn_956gt_kolodka_pryamougolnik_6_otv_pod_rezbu_otv14mm_275101705_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_zl50gn_956gt_kolodka_pryamougolnik_6_otv_pod_rezbu_otv14mm_275101705_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/support_tormoznoj_zl50gn_956gt_kolodka_pryamougolnik_6_otv_pod_rezbu_otv14mm_275101705_1.jpg</picture>
+      <description>Суппорт тормозной (колодка прямоугольник, 6 отв. под резьбу) выход 14мм, арт. 275101705. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Хороший выбор для ремонта и ТО. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>275101705</vendorCode>
+      <param name="Артикул">275101705</param>
+    </offer>
+    <offer id="2865295909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/tros-upravleniya-kpp-s-pereklyuchatelem-xcmg-lw500fn</url>
+      <name>Трос управления КПП с переключателем XCMG LW500FN 860113647 болт)</name>
+      <price>3000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/tros_upravleniya_kpp_s_pereklyuchatelem_xcmg_lw500fn_1950mm_860113647_lj134gx_pod_bolt.jpg</picture>
+      <description>Трос управления КПП с переключателем XCMG LW500FN, арт. 860113647/LJ134GX1950mm (под болт). Деталь передаёт усилие и обеспечивает стабильную работу навесных агрегатов. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Недорогая деталь, от которой зависит работа важных узлов. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>860113647/LJ134GX1950mm (под болт)</vendorCode>
+      <param name="Артикул">860113647/LJ134GX1950mm (под болт)</param>
+    </offer>
+    <offer id="2865296109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/turbokompressor</url>
+      <name>Турбокомпрессор 38AB004</name>
+      <price>19724</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/turbokompressor_38ab004_49188-04210_td08h_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_38ab004_49188-04210_td08h_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_38ab004_49188-04210_td08h_10.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_38ab004_49188-04210_td08h_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/turbokompressor_38ab004_49188-04210_td08h_5.jpg</picture>
+      <description>Турбокомпрессор, арт. 38AB004/49188-04210 TD08H. Надёжный узел для замены или ремонта. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Своевременная замена возвращает технике мощность и надёжность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>38AB004/49188-04210 TD08H</vendorCode>
+      <param name="Артикул">38AB004/49188-04210 TD08H</param>
+    </offer>
+    <offer id="2865296309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/flanec-sochleneniya-verhnij-lw500fn-70-160</url>
+      <name>Фланец сочленения верхний LW500FN (70*160) 250300136</name>
+      <price>1043</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/flanec_sochleneniya_verhnij_lw500fn_70h160_250300136_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_sochleneniya_verhnij_lw500fn_70h160_250300136_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_sochleneniya_verhnij_lw500fn_70h160_250300136_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_sochleneniya_verhnij_lw500fn_70h160_250300136_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_sochleneniya_verhnij_lw500fn_70h160_250300136_6.jpg</picture>
+      <description>Фланец сочленения верхний LW500FN (70*160), арт. 250300136. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Хороший выбор для ремонта и ТО. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>250300136</vendorCode>
+      <param name="Артикул">250300136</param>
+    </offer>
+    <offer id="2865296509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/flanec-sochleneniya-nizhnij-lw500fn-72-158</url>
+      <name>Фланец сочленения нижний LW500FN (72*158) 250300138</name>
+      <price>1146</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/flanec_sochleneniya_nizhnij_lw500fn_72h158_250300138_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_sochleneniya_nizhnij_lw500fn_72h158_250300138_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_sochleneniya_nizhnij_lw500fn_72h158_250300138_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_sochleneniya_nizhnij_lw500fn_72h158_250300138_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_sochleneniya_nizhnij_lw500fn_72h158_250300138_5.jpg</picture>
+      <description>Фланец сочленения нижний LW500FN (72*158), арт. 250300138. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Своевременная замена снижает риск простоя и дорогого ремонта. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>250300138</vendorCode>
+      <param name="Артикул">250300138</param>
+    </offer>
+    <offer id="2865297109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-regulirovochnaya-strely-lw500fn-156-80-1</url>
+      <name>Шайба LW500F (180x80x1) 269900193</name>
+      <price>250</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/269900193_shajba_lw500f_180x80x1_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/269900193_shajba_lw500f_180x80x1_1.jpg</picture>
+      <description>Шайба LW500F (180x80x1), арт. 269900193. Прочный крепёж рассчитан на высокие нагрузки спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Правильный крепёж помогает избежать самораскручивания и поломок. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>269900193</vendorCode>
+      <param name="Артикул">269900193</param>
+    </offer>
+    <offer id="2865297509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shajba-sochleneniya-grover-lw500fn</url>
+      <name>Шайба сочленения гровер LW500FN 805300018</name>
+      <price>38</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/shajba_sochleneniya_grover_lw500fn_19x12x3_805300018_gb-t_93-1987_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_sochleneniya_grover_lw500fn_19x12x3_805300018_gb-t_93-1987_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shajba_sochleneniya_grover_lw500fn_19x12x3_805300018_gb-t_93-1987_1.jpg</picture>
+      <description>Шайба сочленения гровер LW500FN, арт. (19*12*3) 805300018 GB/T 93-1987. Прочный крепёж рассчитан на высокие нагрузки спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Мелочь, которую удобно заказать вместе с основной деталью. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>(19*12*3) 805300018 GB/T 93-1987</vendorCode>
+      <param name="Артикул">(19*12*3) 805300018 GB/T 93-1987</param>
+    </offer>
+    <offer id="2865297709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-poluosi-bortovogo-reduktora-lw500f-zl50g</url>
+      <name>Шестерня полуоси бортового редуктора LW500F/ZL50G 404021B</name>
+      <price>3100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_poluosi_bortovogo_reduktora_lw500f_zl50g_15_zubev_26_shlic_404021b_250300303_15-26_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_poluosi_bortovogo_reduktora_lw500f_zl50g_15_zubev_26_shlic_404021b_250300303_15-26_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_poluosi_bortovogo_reduktora_lw500f_zl50g_15_zubev_26_shlic_404021b_250300303_15-26_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_poluosi_bortovogo_reduktora_lw500f_zl50g_15_zubev_26_shlic_404021b_250300303_15-26_1.jpg</picture>
+      <description>Шестерня полуоси бортового редуктора LW500F/ZL50G, арт. 404021B/250300303/15-26. Деталь трансмиссии передаёт крутящий момент и выдерживает высокие нагрузки. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Хороший выбор для ремонта трансмиссии с расчётом на долгий ресурс. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>404021B/250300303/15-26</vendorCode>
+      <param name="Артикул">404021B/250300303/15-26</param>
+    </offer>
+    <offer id="2865297909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shpilka-kolesnaya-l-127mm-d1-22mm-d2-20mm</url>
+      <name>Шпилька колесная (L-127mm, D1-22mm, D2-20mm) 250300312</name>
+      <price>420</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584709</categoryId>
+      <picture>https://stalbiznes.ru/d/shpilka_kolesnaya_l-127mm_d1-22mm_d2-20mm_250300312_250300296_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shpilka_kolesnaya_l-127mm_d1-22mm_d2-20mm_250300312_250300296_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shpilka_kolesnaya_l-127mm_d1-22mm_d2-20mm_250300312_250300296_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shpilka_kolesnaya_l-127mm_d1-22mm_d2-20mm_250300312_250300296_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shpilka_kolesnaya_l-127mm_d1-22mm_d2-20mm_250300312_250300296_6.jpg</picture>
+      <description>Шпилька колесная (L-127mm, D1-22mm, D2-20mm), арт. 250300312/250300296. Крепёжный элемент, от которого зависит надёжность соединения. Устанавливается в узлы и агрегаты фронтального погрузчика LW500. Замените изношенный или деформированный крепёж при ремонте, чтобы не рисковать узлом. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>250300312/250300296</vendorCode>
+      <param name="Артикул">250300312/250300296</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

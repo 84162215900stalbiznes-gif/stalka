@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582509">Адаптеры, коронки, зубья</category>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865353909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-vedomaya</url>
+      <name>Шестерня ведомая OL57052</name>
+      <price>23931</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_vedomaya_ol57052_0l57052_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_vedomaya_ol57052_0l57052_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_vedomaya_ol57052_0l57052_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_vedomaya_ol57052_0l57052_5.jpg</picture>
+      <description>Шестерня ведомая, арт. OL57052. Прочная конструкция рассчитана на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты бульдозеров SHEHWA. Замена изношенных деталей предотвращает дорогой ремонт агрегата. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>OL57052</vendorCode>
+      <param name="Артикул">OL57052</param>
+    </offer>
+    <offer id="2865356109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-gtr-zd160-3</url>
+      <name>Ремкомплект ГТР ZD160-3 800107858</name>
+      <price>1500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_gtr_zd160-3_800107858_1.jpg</picture>
+      <description>Ремкомплект ГТР ZD160-3, арт. 800107858. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в узлы и агрегаты бульдозеров ZOOMLION. Недорогая позиция, которая спасает дорогостоящие агрегаты. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>800107858</vendorCode>
+      <param name="Артикул">800107858</param>
+    </offer>
+    <offer id="2865362309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/gidrotransformator-v-sbore-zd160</url>
+      <name>Гидротрансформатор ( в сборе) ZD160 004904013A0000001</name>
+      <price>158500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/gidrotransformator_v_sbore_zd160_004904013a0000001_004904013a0000000_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/gidrotransformator_v_sbore_zd160_004904013a0000001_004904013a0000000_2.jpg</picture>
+      <description>Гидротрансформатор ( в сборе) ZD160, арт. 004904013A0000001/004904013A0000000. Надёжный узел для замены или ремонта. Устанавливается в узлы и агрегаты бульдозеров ZOOMLION. Хороший выбор для ремонта с расчётом на долгий ресурс. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>004904013A0000001/004904013A0000000</vendorCode>
+      <param name="Артикул">004904013A0000001/004904013A0000000</param>
+    </offer>
+    <offer id="2865366109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/steklo-dveri-levoe-zd320</url>
+      <name>Стекло двери ZD320 004906096B0001030 левое</name>
+      <price>13515</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/steklo_dveri_zd320_004906096b0001030_004906096b0001030_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_dveri_zd320_004906096b0001030_004906096b0001030_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_dveri_zd320_004906096b0001030_004906096b0001030_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_dveri_zd320_004906096b0001030_004906096b0001030_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_dveri_zd320_004906096b0001030_004906096b0001030_5.jpg</picture>
+      <description>Стекло двери ZD320, арт. 004906096B0001030 левое. Деталь кабины повышает безопасность и комфорт оператора. Устанавливается в узлы и агрегаты бульдозеров ZOOMLION. Меньше усталости оператора и выше безопасность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>004906096B0001030 левое</vendorCode>
+      <param name="Артикул">004906096B0001030 левое</param>
+    </offer>
+    <offer id="2865367509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/steklo-dveri-pravoe-zd320</url>
+      <name>Стекло двери ZD320 004906096B0001030 правое</name>
+      <price>13515</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/steklo_dveri_zd320_004906096b0001030_004906096b0001030_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_dveri_zd320_004906096b0001030_004906096b0001030_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_dveri_zd320_004906096b0001030_004906096b0001030_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_dveri_zd320_004906096b0001030_004906096b0001030_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_dveri_zd320_004906096b0001030_004906096b0001030_6.jpg</picture>
+      <description>Стекло двери ZD320, арт. 004906096B0001030 правое. Комфортная кабина помогает оператору работать внимательно всю смену. Устанавливается в узлы и агрегаты бульдозеров ZOOMLION. Меньше усталости оператора и выше безопасность. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>004906096B0001030 правое</vendorCode>
+      <param name="Артикул">004906096B0001030 правое</param>
+    </offer>
+    <offer id="2865369109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/steklo-zadnee-zd320-1254-1184-752</url>
+      <name>Стекло заднее ZD320 (1254*1184*752) 004906096B0001050</name>
+      <price>14157</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/steklo_zadnee_zd320_1254h1184h752_004906096b0001050_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_zadnee_zd320_1254h1184h752_004906096b0001050_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_zadnee_zd320_1254h1184h752_004906096b0001050_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/steklo_zadnee_zd320_1254h1184h752_004906096b0001050_1.jpg</picture>
+      <description>Стекло заднее ZD320 (1254*1184*752), арт. 004906096B0001050. Точные размеры упрощают установку, а прочность рассчитана на работу на площадке. Устанавливается в узлы и агрегаты бульдозеров ZOOMLION. Хороший способ обновить кабину без дорогостоящего ремонта. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>004906096B0001050</vendorCode>
+      <param name="Артикул">004906096B0001050</param>
+    </offer>
+    <offer id="2865374909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/steklo-perednee-zd320</url>
+      <name>Стекло переднее ZD320 004906096B0001040</name>
+      <price>11839</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/steklo_lobovoe_zd320_004906096b0001040_2.jpg</picture>
+      <description>Стекло переднее ZD320, арт. 004906096B0001040. Точные размеры упрощают установку, а прочность рассчитана на работу на площадке. Устанавливается в узлы и агрегаты бульдозеров ZOOMLION. Хороший способ обновить кабину без дорогостоящего ремонта. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>004906096B0001040</vendorCode>
+      <param name="Артикул">004906096B0001040</param>
+    </offer>
+    <offer id="2865378709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/adapter-6-0</url>
+      <name>Адаптер 60мм 208-939-3120</name>
+      <price>10241</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/adapter_60mm_208-939-3120_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/adapter_60mm_208-939-3120_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/adapter_60mm_208-939-3120_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/adapter_60mm_208-939-3120_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/adapter_60mm_208-939-3120_5.jpg</picture>
+      <description>Адаптер 60мм, арт. 208-939-3120. Рабочий элемент принимает на себя износ при резании и копании грунта. Устанавливается в узлы и агрегаты рабочего оборудования. Вовремя замените изношенные элементы, чтобы не повредить основу ковша или отвала. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>208-939-3120</vendorCode>
+      <param name="Артикул">208-939-3120</param>
+    </offer>
+    <offer id="2865381909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/adapter-koronki-sem</url>
+      <name>Адаптер коронки косая кромка 35мм 5217270</name>
+      <price>3000</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/adapter_koronki_kosaya_kromka_35mm_5217270_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/adapter_koronki_kosaya_kromka_35mm_5217270_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/adapter_koronki_kosaya_kromka_35mm_5217270_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/adapter_koronki_kosaya_kromka_35mm_5217270_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/adapter_koronki_kosaya_kromka_35mm_5217270_6.jpg</picture>
+      <description>Адаптер коронки косая кромка 35мм, арт. 5217270. Деталь, которая определяет эффективность навесного оборудования. Устанавливается в узлы и агрегаты рабочего оборудования. Свежие режущие элементы повышают производительность и снижают расход топлива. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>5217270</vendorCode>
+      <param name="Артикул">5217270</param>
+    </offer>
+    <offer id="2865383909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/adapter-na-koronku-pc300-40-mm</url>
+      <name>Адаптер на коронку PC300 (40 мм) 207-939-5120</name>
+      <price>4753</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/adapter_na_koronku_pc300_40_mm_207-939-5120_207-939-3120_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/adapter_na_koronku_pc300_40_mm_207-939-5120_207-939-3120_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/adapter_na_koronku_pc300_40_mm_207-939-5120_207-939-3120_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/adapter_na_koronku_pc300_40_mm_207-939-5120_207-939-3120_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/adapter_na_koronku_pc300_40_mm_207-939-5120_207-939-3120_6.jpg</picture>
+      <description>Адаптер на коронку PC300 (40 мм), арт. 207-939-5120/207-939-3120. Износостойкий металл рассчитан на абразивную среду и ударные нагрузки. Устанавливается в узлы и агрегаты рабочего оборудования. Свежие режущие элементы повышают производительность и снижают расход топлива. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>207-939-5120/207-939-3120</vendorCode>
+      <param name="Артикул">207-939-5120/207-939-3120</param>
+    </offer>
+    <offer id="2865386309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/zamok-palec-koronki-d9r</url>
+      <name>Замок+палец коронки D9R 6Y1202+6Y1204</name>
+      <price>473</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/zamokpalec_koronki_d9r_6y12026y1204_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zamokpalec_koronki_d9r_6y12026y1204_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/zamokpalec_koronki_d9r_6y12026y1204_1.jpg</picture>
+      <description>Замок+палец коронки D9R, арт. 6Y1202+6Y1204. Деталь кабины повышает безопасность и комфорт оператора. Устанавливается в узлы и агрегаты рабочего оборудования. Хороший способ обновить кабину без дорогостоящего ремонта. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>6Y1202+6Y1204</vendorCode>
+      <param name="Артикул">6Y1202+6Y1204</param>
+    </offer>
+    <offer id="2865389709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/koronka</url>
+      <name>Коронка 1U3352RC</name>
+      <price>1954</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/koronka_1u3352rc_9n4352_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_1u3352rc_9n4352_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_1u3352rc_9n4352_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_1u3352rc_9n4352_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_1u3352rc_9n4352_3.jpg</picture>
+      <description>Коронка, арт. 1U3352RC. Рабочий элемент принимает на себя износ при резании и копании грунта. Устанавливается в узлы и агрегаты рабочего оборудования. Рекомендуем менять комплектом для равномерного износа. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>1U3352RC</vendorCode>
+      <param name="Артикул">1U3352RC</param>
+    </offer>
+    <offer id="2865392509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/koronka-cat325-330</url>
+      <name>Коронка CAT325/330 J400</name>
+      <price>2932</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/koronka_cat325_330_j400_7t3402_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_cat325_330_j400_7t3402_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_cat325_330_j400_7t3402_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_cat325_330_j400_7t3402_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_cat325_330_j400_7t3402_6.jpg</picture>
+      <description>Коронка CAT325/330, арт. J400/7T3402. Деталь, которая определяет эффективность навесного оборудования. Устанавливается в узлы и агрегаты рабочего оборудования. Свежие режущие элементы повышают производительность и снижают расход топлива. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>J400/7T3402</vendorCode>
+      <param name="Артикул">J400/7T3402</param>
+    </offer>
+    <offer id="2865394709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/koronka-d275-355</url>
+      <name>Коронка D275/355 кованная 195-78-21331</name>
+      <price>4100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/koronka_d275_d355_195-78-21331_forged_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_d275_d355_195-78-21331_forged_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_d275_d355_195-78-21331_forged_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_d275_d355_195-78-21331_forged_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_d275_d355_195-78-21331_forged_6.jpg</picture>
+      <description>Коронка D275/355 кованная, арт. 195-78-21331 forged. Износостойкий металл рассчитан на абразивную среду и ударные нагрузки. Устанавливается в узлы и агрегаты рабочего оборудования. Свежие режущие элементы повышают производительность и снижают расход топлива. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>195-78-21331 forged</vendorCode>
+      <param name="Артикул">195-78-21331 forged</param>
+    </offer>
+    <offer id="2865396909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/koronka-d275-355-sverhprochnaya-lf</url>
+      <name>Коронка D275/355 195-78-21331</name>
+      <price>4100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/koronka_d275_d355_195-78-21331_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_d275_d355_195-78-21331_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_d275_d355_195-78-21331_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_d275_d355_195-78-21331_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_d275_d355_195-78-21331_6.jpg</picture>
+      <description>Коронка D275/355, арт. 195-78-21331/195-78-21333. Износостойкий металл рассчитан на абразивную среду и ударные нагрузки. Устанавливается в узлы и агрегаты рабочего оборудования. Вовремя замените изношенные элементы, чтобы не повредить основу ковша или отвала. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>195-78-21331/195-78-21333</vendorCode>
+      <param name="Артикул">195-78-21331/195-78-21333</param>
+    </offer>
+    <offer id="2865403509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/koronka-pc200-210</url>
+      <name>Коронка PC200/210 205-70-19570RC</name>
+      <price>1487</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/koronka_pc200_210_205-70-19570rc_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_pc200_210_205-70-19570rc_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_pc200_210_205-70-19570rc_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_pc200_210_205-70-19570rc_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_pc200_210_205-70-19570rc_6.jpg</picture>
+      <description>Коронка PC200/210, арт. 205-70-19570RC. Износостойкий металл рассчитан на абразивную среду и ударные нагрузки. Устанавливается в узлы и агрегаты рабочего оборудования. Рекомендуем менять комплектом для равномерного износа. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>205-70-19570RC</vendorCode>
+      <param name="Артикул">205-70-19570RC</param>
+    </offer>
+    <offer id="2865404909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/koronka-pc300-krasnaya</url>
+      <name>Коронка PC300 207-70-14151RC красная</name>
+      <price>2704</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/koronka_pc300_207-70-14151rc_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_pc300_207-70-14151rc_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_pc300_207-70-14151rc_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_pc300_207-70-14151rc_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_pc300_207-70-14151rc_6.jpg</picture>
+      <description>Коронка PC300, арт. 207-70-14151RC красная. Деталь, которая определяет эффективность навесного оборудования. Устанавливается в узлы и агрегаты рабочего оборудования. Рекомендуем менять комплектом для равномерного износа. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>207-70-14151RC красная</vendorCode>
+      <param name="Артикул">207-70-14151RC красная</param>
+    </offer>
+    <offer id="2865405309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/koronka-pc300-chernaya</url>
+      <name>Коронка PC300 207-70-14151RC черная</name>
+      <price>2415</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/koronka_pc300_chernaya_207-70-14151rc_423-847-1140_lk300rc_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_pc300_chernaya_207-70-14151rc_423-847-1140_lk300rc_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_pc300_chernaya_207-70-14151rc_423-847-1140_lk300rc_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_pc300_chernaya_207-70-14151rc_423-847-1140_lk300rc_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_pc300_chernaya_207-70-14151rc_423-847-1140_lk300rc_4.jpg</picture>
+      <description>Коронка PC300, арт. 207-70-14151RC черная. Износостойкий металл рассчитан на абразивную среду и ударные нагрузки. Устанавливается в узлы и агрегаты рабочего оборудования. Свежие режущие элементы повышают производительность и снижают расход топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>207-70-14151RC черная</vendorCode>
+      <param name="Артикул">207-70-14151RC черная</param>
+    </offer>
+    <offer id="2865405509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/koronka-kovsha-a-usilennaya</url>
+      <name>Коронка ковша кованая 9W8452RC</name>
+      <price>3100</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/koronka_kovsha_9w8452rc_1u3452_9n4452_forged_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_kovsha_9w8452rc_1u3452_9n4452_forged_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_kovsha_9w8452rc_1u3452_9n4452_forged_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_kovsha_9w8452rc_1u3452_9n4452_forged_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_kovsha_9w8452rc_1u3452_9n4452_forged_4.jpg</picture>
+      <description>Коронка ковша кованая, арт. 9W8452RC/1U3452/9N4452. Рабочий элемент принимает на себя износ при резании и копании грунта. Устанавливается в узлы и агрегаты рабочего оборудования. Вовремя замените изношенные элементы, чтобы не повредить основу ковша или отвала. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>9W8452RC/1U3452/9N4452</vendorCode>
+      <param name="Артикул">9W8452RC/1U3452/9N4452</param>
+    </offer>
+    <offer id="2865406509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/koronka-ryhlitelya-skalnaya</url>
+      <name>Коронка рыхлителя скальная 195-78-21331RC</name>
+      <price>6110</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346582509</categoryId>
+      <picture>https://stalbiznes.ru/d/koronka_ryhlitelya_skalnaya_195-78-21331rc_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_ryhlitelya_skalnaya_195-78-21331rc_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_ryhlitelya_skalnaya_195-78-21331rc_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_ryhlitelya_skalnaya_195-78-21331rc_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/koronka_ryhlitelya_skalnaya_195-78-21331rc_6.jpg</picture>
+      <description>Коронка рыхлителя скальная, арт. 195-78-21331RC. Деталь, которая определяет эффективность навесного оборудования. Устанавливается в узлы и агрегаты рабочего оборудования. Свежие режущие элементы повышают производительность и снижают расход топлива. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>195-78-21331RC</vendorCode>
+      <param name="Артикул">195-78-21331RC</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

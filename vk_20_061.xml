@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-19 12:00">
+  <shop>
+    <name>СТАЛЬБИЗНЕС</name>
+    <company>ООО «ТОРГОВЫЙ ДОМ СТАЛЬБИЗНЕС»</company>
+    <url>https://stalbiznes.ru/</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="346582109">Запчасти для погрузчиков</category>
+      <category id="346584509" parentId="346582109">XCMG LW300 и ZL30</category>
+      <category id="900000001">Прочие запчасти для спецтехники</category>
+    </categories>
+    <offers>
+    <offer id="2865308109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/sidene-operatora-xcmg-lw300f</url>
+      <name>Сиденье оператора XCMG LW300F 801902761</name>
+      <price>23850</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/sidene_operatora_xcmg_lw300f_801902761_xgzy01-ii_posadochnoe_27h21sm_1.jpg</picture>
+      <description>Сиденье оператора XCMG LW300F, арт. 801902761/XGZY01-II. Точные размеры упрощают установку, а прочность рассчитана на работу на площадке. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Хороший способ обновить кабину без дорогостоящего ремонта. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>801902761/XGZY01-II</vendorCode>
+      <param name="Артикул">801902761/XGZY01-II</param>
+    </offer>
+    <offer id="2865308309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/fara-zadnyaya-lw300f-bez-korpusa</url>
+      <name>Фара задняя LW300F без корпуса 803502476</name>
+      <price>1250</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/fara_zadnyaya_lw300f_bez_korpusa_803502476_32b0055_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_zadnyaya_lw300f_bez_korpusa_803502476_32b0055_1.jpg</picture>
+      <description>Фара задняя LW300F без корпуса, арт. 803502476/32B0055. Прочная деталь рассчитана на вибрации и ударные нагрузки спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Замена деформированной детали сохраняет надёжность всего узла. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>803502476/32B0055</vendorCode>
+      <param name="Артикул">803502476/32B0055</param>
+    </offer>
+    <offer id="2865308509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/fara-zadnyaya-lw300f-levaya-v-korpuse</url>
+      <name>Фара задняя LW300F левая в корпусе 803502476-1</name>
+      <price>1950</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/fara_zadnyaya_lw300f_levaya_v_korpuse_803502476-1_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_zadnyaya_lw300f_levaya_v_korpuse_803502476-1_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_zadnyaya_lw300f_levaya_v_korpuse_803502476-1_1.jpg</picture>
+      <description>Фара задняя LW300F левая в корпусе, арт. 803502476-1. Конструктивная деталь надёжно удерживает узлы и воспринимает нагрузки при работе. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Небольшая деталь, которая защищает весь агрегат. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>803502476-1</vendorCode>
+      <param name="Артикул">803502476-1</param>
+    </offer>
+    <offer id="2865308709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/fara-zadnyaya-lw300f-pravaya-v-korpuse</url>
+      <name>Фара задняя LW300F правая в корпусе 803502476-2</name>
+      <price>1950</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/fara_zadnyaya_lw300f_pravaya_v_korpuse_803502476-2_2.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_zadnyaya_lw300f_pravaya_v_korpuse_803502476-2_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_zadnyaya_lw300f_pravaya_v_korpuse_803502476-2_3.jpg</picture>
+      <description>Фара задняя LW300F правая в корпусе, арт. 803502476-2. Конструктивная деталь надёжно удерживает узлы и воспринимает нагрузки при работе. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Небольшая деталь, которая защищает весь агрегат. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>803502476-2</vendorCode>
+      <param name="Артикул">803502476-2</param>
+    </offer>
+    <offer id="2865309709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/fara-perednyaya-na-kabinu-lw300f</url>
+      <name>Фара передняя на кабину LW300F 803502460</name>
+      <price>700</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/fara_perednyaya_na_kabinu_lw300f_803502460_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_perednyaya_na_kabinu_lw300f_803502460_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_perednyaya_na_kabinu_lw300f_803502460_1.jpg</picture>
+      <description>Фара передняя на кабину LW300F, арт. 803502460. Комфортная кабина помогает оператору работать внимательно всю смену. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Меньше усталости оператора и выше безопасность. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>803502460</vendorCode>
+      <param name="Артикул">803502460</param>
+    </offer>
+    <offer id="2865311709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/fara-perednyaya-s-ukazatelem-povorota-xcmg-sdlg-levaya</url>
+      <name>Фара передняя с указателем поворота XCMG/SDLG левая 803502426</name>
+      <price>1550</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/fara_perednyaya_s_ukazatelem_povorota_xcmg_sdlg_levaya_803502426_l_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_perednyaya_s_ukazatelem_povorota_xcmg_sdlg_levaya_803502426_l_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_perednyaya_s_ukazatelem_povorota_xcmg_sdlg_levaya_803502426_l_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/fara_perednyaya_s_ukazatelem_povorota_xcmg_sdlg_levaya_803502426_l_5.jpg</picture>
+      <description>Фара передняя с указателем поворота XCMG/SDLG левая, арт. 803502426 L. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Своевременная замена снижает риск простоя и дорогого ремонта. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>803502426 L</vendorCode>
+      <param name="Артикул">803502426 L</param>
+    </offer>
+    <offer id="2865318109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/flanec-sochleneniya-verhnij-lw300f-140-70</url>
+      <name>Фланец сочленения верхний LW300F (140*70) Z3.8-10</name>
+      <price>1170</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/flanec_sochleneniya_verhnij_lw300f_140h70_z38-10_250100181_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_sochleneniya_verhnij_lw300f_140h70_z38-10_250100181_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_sochleneniya_verhnij_lw300f_140h70_z38-10_250100181_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_sochleneniya_verhnij_lw300f_140h70_z38-10_250100181_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_sochleneniya_verhnij_lw300f_140h70_z38-10_250100181_5.jpg</picture>
+      <description>Фланец сочленения верхний LW300F (140*70), арт. Z3.8-10/250100181. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Своевременная замена снижает риск простоя и дорогого ремонта. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>Z3.8-10/250100181</vendorCode>
+      <param name="Артикул">Z3.8-10/250100181</param>
+    </offer>
+    <offer id="2865319709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/flanec-sochleneniya-nizhnij-lw300f</url>
+      <name>Фланец сочленения нижний LW300F</name>
+      <price>980</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/flanec_vhodnogo_vala_kpp_5547105_z52528002_z38-11_250100182_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_vhodnogo_vala_kpp_5547105_z52528002_z38-11_250100182_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/flanec_vhodnogo_vala_kpp_5547105_z52528002_z38-11_250100182_9.jpg</picture>
+      <description>Фланец сочленения нижний, арт. LW300F. Запасная часть для спецтехники, изготовлена с расчётом на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Своевременная замена снижает риск простоя и дорогого ремонта. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>LW300F</vendorCode>
+      <param name="Артикул">LW300F</param>
+    </offer>
+    <offer id="2865323509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/cilindr-glavnyj-tormoznoj-baklusha-pgu-lw300f</url>
+      <name>Цилиндр главный тормозной (баклуша) ПГУ LW300F 800901152</name>
+      <price>4950</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/pgu_lw300f_korotkij_shtok_800901152_9329462_xm-60c_xm60c_xz60_xz-6_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/pgu_lw300f_korotkij_shtok_800901152_9329462_xm-60c_xm60c_xz60_xz-6_9.jpg</picture>
+      <picture>https://stalbiznes.ru/d/pgu_lw300f_korotkij_shtok_800901152_9329462_xm-60c_xm60c_xz60_xz-6_8.jpg</picture>
+      <picture>https://stalbiznes.ru/d/pgu_lw300f_korotkij_shtok_800901152_9329462_xm-60c_xm60c_xz60_xz-6_7.jpg</picture>
+      <picture>https://stalbiznes.ru/d/pgu_lw300f_korotkij_shtok_800901152_9329462_xm-60c_xm60c_xz60_xz-6_6.jpg</picture>
+      <description>Цилиндр главный тормозной (баклуша) ПГУ LW300F, арт. 800901152/9329462/XM-60C/XM60C/XZ60/XZ-6. Агрегат или деталь двигателя и силовой установки обеспечивает стабильную работу машины. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Своевременная замена возвращает технике мощность и надёжность. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>800901152/9329462/XM-60C/XM60C/XZ60/XZ-6</vendorCode>
+      <param name="Артикул">800901152/9329462/XM-60C/XM60C/XZ60/XZ-6</param>
+    </offer>
+    <offer id="2865332509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/shesternya-poluosi-bortovogo-reduktora-lw300f-17-zubev-41-shlic</url>
+      <name>Шестерня полуоси бортового редуктора LW300F (17 зубьев, 41 шлиц) 83240203</name>
+      <price>1510</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>346584509</categoryId>
+      <picture>https://stalbiznes.ru/d/shesternya_poluosi_bortovogo_reduktora_lw300f_17_zubev_41_shlic_99x51x50_83240203_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_poluosi_bortovogo_reduktora_lw300f_17_zubev_41_shlic_99x51x50_83240203_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_poluosi_bortovogo_reduktora_lw300f_17_zubev_41_shlic_99x51x50_83240203_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/shesternya_poluosi_bortovogo_reduktora_lw300f_17_zubev_41_shlic_99x51x50_83240203_1.jpg</picture>
+      <description>Шестерня полуоси бортового редуктора LW300F (17 зубьев, 41 шлиц), арт. 83240203 (105*51*50). Деталь трансмиссии передаёт крутящий момент и выдерживает высокие нагрузки. Устанавливается в узлы и агрегаты фронтального погрузчика LW300. Замена изношенных деталей предотвращает дорогой ремонт агрегата. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>83240203 (105*51*50)</vendorCode>
+      <param name="Артикул">83240203 (105*51*50)</param>
+    </offer>
+    <offer id="2865334309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/vedushchaya-shesternya</url>
+      <name>Ведущая шестерня OL57037</name>
+      <price>26463</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/vedushchaya_shesternya_ol57037_0l57037_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vedushchaya_shesternya_ol57037_0l57037_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vedushchaya_shesternya_ol57037_0l57037_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/vedushchaya_shesternya_ol57037_0l57037_4.jpg</picture>
+      <description>Ведущая шестерня, арт. OL57037. Прочная конструкция рассчитана на тяжёлые условия эксплуатации. Устанавливается в узлы и агрегаты бульдозеров SHEHWA. Хороший выбор для ремонта трансмиссии с расчётом на долгий ресурс. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>OL57037</vendorCode>
+      <param name="Артикул">OL57037</param>
+    </offer>
+    <offer id="2865336309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/doukon-bolshoj</url>
+      <name>Доукон большой 0A21037+0A21038</name>
+      <price>7155</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/0a21037_0a21038_doukon_bolshoj_1.jpg</picture>
+      <description>Доукон большой, арт. 0A21037+0A21038. Деталь рассчитана на регулярную нагрузку, пыль, грязь и вибрации. Устанавливается в узлы и агрегаты бульдозеров SHEHWA. Хороший выбор для ремонта и ТО. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>0A21037+0A21038</vendorCode>
+      <param name="Артикул">0A21037+0A21038</param>
+    </offer>
+    <offer id="2865338109" available="true">
+      <url>https://stalbiznes.ru/magazin/product/krestovina-ty165-2</url>
+      <name>Крестовина TY165-2 1C03002</name>
+      <price>6496</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/krestovina_ty165-2_1c03002_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/krestovina_ty165-2_1c03002_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/krestovina_ty165-2_1c03002_4.jpg</picture>
+      <description>Крестовина TY165-2, арт. 1C03002. Точная обработка обеспечивает правильное зацепление и плавный ход. Устанавливается в узлы и агрегаты бульдозеров SHEHWA. Замена изношенных деталей предотвращает дорогой ремонт агрегата. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>1C03002</vendorCode>
+      <param name="Артикул">1C03002</param>
+    </offer>
+    <offer id="2865339909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-gidravlicheskij-shehwa-ty165-2</url>
+      <name>Насос гидравлический Shehwa TY165-2 1V10043</name>
+      <price>81250</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_shehwa_ty165-2_1v10043_p5100-f100nm487_98_p124-g10yg_13.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_shehwa_ty165-2_1v10043_p5100-f100nm487_98_p124-g10yg_20.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_shehwa_ty165-2_1v10043_p5100-f100nm487_98_p124-g10yg_21.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_shehwa_ty165-2_1v10043_p5100-f100nm487_98_p124-g10yg_19.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_gidravlicheskij_shehwa_ty165-2_1v10043_p5100-f100nm487_98_p124-g10yg_15.jpg</picture>
+      <description>Насос гидравлический Shehwa TY165-2, арт. 1V10043/P5100-F100NM487 98/P124-G10YG. Точная сборка гарантирует нужную производительность. Устанавливается в узлы и агрегаты бульдозеров SHEHWA. Своевременная замена защищает двигатель и гидравлику от сбоев. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Подбор запчастей проводят квалифицированные специалисты: подскажем, подойдёт ли деталь к вашей машине.</description>
+      <vendorCode>1V10043/P5100-F100NM487 98/P124-G10YG</vendorCode>
+      <param name="Артикул">1V10043/P5100-F100NM487 98/P124-G10YG</param>
+    </offer>
+    <offer id="2865341709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/nasos-hoda-shehwa-ty165-2</url>
+      <name>Насос хода Shehwa TY165-2 CBFP-E671-AFPL</name>
+      <price>29500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/nasos_hoda_shehwa_ty165-2_cbfp-e671-afpl_1v11027_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_hoda_shehwa_ty165-2_cbfp-e671-afpl_1v11027_4.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_hoda_shehwa_ty165-2_cbfp-e671-afpl_1v11027_6.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_hoda_shehwa_ty165-2_cbfp-e671-afpl_1v11027_5.jpg</picture>
+      <picture>https://stalbiznes.ru/d/nasos_hoda_shehwa_ty165-2_cbfp-e671-afpl_1v11027_11.jpg</picture>
+      <description>Насос хода Shehwa TY165-2, арт. CBFP-E671-AFPL/1V11027. Надёжный агрегат рассчитан на длительную работу под нагрузкой. Устанавливается в узлы и агрегаты бульдозеров SHEHWA. Своевременная замена защищает двигатель и гидравлику от сбоев. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>CBFP-E671-AFPL/1V11027</vendorCode>
+      <param name="Артикул">CBFP-E671-AFPL/1V11027</param>
+    </offer>
+    <offer id="2865343709" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-gidrocilindra-pod-ema-otvala-ty165-2</url>
+      <name>Ремкомплект гидроцилиндра подъема отвала TY165-2 1V10075YF</name>
+      <price>1650</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_gidrocilindra_podema_otvala_ty165-2_1v10075yf_1.jpg</picture>
+      <description>Ремкомплект гидроцилиндра подъема отвала TY165-2, арт. 1V10075YF. Уплотнение удерживает смазку внутри узла и защищает от грязи и влаги. Устанавливается в узлы и агрегаты бульдозеров SHEHWA. Своевременная замена исключает течи и сохраняет рабочие характеристики узла. Отправим в день заказа и довезём до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>1V10075YF</vendorCode>
+      <param name="Артикул">1V10075YF</param>
+    </offer>
+    <offer id="2865345909" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-gtr-shehwa-ty165-2</url>
+      <name>Ремкомплект ГТР SHEHWA TY165-2 1S04XLB</name>
+      <price>2400</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_gtr_shehwa_ty165-2_1s04xlb_1.jpg</picture>
+      <description>Ремкомплект ГТР SHEHWA TY165-2, арт. 1S04XLB. Уплотнение удерживает смазку внутри узла и защищает от грязи и влаги. Устанавливается в узлы и агрегаты бульдозеров SHEHWA. Хорошо иметь в запасе для плановых ремонтов. Быстрая отгрузка в день заказа и доставка до терминала удобной для вас транспортной компании в Благовещенске. Качественная запчасть по приемлемой цене. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>1S04XLB</vendorCode>
+      <param name="Артикул">1S04XLB</param>
+    </offer>
+    <offer id="2865349509" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-natyazhitelya-gusenicy-ty165-2</url>
+      <name>Ремкомплект натяжителя гусеницы TY165-2 0A45041</name>
+      <price>1420</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_natyazhitelya_gusenicy_ty165-2_0a45041_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_natyazhitelya_gusenicy_ty165-2_0a45041_1.jpg</picture>
+      <description>Ремкомплект натяжителя гусеницы TY165-2, арт. 0A45041. Эластичный и износостойкий элемент надёжно герметизирует подвижное соединение. Устанавливается в узлы и агрегаты бульдозеров SHEHWA. Недорогая позиция, которая спасает дорогостоящие агрегаты. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Нужна консультация? Наши специалисты по подбору запчастей проверят совместимость по артикулу и модели техники.</description>
+      <vendorCode>0A45041</vendorCode>
+      <param name="Артикул">0A45041</param>
+    </offer>
+    <offer id="2865351309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/remkomplekt-natyazhitelya-gusenicy-ty165-2-full</url>
+      <name>Ремкомплект натяжителя гусеницы TY165-2 0A45041 full</name>
+      <price>1650</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/remkomplekt_natyazhitelya_gusenicy_ty165-2_full_0a45041_3.jpg</picture>
+      <picture>https://stalbiznes.ru/d/remkomplekt_natyazhitelya_gusenicy_ty165-2_full_0a45041_1.jpg</picture>
+      <description>Ремкомплект натяжителя гусеницы TY165-2, арт. 0A45041 full. Ремонтные уплотнения возвращают узлу герметичность без замены корпусных деталей. Устанавливается в узлы и агрегаты бульдозеров SHEHWA. Недорогая позиция, которая спасает дорогостоящие агрегаты. Оперативная отгрузка: заказ уходит в день оформления, доставка до терминала любой удобной вам ТК в Благовещенске. Мы следим за качеством запчастей и держим приемлемые цены. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>0A45041 full</vendorCode>
+      <param name="Артикул">0A45041 full</param>
+    </offer>
+    <offer id="2865352309" available="true">
+      <url>https://stalbiznes.ru/magazin/product/ukazatel-davleniya-masla-sd7-elektronnyj</url>
+      <name>Указатель давления масла SD7 (электронный) ICE913-243012</name>
+      <price>3500</price>
+      <currencyId>RUR</currencyId>
+      <categoryId>900000001</categoryId>
+      <picture>https://stalbiznes.ru/d/ukazatel_davleniya_masla_sd7_elektronnyj_ice913-243012_1.jpg</picture>
+      <picture>https://stalbiznes.ru/d/ukazatel_davleniya_masla_sd7_elektronnyj_ice913-243012_3.jpg</picture>
+      <description>Указатель давления масла SD7 (электронный), арт. ICE913-243012. Надёжная деталь для ремонта и планового обслуживания спецтехники. Устанавливается в узлы и агрегаты бульдозеров SHEHWA. Хороший выбор для ремонта и ТО. Отгружаем в день заказа и доставляем до терминала любой удобной вам транспортной компании в Благовещенске. Предлагаем качественные запчасти по приемлемым ценам. Квалифицированные специалисты помогут подобрать деталь по артикулу и модели вашей техники.</description>
+      <vendorCode>ICE913-243012</vendorCode>
+      <param name="Артикул">ICE913-243012</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>
